@@ -177,7 +177,7 @@ html.kmt-visual-fit .edu-wrap{width:calc(var(--kmt-visible-vw) - 24px)!important
 html.kmt-visual-single .edu-page .edu-card>.edu-open,html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card>.edu-open{grid-template-columns:minmax(0,1fr)!important}
 }
 </style>
-<style id="kmt-mobile-uniform-card-v5-20261129">
+<style id="kmt-mobile-uniform-card-v6-20261129">
 /* Mobile only: identical outer frames, fixed thumbnail column, full-width text. */
 @media(max-width:760px){
  html,body{width:100%;max-width:100%;margin-inline:0;overflow-x:hidden}
@@ -202,6 +202,23 @@ html.kmt-visual-single .edu-page .edu-card>.edu-open,html.kmt-visual-single .edu
  @media(max-width:340px){
   .edu-page .edu-card,.edu-page #kmt-technical-gallery .edu-card{--mobile-card-height:160px}
  }
+ /* At high magnification stack preview and copy, without cropping any poster. */
+ html.kmt-visual-single .edu-page .edu-card,
+ html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card{
+  --mobile-card-height:286px;--mobile-thumb:100%;
+ }
+ html.kmt-visual-single .edu-page .edu-card>.edu-open,
+ html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card>.edu-open{
+  grid-template-columns:minmax(0,1fr)!important;grid-template-rows:96px minmax(0,1fr)!important;
+ }
+ html.kmt-visual-single .edu-page .edu-card .edu-media,
+ html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card .edu-media{
+  border-right:0!important;border-bottom:1px solid var(--edu-line)!important;
+ }
+ html.kmt-visual-single .edu-page .edu-card .edu-info{justify-content:flex-start!important}
+ html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card.kmt-tech-spotlight .edu-info{padding-bottom:76px!important}
+ html.kmt-visual-single .edu-page #kmt-technical-gallery .kmt-tech-spotlight-link{left:10px!important;right:10px!important}
+
 }
 </style>
 </head>
