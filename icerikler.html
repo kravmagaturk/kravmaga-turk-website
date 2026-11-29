@@ -177,6 +177,25 @@ html.kmt-visual-fit .edu-wrap{width:calc(var(--kmt-visible-vw) - 24px)!important
 html.kmt-visual-single .edu-page .edu-card>.edu-open,html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card>.edu-open{grid-template-columns:minmax(0,1fr)!important}
 }
 </style>
+<style id="kmt-mobile-uniform-card-v4-20261129">
+/* Only mobile: one card height, one thumbnail area, symmetric gutters. */
+@media(max-width:760px){
+ html,body{width:100%;max-width:100%;margin-inline:0;overflow-x:clip}
+ .edu-page .edu-wrap,html.kmt-visual-fit .edu-page .edu-wrap{width:calc(100% - 32px)!important;max-width:calc(100% - 32px)!important;min-width:0!important;margin-inline:auto!important}
+ .edu-page .edu-grid,.edu-page .edu-grid.levels,.edu-page #kmt-technical-gallery .kmt-tech-grid{grid-template-columns:minmax(0,1fr)!important;gap:10px!important;justify-items:center!important;max-width:100%!important}
+ .edu-page .edu-card,.edu-page #kmt-technical-gallery .edu-card{--mobile-card-height:126px;--mobile-thumb:clamp(88px,29vw,112px);position:relative!important;display:flex!important;flex-direction:column!important;width:100%!important;max-width:440px!important;height:var(--mobile-card-height)!important;min-height:var(--mobile-card-height)!important;max-height:var(--mobile-card-height)!important;box-sizing:border-box!important;margin:0!important;overflow:hidden!important}
+ .edu-page .edu-card>.edu-open,.edu-page #kmt-technical-gallery .edu-card>.edu-open,html.kmt-visual-single .edu-page .edu-card>.edu-open,html.kmt-visual-single .edu-page #kmt-technical-gallery .edu-card>.edu-open{display:grid!important;grid-template-columns:var(--mobile-thumb) minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;align-items:stretch!important;width:100%!important;height:100%!important;min-height:0!important;flex:1 1 auto!important}
+ .edu-page .edu-card .edu-media,.edu-page #kmt-technical-gallery .edu-card .edu-media{width:100%!important;height:100%!important;aspect-ratio:auto!important;border-right:1px solid var(--edu-line)!important;overflow:hidden!important}
+ .edu-page .edu-card .edu-media>img,.edu-page #kmt-technical-gallery .edu-card .edu-media>img{width:calc(var(--poster-w,77.46%) * .98)!important;height:auto!important;max-width:94%!important;max-height:94%!important;object-fit:contain!important}
+ .edu-page .edu-card .edu-info,.edu-page #kmt-technical-gallery .edu-card .edu-info{padding:8px 10px!important;gap:4px!important;min-height:0!important;max-height:100%!important;justify-content:center!important;overflow:hidden!important}
+ .edu-page .edu-card .edu-info strong{font-size:clamp(12px,3.3vw,14px)!important;line-height:1.2!important;word-break:normal!important;overflow-wrap:anywhere!important}
+ .edu-page .edu-card .edu-index{font-size:9px!important;line-height:1.15!important;letter-spacing:.65px!important}
+ .edu-page .edu-card .edu-info span:last-child{display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11px!important;line-height:1.3!important}
+ .edu-page #kmt-technical-gallery .edu-card.kmt-tech-spotlight .edu-info{justify-content:flex-start!important;padding-bottom:36px!important}
+ .edu-page #kmt-technical-gallery .edu-card.kmt-tech-spotlight .edu-info span:last-child{display:none!important}
+ .edu-page #kmt-technical-gallery .kmt-tech-spotlight-link{position:absolute!important;left:calc(var(--mobile-thumb) + 10px)!important;right:9px!important;bottom:7px!important;width:auto!important;min-height:0!important;max-height:none!important;margin:0!important;padding:3px 0!important;border:0!important;font-size:10.5px!important;line-height:1.3!important;overflow-wrap:anywhere!important;text-decoration:underline!important}
+}
+</style>
 </head>
 <body>
 <main class="edu-page">
