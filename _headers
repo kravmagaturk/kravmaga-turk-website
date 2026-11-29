@@ -55,3 +55,9 @@
   Cache-Control: public, max-age=0, must-revalidate
 /assets/home/egitim-secenekleri-20261006-750.webp
   Cache-Control: public, max-age=0, must-revalidate
+
+# Education gallery HTML must revalidate after layout updates.
+/icerikler
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/icerikler.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
