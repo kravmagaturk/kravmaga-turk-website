@@ -347,7 +347,7 @@
           </div>
           <div class="kmt-footer-info">
             <a href="/iletisim">İLETİŞİM</a>
-            <a href="/krav-maga-kadikoy">KADIKÖY · İSTANBUL</a>
+            <a href="/krav-maga-kadikoy">KADIKÖY</a>
             <a href="https://www.instagram.com/kravmagaturk" target="_blank" rel="noopener">INSTAGRAM</a>
             <a href="https://www.youtube.com/@KravMagaTurk" target="_blank" rel="noopener">YOUTUBE</a>
           </div>
