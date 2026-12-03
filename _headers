@@ -61,3 +61,17 @@
   Cache-Control: no-cache, max-age=0, must-revalidate
 /icerikler.html
   Cache-Control: no-cache, max-age=0, must-revalidate
+
+# Revalidate public instructor directory HTML after releases.
+/egitmen-and-seviye-sorgu
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/egitmen-and-seviye-sorgu.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+# Administrative registration UI must not be indexed or cached.
+/register
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
+  Cache-Control: no-store, max-age=0
+/register.html
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
+  Cache-Control: no-store, max-age=0
