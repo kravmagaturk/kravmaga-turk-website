@@ -75,3 +75,27 @@
 /register.html
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
   Cache-Control: no-store, max-age=0
+
+# Public HTML with recently changed training and location information.
+/
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/index.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/krav-maga
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/krav-maga.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/krav-maga-kadikoy
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/krav-maga-kadikoy.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/iletisim
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/iletisim.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/blog
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/blog.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/sitemap.xml
+  Cache-Control: no-cache, max-age=0, must-revalidate
