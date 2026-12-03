@@ -1,0 +1,33 @@
+name: KMT responsive blog images
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/kmt-responsive-blog.yml'
+      - 'scripts/responsive_blog_images.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kmt-responsive-blog
+  cancel-in-progress: false
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check Pillow==11.3.0
+      - run: python scripts/responsive_blog_images.py
+      - name: Commit only approved derivatives and blog pages
+        run: |
+          git add -- assets/blog/*-640w.webp assets/blog/*-960w.webp assets/acil-cikis-plani-bulent-burcu-20261027-*w.webp blog.html blog-kolluk-ozel-guvenlik-krav-maga-egitimi.html blog-cocuklar-icin-yangin-guvenligi.html blog-online-egitim-27-ulkede.html blog-acil-cikis-plani-kalabalik-ortam.html
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "perf: add responsive lossless blog image variants"
+          git push origin HEAD:main
