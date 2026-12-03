@@ -83,7 +83,11 @@ function directoryPage(data,role,active,offset){
   if(active&&status!==active)continue;
   const name=String(r.name||r.fullName||r.adSoyad||"").trim();
   if(name.length<3||name.length>120||/[\r\n<>]/.test(name))continue;
-  matches.push({data:{name,publicRoles:roles,status}});
+  // Reuse the existing public profile image fields, never private record fields.
+  const webPortrait=["webPortrait","webPortraitUrl","portrait","aiPortrait","photo"]
+   .map(k=>typeof r[k]==="string"?limitedValue(k,r[k]):"")
+   .find(Boolean)||"";
+  matches.push({data:{name,publicRoles:roles,status,...(webPortrait?{webPortrait}:{})}});
  }
  matches.sort((a,b)=>norm(a.data.name).localeCompare(norm(b.data.name),"tr")||a.data.name.localeCompare(b.data.name,"tr"));
  const total=matches.length;
