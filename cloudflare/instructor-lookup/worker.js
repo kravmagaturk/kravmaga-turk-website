@@ -127,7 +127,7 @@ export default {
   const q=String(payload?.q||"").trim(),role=String(payload?.role||""),active=String(payload?.active||"");
   const offset=payload?.offset===undefined?0:payload.offset;
   if(q.length>80||!["","instructor","asistan","temsilci","expert"].includes(role)||!["","faal","faal_olmayan"].includes(active)||!Number.isSafeInteger(offset)||offset<0||offset%20!==0)return respond({error:"Geçersiz sorgu."},400,origin);
-  if(q?norm(q).length<3||offset!==0:!role&&!active)return respond({error:"En az 3 karakter girin veya kategori/durum seçin."},400,origin);
+  if(q?offset!==0:!role&&!active)return respond({error:"Ad soyad girin veya kategori/durum seçin."},400,origin);
   if(!env.INSTRUCTOR_RATE_LIMITER||typeof env.INSTRUCTOR_RATE_LIMITER.limit!=="function")return respond({error:"Güvenlik denetimi hazır değil."},503,origin);
   try{
    const ip=request.headers.get("CF-Connecting-IP")||"unknown";

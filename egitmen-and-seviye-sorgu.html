@@ -94,7 +94,7 @@ z-index:0;
 <div class="kmt-search"><div class="kmt-grid">
 <div class="kmt-field"><label>Kategori</label><select id="kmtRole"><option value="">Tüm Kategoriler</option><option value="instructor">Instructor</option><option value="asistan">Asistan</option><option value="temsilci">Temsilci</option><option value="expert">Expert</option></select></div>
 <div class="kmt-field"><label>Durum</label><select id="kmtActive"><option value="">Tüm Durumlar</option><option value="faal">Faal</option><option value="faal_olmayan">Faal Olmayan</option></select></div>
-<div class="kmt-field kmt-full"><label>Ad Soyad</label><input id="kmtText" type="text" autocomplete="off" minlength="3" maxlength="100" placeholder="En az 3 harfle ad soyad arayın" aria-describedby="kmtSearchHint"><small id="kmtSearchHint" style="display:block;margin-top:6px;color:#bbb">Kategori veya durum seçerek eğitmenleri listeleyebilir, isimle en az 3 karakter girerek ayrıntılı sorgulama yapabilirsiniz.</small></div>
+<div class="kmt-field kmt-full"><label>Ad Soyad</label><input id="kmtText" type="text" autocomplete="off" maxlength="80" placeholder="Ad soyad ile arayın" aria-describedby="kmtSearchHint"><small id="kmtSearchHint" style="display:block;margin-top:6px;color:#bbb">Kategori veya durum seçerek eğitmenleri listeleyebilir ya da ad soyad ile arama yapabilirsiniz.</small></div>
 <div class="kmt-full"><button class="kmt-btn" type="button" onclick="kmtSearch()">SORGULA</button></div>
 </div>
 <details class="kmt-kvkk"><summary>KVKK / Aydınlatma Metni</summary><div class="kmt-kvkk-text">Bu sorgulama ekranında yer alan ad, soyad, kayıt bilgisi ve seviye bilgileri; doğrulama, şeffaflık ve belge teyidi amacıyla işlenmekte ve gösterilmektedir. Kayıt numarası bu ekranda yayınlanmaz. Kategori ve durum listelerinde mevcut kamuya açık eğitmen doğrulama kartları; varsa web profil görseli, seviye, lokasyon, akademiye giriş ve çıkış tarihleri ile eğitim süresi gösterilir. Veriler yalnızca ilgili doğrulama süreci kapsamında kullanılmaktadır. Bilgilerin güncellenmesi, düzeltilmesi veya silinmesi taleplerinizi <a href="/iletisim">Krav Maga Türk iletişim kanalları</a> üzerinden iletebilirsiniz.</div></details>
@@ -143,8 +143,7 @@ let searchSequence=0;
 window.kmtSearch=async function(offset=0){
  const role=document.getElementById("kmtRole").value,active=document.getElementById("kmtActive").value,raw=document.getElementById("kmtText").value.trim(),textq=norm(raw),statusBox=document.getElementById("kmtStatus"),resultBox=document.getElementById("kmtResults"),listMode=!textq,sequence=++searchSequence;
  statusBox.style.display="block";resultBox.style.display="none";resultBox.innerHTML="";
- if(textq&&textq.length<3){statusBox.textContent="Lütfen en az 3 karakterden oluşan bir ad veya soyad girin.";return}
- if(listMode&&!role&&!active){statusBox.textContent="Listelemek için kategori veya durum seçin; isimle arama için en az 3 karakter girin.";return}
+ if(listMode&&!role&&!active){statusBox.textContent="Listelemek için kategori veya durum seçin ya da ad soyad girin.";return}
  if(!listMode)offset=0;
  statusBox.textContent=listMode?"Eğitmen listesi hazırlanıyor...":"Kayıtlar aranıyor...";
  try{
