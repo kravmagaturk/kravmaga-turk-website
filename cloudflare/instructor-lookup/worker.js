@@ -68,11 +68,33 @@ function limitedValue(k,v) {
  return String(v===null||v===undefined?"":v).slice(0,240);
 }
 function publicData(record){let r={};for(const k of fields)if(Object.prototype.hasOwnProperty.call(record,k))r[k]=limitedValue(k,record[k]);return r}
-async function search(env,q,role,active){
+// A filtered directory exposes only the minimum public verification fields.
+// The existing named search and private RPC are intentionally unchanged.
+const directoryRoles=new Set(["instructor","asistan","temsilci","expert"]);
+function directoryPage(data,role,active,offset){
+ const matches=[];
+ for(const r of Object.values(data||{})){
+  if(!r||typeof r!=="object")continue;
+  const roles=rolesOf(r).filter(v=>directoryRoles.has(v));
+  if(!roles.length||(role&&!roles.includes(role)))continue;
+  const rawStatus=norm(r.status);
+  if(!["faal","aktif","active","pasif","faal olmayan","faal_olmayan","inactive"].includes(rawStatus))continue;
+  const status=statusOf(r);
+  if(active&&status!==active)continue;
+  const name=String(r.name||r.fullName||r.adSoyad||"").trim();
+  if(name.length<3||name.length>120||/[\r\n<>]/.test(name))continue;
+  matches.push({data:{name,publicRoles:roles,status}});
+ }
+ matches.sort((a,b)=>norm(a.data.name).localeCompare(norm(b.data.name),"tr")||a.data.name.localeCompare(b.data.name,"tr"));
+ const total=matches.length;
+ return {records:matches.slice(offset,offset+20),total,offset,nextOffset:offset+20<total?offset+20:null};
+}
+async function search(env,q,role,active,offset=0){
  const access=await getToken(env);
  const res=await fetch(db+"/publicInstructors.json",{headers:{authorization:"Bearer "+access},cache:"no-store"});
  if(!res.ok)throw Error("Database unavailable");
  const data=await res.json(),matches=[];
+ if(!q)return directoryPage(data,role,active,offset);
  for(const [key,r] of Object.entries(data||{})){
   if(!r||typeof r!=="object")continue;
   if(!norm([r.name,r.fullName,r.adSoyad].filter(Boolean).join(" ")).includes(norm(q)))continue;
@@ -95,13 +117,16 @@ export default {
   try{const raw=await request.text();if(raw.length>2048)return respond({error:"İstek çok büyük."},413,origin);payload=JSON.parse(raw)}
   catch{return respond({error:"Geçersiz sorgu."},400,origin)}
   const q=String(payload?.q||"").trim(),role=String(payload?.role||""),active=String(payload?.active||"");
-  if(norm(q).length<3||q.length>80||!["","instructor","asistan","temsilci","expert"].includes(role)||!["","faal","faal_olmayan"].includes(active))return respond({error:"En az 3 karakter girin."},400,origin);
+  const offset=payload?.offset===undefined?0:payload.offset;
+  if(q.length>80||!["","instructor","asistan","temsilci","expert"].includes(role)||!["","faal","faal_olmayan"].includes(active)||!Number.isSafeInteger(offset)||offset<0||offset%20!==0)return respond({error:"Geçersiz sorgu."},400,origin);
+  if(q?norm(q).length<3||offset!==0:!role&&!active)return respond({error:"En az 3 karakter girin veya kategori/durum seçin."},400,origin);
   if(!env.INSTRUCTOR_RATE_LIMITER||typeof env.INSTRUCTOR_RATE_LIMITER.limit!=="function")return respond({error:"Güvenlik denetimi hazır değil."},503,origin);
   try{
    const ip=request.headers.get("CF-Connecting-IP")||"unknown";
    const limit=await env.INSTRUCTOR_RATE_LIMITER.limit({key:"kmt-instructor:"+ip});
    if(!limit.success)return respond({error:"Çok sayıda sorgu. Biraz sonra tekrar deneyin."},429,origin);
-   return respond({records:await search(env,q,role,active)},200,origin);
+   const result=await search(env,q,role,active,offset);
+   return respond(q?{records:result}:result,200,origin);
   }catch{return respond({error:"Sorgu hizmeti şu anda kullanılamıyor."},503,origin)}
  }
 };
