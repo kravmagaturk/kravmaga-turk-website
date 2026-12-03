@@ -99,3 +99,7 @@
   Cache-Control: no-cache, max-age=0, must-revalidate
 /sitemap.xml
   Cache-Control: no-cache, max-age=0, must-revalidate
+
+# Host-scoped preview indexing protection; production remains indexable.
+https://test.kravmaga.com.tr/*
+  X-Robots-Tag: noindex, nofollow
