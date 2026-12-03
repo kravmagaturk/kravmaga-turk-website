@@ -106,19 +106,38 @@ function esc(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"
 function norm(v){return String(v||"").toLocaleLowerCase("tr-TR").replace(/ı/g,"i").replace(/ş/g,"s").replace(/ğ/g,"g").replace(/ü/g,"u").replace(/ö/g,"o").replace(/ç/g,"c").trim()}
 function rolesOf(r){let roles=[];if(Array.isArray(r.publicRoles))roles=roles.concat(r.publicRoles);if(Array.isArray(r.roles))roles=roles.concat(r.roles);if(r.publicRole)roles.push(r.publicRole);if(r.role)roles=roles.concat(String(r.role).split(/[,•]+/));if(r.instructor)roles.push("instructor");if(r.assistant)roles.push("asistan");if(r.representative)roles.push("temsilci");if(r.expert)roles.push("expert");roles=roles.map(x=>{x=norm(x);if(x==="assistant")return"asistan";if(x==="representative")return"temsilci";if(x==="antrenor")return"instructor";return x});return[...new Set(roles.filter(Boolean))]}
 function statusOf(r){const s=norm(r.status||"faal");return(s==="pasif"||s==="faal olmayan"||s==="faal_olmayan"||s==="inactive")?"faal_olmayan":"faal"}
+function profileValue(...values){
+  for(const v of values){
+    if(typeof v!=="string"&&typeof v!=="number")continue;
+    const s=String(v).trim();
+    if(s&&!["-","—","null","undefined"].includes(s.toLowerCase()))return s;
+  }
+  return "";
+}
 function parseDate(v){
-  if(!v)return null;
-  const s=String(v).trim(),tr=s.match(/^(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4})$/),iso=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  const s=profileValue(v);
+  if(!s)return null;
+  const tr=s.match(/^(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{4})$/),iso=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?)?$/);
   const year=tr?+tr[3]:iso?+iso[1]:0,month=tr?+tr[2]:iso?+iso[2]:0,day=tr?+tr[1]:iso?+iso[3]:0;
   if(!year||month<1||month>12||day<1||day>31)return null;
   const date=new Date(Date.UTC(year,month-1,day));
   return date.getUTCFullYear()===year&&date.getUTCMonth()===month-1&&date.getUTCDate()===day?date:null;
 }
+function dateLabel(v){
+  const d=parseDate(v);
+  return d?[String(d.getUTCDate()).padStart(2,"0"),String(d.getUTCMonth()+1).padStart(2,"0"),d.getUTCFullYear()].join("."):(profileValue(v)||"Kayıtlı değil");
+}
+function locationOf(r){
+  const city=profileValue(r.city),district=profileValue(r.district),country=profileValue(r.country);
+  const parts=[city,district,country].filter(Boolean);
+  if(city||district)return [...new Map(parts.map(x=>[norm(x),x])).values()].join(" / ");
+  return profileValue(r.location,r.lokasyon,country)||"Kayıtlı değil";
+}
 function duration(joinDate,exitDate,status){
   const start=parseDate(joinDate),end=exitDate?parseDate(exitDate):new Date();
-  if(!start)return"-";
-  if(!exitDate&&status==="faal_olmayan")return"Çıkış tarihi girilmedi";
-  if(!end)return"-";
+  if(!start)return"Başlangıç tarihi kayıtlı değil";
+  if(!exitDate&&status==="faal_olmayan")return"Çıkış tarihi kayıtlı değil";
+  if(!end)return"Hesaplanamadı";
   const from=Date.UTC(start.getUTCFullYear(),start.getUTCMonth(),start.getUTCDate());
   const to=Date.UTC(end.getUTCFullYear(),end.getUTCMonth(),end.getUTCDate());
   if(to<from)return"-";
@@ -137,7 +156,7 @@ function duration(joinDate,exitDate,status){
   return parts.join(" ");
 }
 function levelOf(r){const sources=[r.levelText,r.level,r.levels,r.subLevel];for(const source of sources){const values=Array.isArray(source)?source:[source],seen=new Set(),levels=[];values.forEach(value=>String(value||"").split(/\s*[•,]\s*/).forEach(part=>{const level=part.trim(),key=level.toLocaleLowerCase("tr-TR").replace(/\s+/g," ");if(/^(?:Junior|Kids|Practitioner|Graduate|Expert|Asistan|Instructor)(?:\s|$)/i.test(level)&&!seen.has(key)){seen.add(key);levels.push(level)}}));if(levels.length)return levels.join(" • ")}return"-"}
-function card(r,key){const roles=rolesOf(r),status=statusOf(r),roleBadges=roles.map(role=>'<span class="kmt-badge">'+esc(ROLE_NAMES[role]||role)+'</span>').join(""),statusBadge=status==="faal"?'<span class="kmt-badge active">● Faal</span>':'<span class="kmt-badge inactive">● Faal Olmayan</span>',photo=r.webPortrait||r.webPortraitUrl||r.portrait||r.aiPortrait||r.photo||"",name=r.name||r.fullName||r.adSoyad||"-",join=r.joinDate||r.academyJoinDate||r.akademiyeGirisTarihi||"-",exit=r.exitDate||r.academyExitDate||r.akademidenCikisTarihi||"",loc=r.location||r.lokasyon||[r.country,r.city,r.district].filter(Boolean).join(" / ")||"-",photoHTML=photo?'<img src="'+esc(photo)+'" alt="'+esc(name)+'" loading="lazy" decoding="async">':'<div class="kmt-no-photo">Web profil görseli<br>bulunmuyor</div>';return '<div class="kmt-card"><div class="kmt-photo">'+photoHTML+'</div><div><div class="kmt-name">'+esc(name)+'</div><div class="kmt-reg">Kayıt Bilgisi: Doğrulandı</div><div class="kmt-badges">'+roleBadges+statusBadge+'</div><div class="kmt-info"><div class="kmt-row"><span class="kmt-label">Kategori</span><span class="kmt-value">'+esc(roles.map(x=>ROLE_NAMES[x]||x).join(", ")||"-")+'</span></div><div class="kmt-row"><span class="kmt-label">Seviye</span><span class="kmt-value">'+esc(levelOf(r))+'</span></div><div class="kmt-row"><span class="kmt-label">Lokasyon</span><span class="kmt-value">'+esc(loc)+'</span></div><div class="kmt-row"><span class="kmt-label">Durum</span><span class="kmt-value">'+(status==="faal"?"Faal":"Faal Olmayan")+'</span></div><div class="kmt-row"><span class="kmt-label">Akademiye Giriş Tarihi</span><span class="kmt-value">'+esc(join)+'</span></div>'+(exit?'<div class="kmt-row"><span class="kmt-label">Akademiden Çıkış Tarihi</span><span class="kmt-value">'+esc(exit)+'</span></div>':'')+'<div class="kmt-row"><span class="kmt-label">Eğitim Süresi</span><span class="kmt-value">'+esc(duration(join,exit,status))+'</span></div></div></div></div>'}
+function card(r,key){const roles=rolesOf(r),status=statusOf(r),roleBadges=roles.map(role=>'<span class="kmt-badge">'+esc(ROLE_NAMES[role]||role)+'</span>').join(""),statusBadge=status==="faal"?'<span class="kmt-badge active">● Faal</span>':'<span class="kmt-badge inactive">● Faal Olmayan</span>',photo=r.webPortrait||r.webPortraitUrl||r.portrait||r.aiPortrait||r.photo||"",name=r.name||r.fullName||r.adSoyad||"-",join=profileValue(r.joinDate,r.academyJoinDate,r.akademiyeGirisTarihi),exit=profileValue(r.exitDate,r.academyExitDate,r.akademidenCikisTarihi),loc=locationOf(r),photoHTML=photo?'<img src="'+esc(photo)+'" alt="'+esc(name)+'" loading="lazy" decoding="async">':'<div class="kmt-no-photo">Web profil görseli<br>bulunmuyor</div>';return '<div class="kmt-card"><div class="kmt-photo">'+photoHTML+'</div><div><div class="kmt-name">'+esc(name)+'</div><div class="kmt-reg">Kayıt Bilgisi: Doğrulandı</div><div class="kmt-badges">'+roleBadges+statusBadge+'</div><div class="kmt-info"><div class="kmt-row"><span class="kmt-label">Kategori</span><span class="kmt-value">'+esc(roles.map(x=>ROLE_NAMES[x]||x).join(", ")||"-")+'</span></div><div class="kmt-row"><span class="kmt-label">Seviye</span><span class="kmt-value">'+esc(levelOf(r))+'</span></div><div class="kmt-row"><span class="kmt-label">Lokasyon</span><span class="kmt-value">'+esc(loc)+'</span></div><div class="kmt-row"><span class="kmt-label">Durum</span><span class="kmt-value">'+(status==="faal"?"Faal":"Faal Olmayan")+'</span></div><div class="kmt-row"><span class="kmt-label">Akademiye Giriş Tarihi</span><span class="kmt-value">'+esc(dateLabel(join))+'</span></div><div class="kmt-row"><span class="kmt-label">Akademiden Çıkış Tarihi</span><span class="kmt-value">'+esc(exit?dateLabel(exit):status==="faal"?"Devam ediyor":"Kayıtlı değil")+'</span></div><div class="kmt-row"><span class="kmt-label">Eğitim Süresi</span><span class="kmt-value">'+esc(duration(join,exit,status))+'</span></div></div></div></div>'}
 function directoryCard(r){return card(r);}
 let searchSequence=0;
 window.kmtSearch=async function(offset=0){
