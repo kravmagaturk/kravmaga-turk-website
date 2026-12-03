@@ -1,0 +1,32 @@
+name: KMT public site health audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'assets/**'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - '_headers'
+      - '_redirects'
+      - 'scripts/audit_public_site.py'
+      - '.github/workflows/kmt-public-health.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit sitemap and public HTML
+        run: python scripts/audit_public_site.py > public-health.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-site-health
+          path: public-health.json
+          retention-days: 14
