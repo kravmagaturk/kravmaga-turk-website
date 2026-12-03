@@ -68,7 +68,7 @@ function limitedValue(k,v) {
  return String(v===null||v===undefined?"":v).slice(0,240);
 }
 function publicData(record){let r={};for(const k of fields)if(Object.prototype.hasOwnProperty.call(record,k))r[k]=limitedValue(k,record[k]);return r}
-// A filtered directory exposes only the minimum public verification fields.
+// A filtered directory reuses the existing public verification card fields, without record keys.
 // The existing named search and private RPC are intentionally unchanged.
 const directoryRoles=new Set(["instructor","asistan","temsilci","expert"]);
 function directoryPage(data,role,active,offset){
@@ -87,7 +87,11 @@ function directoryPage(data,role,active,offset){
   const webPortrait=["webPortrait","webPortraitUrl","portrait","aiPortrait","photo"]
    .map(k=>typeof r[k]==="string"?limitedValue(k,r[k]):"")
    .find(Boolean)||"";
-  matches.push({data:{name,publicRoles:roles,status,...(webPortrait?{webPortrait}:{})}});
+  const details={};
+  for(const k of ["levelText","level","levels","subLevel","joinDate","academyJoinDate","akademiyeGirisTarihi","exitDate","academyExitDate","akademidenCikisTarihi","location","lokasyon","country","city","district"]){
+   if(Object.prototype.hasOwnProperty.call(r,k))details[k]=limitedValue(k,r[k]);
+  }
+  matches.push({data:{name,publicRoles:roles,status,...details,...(webPortrait?{webPortrait}:{})}});
  }
  matches.sort((a,b)=>norm(a.data.name).localeCompare(norm(b.data.name),"tr")||a.data.name.localeCompare(b.data.name,"tr"));
  const total=matches.length;
