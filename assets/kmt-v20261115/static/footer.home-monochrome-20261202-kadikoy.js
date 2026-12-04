@@ -309,6 +309,7 @@
               <button type="button" aria-expanded="false">KRAV MAGA ▾</button>
               <div class="kmt-nav-drop">
                 <a href="/krav-maga-kadikoy">Krav Maga Kadıköy</a>
+                <a href="/krav-maga">Dersler, Seanslar ve Fiyatlar</a>
                 <a href="/ozel-dersler">Özel Dersler</a>
                 <a href="/cocuk-krav-maga">Çocuk Dersleri</a>
                 <a href="/online-akademi">Online Eğitim</a>
