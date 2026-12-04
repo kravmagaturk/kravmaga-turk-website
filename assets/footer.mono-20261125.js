@@ -348,7 +348,7 @@
           </div>
           <div class="kmt-footer-info">
             <a href="/iletisim">İLETİŞİM</a>
-            <a href="/krav-maga-kadikoy">KADIKÖY</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Krav%20Maga%20T%C3%BCrk%2C%20Osmana%C4%9Fa%20Mahallesi%2C%20Yo%C4%9Furt%C3%A7u%20%C5%9E%C3%BCkr%C3%BC%20Sokak%20No%3A19%2C%2034714%20Kad%C4%B1k%C3%B6y%20%2F%20%C4%B0stanbul" target="_blank" rel="noopener">Osmanağa Mahallesi, Yoğurtçu Şükrü Sokak No:19, 34714 Kadıköy / İstanbul</a>
             <a href="https://www.instagram.com/kravmagaturk" target="_blank" rel="noopener">INSTAGRAM</a>
             <a href="https://www.youtube.com/@KravMagaTurk" target="_blank" rel="noopener">YOUTUBE</a>
           </div>
