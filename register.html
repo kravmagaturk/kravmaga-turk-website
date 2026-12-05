@@ -1012,12 +1012,11 @@ function buildPublicDiplomaRecord(record){
     onlineEducation:getDownloadPermissions(record).onlineEducation
   };
 }
-var REGISTRY_INFO_SECTIONS=['Instructor','Asistan','Teşekkür Belgesi','Close Protection','Practitioner','Graduate','Expert','Junior','Kids','Representative','Güvenlik','Katılım Belgesi','Seminer'];
+var REGISTRY_INFO_SECTIONS=['Instructor','Asistan','Teşekkür Belgesi','Close Protection','Practitioner','Graduate','Expert'];
 function registryInfoSectionForLevel(level){
   var s=String(level||'').trim();
   for(var i=0;i<REGISTRY_INFO_SECTIONS.length;i++){
-    var section=REGISTRY_INFO_SECTIONS[i];
-    if(s===section || s.indexOf(section+' ')===0) return section;
+    if(s.indexOf(REGISTRY_INFO_SECTIONS[i])===0) return REGISTRY_INFO_SECTIONS[i];
   }
   return '';
 }
@@ -1371,8 +1370,9 @@ function downloadRegistryInfoPDF(record){
     // Diploma/Belge satırı ana belgeleri; Seviye satırı alt seviyeleri gösterir.
     var registryMainLevels=[], registrySubLevels=[];
     registryLevels.forEach(function(level){
-      var main=registryInfoSectionForLevel(level);
-      var sub=level.slice(main.length).trim();
+      var m=level.match(/^(.*?)\s+Level\s+(\d+)$/i);
+      var main=m ? m[1].trim() : level;
+      var sub=m ? ('Level '+m[2]) : '';
       if(main && registryMainLevels.indexOf(main)===-1) registryMainLevels.push(main);
       if(sub && registrySubLevels.indexOf(sub)===-1) registrySubLevels.push(sub);
     });
