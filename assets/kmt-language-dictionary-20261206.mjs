@@ -1,0 +1,412 @@
+export default {
+ "ANA SAYFA": [
+  "HOME",
+  "ACCUEIL",
+  "STARTSEITE"
+ ],
+ "HAKKIMIZDA ▾": [
+  "ABOUT ▾",
+  "À PROPOS ▾",
+  "ÜBER UNS ▾"
+ ],
+ "Temsilcilikler": [
+  "Representatives",
+  "Représentations",
+  "Vertretungen"
+ ],
+ "Belgeler": [
+  "Certificates",
+  "Certificats",
+  "Zertifikate"
+ ],
+ "Eğitmen Ara": [
+  "Find an instructor",
+  "Trouver un instructeur",
+  "Trainer finden"
+ ],
+ "Basın": [
+  "Press",
+  "Presse",
+  "Presse"
+ ],
+ "Referanslar": [
+  "References",
+  "Références",
+  "Referenzen"
+ ],
+ "Dersler, Seanslar ve Fiyatlar": [
+  "Classes, sessions and prices",
+  "Cours, séances et tarifs",
+  "Kurse, Termine und Preise"
+ ],
+ "Özel Dersler": [
+  "Private lessons",
+  "Cours privés",
+  "Privatunterricht"
+ ],
+ "Çocuk Dersleri": [
+  "Children's classes",
+  "Cours pour enfants",
+  "Kinderkurse"
+ ],
+ "Online Eğitim": [
+  "Online training",
+  "Formation en ligne",
+  "Online-Training"
+ ],
+ "Krav Maga İçerikler": [
+  "Krav Maga resources",
+  "Ressources Krav Maga",
+  "Krav Maga Inhalte"
+ ],
+ "Özel Güvenlik": [
+  "Private security",
+  "Sécurité privée",
+  "Private Sicherheit"
+ ],
+ "Yakın Koruma": [
+  "Close protection",
+  "Protection rapprochée",
+  "Personenschutz"
+ ],
+ "İLETİŞİM": [
+  "CONTACT",
+  "CONTACT",
+  "KONTAKT"
+ ],
+ "Ana menü": [
+  "Main menu",
+  "Menu principal",
+  "Hauptmenü"
+ ],
+ "Menüyü aç": [
+  "Open menu",
+  "Ouvrir le menu",
+  "Menü öffnen"
+ ],
+ "Video ve haber aboneliği": [
+  "Video and news subscription",
+  "Abonnement vidéos et actualités",
+  "Video- und News-Abonnement"
+ ],
+ "E-posta adresi": [
+  "Email address",
+  "Adresse e-mail",
+  "E-Mail-Adresse"
+ ],
+ "E-posta adresin": [
+  "Your email address",
+  "Votre adresse e-mail",
+  "Ihre E-Mail-Adresse"
+ ],
+ "Abone ol": [
+  "Subscribe",
+  "S’abonner",
+  "Abonnieren"
+ ],
+ "Abonelikten çık": [
+  "Unsubscribe",
+  "Se désabonner",
+  "Abmelden"
+ ],
+ "E-posta duyurularını almak istiyorum.": [
+  "I wish to receive email announcements.",
+  "Je souhaite recevoir les annonces par e-mail.",
+  "Ich möchte E-Mail-Mitteilungen erhalten."
+ ],
+ "KVKK Aydınlatma Metni": [
+  "Privacy notice",
+  "Notice de confidentialité",
+  "Datenschutzhinweis"
+ ],
+ "Krav Maga Kadıköy İstanbul | Krav Maga Türk Akademi": [
+  "Krav Maga Kadıköy Istanbul | Krav Maga Türk Academy",
+  "Krav Maga Kadıköy Istanbul | Académie Krav Maga Türk",
+  "Krav Maga Kadıköy Istanbul | Krav Maga Türk Akademie"
+ ],
+ "Krav Maga nedir, nasıl çalışılır?": [
+  "What is Krav Maga and how is it practised?",
+  "Qu’est-ce que le Krav Maga et comment le pratiquer ?",
+  "Was ist Krav Maga und wie trainiert man es?"
+ ],
+ "Krav Maga, günlük yaşamda karşılaşılabilecek tehditlere karşı kişisel güvenlik ve yakın savunma becerileri geliştirmeyi amaçlayan bir eğitim sistemidir. Eğitimlerde çevresel farkındalık, güvenli mesafe, tehlikeden uzaklaşma ve gerektiğinde kontrollü savunma üzerinde çalışılır.": [
+  "Krav Maga is a training system designed to develop personal safety and close-range self-defence skills for threats encountered in everyday life. Training focuses on situational awareness, safe distance, moving away from danger and controlled defence when necessary.",
+  "Le Krav Maga est un système d’entraînement visant à développer la sécurité personnelle et les compétences de défense rapprochée face aux menaces du quotidien. Les cours portent sur la vigilance, la distance de sécurité, l’éloignement du danger et, si nécessaire, la défense contrôlée.",
+  "Krav Maga ist ein Trainingssystem zur Entwicklung persönlicher Sicherheit und Selbstverteidigung im Nahbereich gegen Gefahren des Alltags. Im Training stehen Situationsbewusstsein, Sicherheitsabstand, das Verlassen von Gefahrenbereichen und bei Bedarf kontrollierte Verteidigung im Mittelpunkt."
+ ],
+ "Kadıköy, İstanbul’daki Krav Maga Türk Akademi’de genel seanslar, gruplara özel eğitimler ve bire bir özel ders seçenekleri sunulur. Dersler, öğrencinin seviyesine uygun teknik çalışma, kontrollü uygulama ve tekrarlarla eğitmen eşliğinde yürütülür.": [
+  "Krav Maga Türk Academy in Kadıköy, Istanbul offers regular classes, private group training and one-to-one lessons. Instructors guide students through level-appropriate techniques, controlled practice and repetition.",
+  "L’académie Krav Maga Türk à Kadıköy, Istanbul, propose des cours collectifs, des formations pour groupes privés et des cours individuels. Les instructeurs encadrent les exercices techniques adaptés au niveau de chacun, la pratique contrôlée et les répétitions.",
+  "Die Krav Maga Türk Akademie in Kadıköy, Istanbul, bietet reguläre Kurse, individuelles Gruppentraining und Einzelunterricht. Die Trainer begleiten die Teilnehmenden bei niveauangepasster Technik, kontrollierten Übungen und Wiederholungen."
+ ],
+ "Krav Maga, güvenli mesafe ve kontrollü savunma becerilerini geliştirir. Kadıköy’de çocuk, bire bir özel ders ve genel seans eğitimleri sunuyoruz.": [
+  "Krav Maga develops safe-distance and controlled self-defence skills. We offer children's classes, one-to-one lessons and regular sessions in Kadıköy.",
+  "Le Krav Maga développe les compétences de gestion de la distance et de défense contrôlée. À Kadıköy, nous proposons des cours pour enfants, des cours individuels et des séances collectives.",
+  "Krav Maga fördert Sicherheitsabstand und kontrollierte Selbstverteidigung. In Kadıköy bieten wir Kinderkurse, Einzelunterricht und reguläre Trainingseinheiten an."
+ ],
+ "Konum ve İletişim": [
+  "Location and contact",
+  "Adresse et contact",
+  "Standort und Kontakt"
+ ],
+ "WhatsApp ile Bilgi Al": [
+  "Ask on WhatsApp",
+  "Informations sur WhatsApp",
+  "Informationen per WhatsApp"
+ ],
+ "EĞİTİM": [
+  "TRAINING",
+  "FORMATION",
+  "TRAINING"
+ ],
+ "SEÇENEKLERİMİZ": [
+  "OPTIONS",
+  "NOS OPTIONS",
+  "ANGEBOTE"
+ ],
+ "Genel seanslar, kişiye özel eğitim ve çocuklar için kontrollü Krav Maga çalışmaları.": [
+  "Regular classes, individual training and controlled Krav Maga practice for children.",
+  "Cours collectifs, entraînement personnalisé et pratique contrôlée du Krav Maga pour enfants.",
+  "Reguläre Kurse, individuelles Training und kontrollierte Krav Maga Übungen für Kinder."
+ ],
+ "GENEL SEANS": [
+  "GROUP CLASSES",
+  "COURS COLLECTIFS",
+  "GRUPPENKURSE"
+ ],
+ "Ders programı, seans saatleri ve fiyatlar": [
+  "Class schedule, session times and prices",
+  "Programme, horaires et tarifs",
+  "Kursplan, Trainingszeiten und Preise"
+ ],
+ "Programı incele": [
+  "View programme",
+  "Voir le programme",
+  "Programm ansehen"
+ ],
+ "ÖZEL SEANS": [
+  "PRIVATE LESSONS",
+  "COURS PRIVÉS",
+  "EINZELUNTERRICHT"
+ ],
+ "Hedef ve seviyeye göre bire bir teknik eğitim": [
+  "One-to-one technical training tailored to your goals and level",
+  "Entraînement technique individuel adapté à vos objectifs et à votre niveau",
+  "Individuelles Techniktraining nach Ziel und Leistungsstand"
+ ],
+ "Özel dersleri incele": [
+  "View private lessons",
+  "Voir les cours privés",
+  "Einzelunterricht ansehen"
+ ],
+ "ÇOCUK SEANSI": [
+  "CHILDREN'S CLASSES",
+  "COURS POUR ENFANTS",
+  "KINDERKURSE"
+ ],
+ "Çocuklara uygun, güvenli ve kontrollü egzersizler": [
+  "Safe, controlled, age-appropriate exercises",
+  "Exercices sûrs, contrôlés et adaptés aux enfants",
+  "Sichere, kontrollierte und kindgerechte Übungen"
+ ],
+ "Çocuk eğitimini incele": [
+  "View children's training",
+  "Voir les cours pour enfants",
+  "Kindertraining ansehen"
+ ],
+ "ÖĞRENCİ GÖRÜŞLERİ": [
+  "STUDENT TESTIMONIALS",
+  "TÉMOIGNAGES DES ÉLÈVES",
+  "TEILNEHMERSTIMMEN"
+ ],
+ "Ne kadar doğru bir seçim yaptığımı anladım.": [
+  "I realised how right my choice had been.",
+  "J’ai compris à quel point mon choix était judicieux.",
+  "Mir wurde klar, wie richtig meine Entscheidung gewesen war."
+ ],
+ "Yorumun tamamını oku": [
+  "Read full testimonial",
+  "Lire le témoignage complet",
+  "Ganze Bewertung lesen"
+ ],
+ "Krav Maga'nın etkili bir dövüş sistemi olduğunu biliyordum ve eğitim almaya karar verdim. Bülent Çetin Hoca ile tanıştıktan sonra ne kadar doğru bir seçim yaptığımı anladım.": [
+  "I knew Krav Maga was an effective fighting system and decided to train. After meeting instructor Bülent Çetin, I realised how right my choice had been.",
+  "Je savais que le Krav Maga était un système de combat efficace et j’ai décidé de me former. Après avoir rencontré l’instructeur Bülent Çetin, j’ai compris à quel point mon choix était judicieux.",
+  "Ich wusste, dass Krav Maga ein effektives Kampfsystem ist, und beschloss zu trainieren. Nachdem ich Trainer Bülent Çetin kennengelernt hatte, wurde mir klar, wie richtig meine Entscheidung gewesen war."
+ ],
+ "Yönetmen": [
+  "Director",
+  "Réalisateur",
+  "Regisseur"
+ ],
+ "Şimdi antrenörlük yapıyorum…": [
+  "Now I work as an instructor…",
+  "Aujourd’hui, je suis entraîneuse…",
+  "Heute arbeite ich als Trainerin…"
+ ],
+ "Son yedi yıldır devam ediyorum. Şimdi antrenörlük yapıyorum ve bu süreçte akademinin sağladığı olanaklarla özgüvenim büyük ölçüde gelişti.": [
+  "I have been attending for the past seven years. Now I work as an instructor, and the opportunities provided by the academy have greatly improved my confidence.",
+  "Je pratique depuis sept ans. Aujourd’hui, je suis entraîneuse, et les possibilités offertes par l’académie m’ont permis de gagner considérablement en confiance.",
+  "Ich trainiere seit sieben Jahren. Heute arbeite ich als Trainerin, und dank der Möglichkeiten der Akademie hat sich mein Selbstvertrauen erheblich entwickelt."
+ ],
+ "Mimar": [
+  "Architect",
+  "Architecte",
+  "Architektin"
+ ],
+ "İletişim": [
+  "Contact",
+  "Contact",
+  "Kontakt"
+ ],
+ "Genel Krav Maga seansları, gruplara özel eğitimler, bire bir özel dersler, çocuk eğitimleri, yakın koruma ve kurumsal güvenlik programları hakkında bilgi almak için bizimle iletişime geçebilirsiniz.": [
+  "Contact us for information about regular Krav Maga sessions, private group training, one-to-one lessons, children's classes, close protection and corporate security programmes.",
+  "Contactez-nous pour obtenir des informations sur les séances collectives de Krav Maga, les formations pour groupes privés, les cours individuels, les cours pour enfants, la protection rapprochée et les programmes de sécurité en entreprise.",
+  "Kontaktieren Sie uns für Informationen über reguläre Krav Maga Kurse, private Gruppenschulungen, Einzelunterricht, Kinderkurse, Personenschutz und Programme zur Unternehmenssicherheit."
+ ],
+ "Telefonla ara": [
+  "Call us",
+  "Appelez-nous",
+  "Anrufen"
+ ],
+ "· Eğitim, program ve randevu bilgileri": [
+  "· Training, schedules and appointments",
+  "· Formation, horaires et rendez-vous",
+  "· Training, Termine und Beratung"
+ ],
+ "Grup eğitimleri • Özel ders • Kids Defense": [
+  "Group classes • Private lessons • Kids Defense",
+  "Cours collectifs • Cours privés • Kids Defense",
+  "Gruppenkurse • Einzelunterricht • Kids Defense"
+ ],
+ "LOKASYON": [
+  "LOCATION",
+  "ADRESSE",
+  "STANDORT"
+ ],
+ "WhatsApp'tan Yaz": [
+  "Message us on WhatsApp",
+  "Écrivez-nous sur WhatsApp",
+  "Per WhatsApp schreiben"
+ ],
+ "Yol tarifi": [
+  "Directions",
+  "Itinéraire",
+  "Wegbeschreibung"
+ ],
+ "Krav Maga Türk Akademi – Haritada konumumuz": [
+  "Krav Maga Türk Academy – Our location",
+  "Académie Krav Maga Türk – Notre emplacement",
+  "Krav Maga Türk Akademie – Unser Standort"
+ ],
+ "Google Maps ile yol tarifi al": [
+  "Get directions with Google Maps",
+  "Itinéraire avec Google Maps",
+  "Route mit Google Maps"
+ ],
+ "Google Öğrenci Yorumları": [
+  "Google student reviews",
+  "Avis des élèves sur Google",
+  "Google-Bewertungen"
+ ],
+ "· 258 değerlendirme": [
+  "· 258 reviews",
+  "· 258 avis",
+  "· 258 Bewertungen"
+ ],
+ "6 Aralık 2026 tarihinde görülen genel işletme puanı. Aşağıdaki kartlar yorumlarda öne çıkan temaların Türkçe özetleridir; birebir yorum alıntısı veya ayrı ayrı yıldız puanı değildir.": [
+  "Overall business rating observed on 6 December 2026. The cards below are translated summaries of review themes, not direct quotations or individual star ratings.",
+  "Note globale de l’établissement constatée le 6 décembre 2026. Les cartes ci-dessous sont des résumés traduits des thèmes des avis, et non des citations exactes ni des notes individuelles.",
+  "Gesamtbewertung des Unternehmens vom 6. Dezember 2026. Die folgenden Karten sind übersetzte Zusammenfassungen von Bewertungsthemen, keine wörtlichen Zitate oder Einzelbewertungen."
+ ],
+ "Yeni başlayanlara destek": [
+  "Support for beginners",
+  "Soutien aux débutants",
+  "Unterstützung für Anfänger"
+ ],
+ "Sabırlı eğitmenler, öğrencilerle birebir ilgileniyor ve tekniklerin öğrenilmesine yardımcı oluyor.": [
+  "Patient instructors offer individual attention and help students learn techniques.",
+  "Des instructeurs patients accompagnent chaque élève et l’aident à apprendre les techniques.",
+  "Geduldige Trainer gehen individuell auf die Teilnehmenden ein und helfen beim Erlernen der Techniken."
+ ],
+ "Özel ders deneyimi": [
+  "Private lesson experience",
+  "Expérience des cours privés",
+  "Erfahrung im Einzelunterricht"
+ ],
+ "Birlikte özel ders alan ziyaretçiler, eğitmenin öğretme becerisini olumlu değerlendiriyor.": [
+  "Visitors who attended private lessons together praise the instructor's teaching skills.",
+  "Les visiteurs ayant suivi ensemble des cours privés apprécient les compétences pédagogiques de l’instructeur.",
+  "Besucher, die gemeinsam Privatunterricht genommen haben, loben die pädagogischen Fähigkeiten des Trainers."
+ ],
+ "İngilizce iletişim": [
+  "Communication in English",
+  "Communication en anglais",
+  "Kommunikation auf Englisch"
+ ],
+ "Türkçe bilmeyen katılımcılar için eğitmen ve yardımcıların İngilizce desteği öne çıkıyor.": [
+  "English-language assistance from instructors and assistants stands out for non-Turkish speakers.",
+  "L’aide en anglais des instructeurs et de leurs assistants est appréciée par les participants non turcophones.",
+  "Die englischsprachige Unterstützung durch Trainer und Assistenten wird von Teilnehmenden ohne Türkischkenntnisse hervorgehoben."
+ ],
+ "Düzenli ve sıcak ortam": [
+  "Organised, welcoming environment",
+  "Ambiance organisée et accueillante",
+  "Organisierte, einladende Atmosphäre"
+ ],
+ "İyi organize edilmiş dersler ve katılımcıları karşılayan sıcak bir atmosfer vurgulanıyor.": [
+  "Well-organised classes and a welcoming atmosphere are highlighted.",
+  "Les cours bien organisés et l’ambiance accueillante sont mis en avant.",
+  "Gut organisierte Kurse und eine freundliche Atmosphäre werden hervorgehoben."
+ ],
+ "Google'daki orijinal yorumları gör": [
+  "Read the original Google reviews",
+  "Lire les avis originaux sur Google",
+  "Originalbewertungen auf Google lesen"
+ ],
+ "E-posta ile bize yazın": [
+  "Contact us by email",
+  "Écrivez-nous par e-mail",
+  "Kontakt per E-Mail"
+ ],
+ "Mesajınız, sayfadan ayrılmadan güvenli bağlantıyla doğrudan bize iletilir.": [
+  "Your message is sent directly to us over a secure connection without leaving this page.",
+  "Votre message nous est transmis directement via une connexion sécurisée, sans quitter cette page.",
+  "Ihre Nachricht wird direkt über eine sichere Verbindung an uns gesendet, ohne diese Seite zu verlassen."
+ ],
+ "Adınız": [
+  "Your name",
+  "Votre nom",
+  "Ihr Name"
+ ],
+ "E-posta adresiniz": [
+  "Your email address",
+  "Votre adresse e-mail",
+  "Ihre E-Mail-Adresse"
+ ],
+ "Açıklama": [
+  "Message",
+  "Message",
+  "Nachricht"
+ ],
+ "Adınız, e-posta adresiniz ve mesajınız yalnızca iletişim talebinizi değerlendirmek ve yanıtlamak amacıyla işlenir. Ayrıntılar:": [
+  "Your name, email address and message are processed solely to assess and respond to your enquiry. Details:",
+  "Votre nom, votre adresse e-mail et votre message sont traités uniquement pour examiner votre demande et y répondre. Détails :",
+  "Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht werden ausschließlich zur Bearbeitung und Beantwortung Ihrer Anfrage verarbeitet. Einzelheiten:"
+ ],
+ "KVKK İletişim Formu Aydınlatma Metni": [
+  "Contact form privacy notice (KVKK)",
+  "Notice de confidentialité du formulaire (KVKK)",
+  "Datenschutzhinweis zum Kontaktformular (KVKK)"
+ ],
+ "E-posta Gönder": [
+  "Send email",
+  "Envoyer",
+  "E-Mail senden"
+ ],
+ "Gönderim doğrudan yapılır; e-posta uygulaması açılmaz.": [
+  "Your message is sent directly; no email app opens.",
+  "L’envoi est direct, sans ouvrir d’application de messagerie.",
+  "Die Nachricht wird direkt gesendet; es öffnet sich kein E-Mail-Programm."
+ ]
+};
