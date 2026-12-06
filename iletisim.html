@@ -286,6 +286,65 @@ html,body{max-width:100%;overflow-x:hidden}
 @media(max-width:750px){.kmt-mail-form{padding:17px}.kmt-mail-fields{grid-template-columns:1fr}.kmt-mail-field-wide{grid-column:auto}}
 </style>
 <style id="kmt-brand-patch-20261121">/* Updated academy logo, 2026-11-21 */</style>
+<style id="kmt-contact-compact-20261206">
+/* Contact page only: compact cards and responsive spacing. */
+.kmt-contact .kmt-contact-wrap{padding:28px 0 28px}
+.kmt-contact .kmt-kicker{margin-bottom:6px}
+.kmt-contact h1{margin-bottom:10px;font-size:clamp(28px,4vw,42px)}
+.kmt-contact .kmt-line{height:3px;margin-bottom:12px;width:48px}
+.kmt-contact .kmt-contact-intro{max-width:860px;line-height:1.5;font-size:15px}
+.kmt-contact .kmt-contact-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;max-width:100%}
+.kmt-contact .kmt-contact-card{min-height:0;padding:12px 14px}
+.kmt-contact .kmt-contact-card span{margin-bottom:4px}
+.kmt-contact .kmt-contact-card strong{margin-bottom:3px}
+.kmt-contact .kmt-contact-card p{line-height:1.4;color:#aaa}
+.kmt-contact .kmt-contact-actions{gap:8px;margin-top:12px}
+.kmt-contact .kmt-btn{min-height:44px;padding:8px 14px;text-align:center;line-height:1.25}
+.kmt-contact .kmt-location-map,.kmt-contact .kmt-google-reviews,.kmt-contact .kmt-mail-form{max-width:100%;margin-top:16px;padding:14px}
+.kmt-contact .kmt-location-map h2,.kmt-contact .kmt-google-reviews h2,.kmt-contact .kmt-mail-form h2{font-size:19px;line-height:1.25;margin:0 0 8px}
+.kmt-contact .kmt-location-map iframe{height:280px}
+.kmt-contact .kmt-location-map .kmt-btn{margin-top:8px}
+.kmt-contact .kmt-google-word{margin-bottom:5px;font-size:13px}
+.kmt-contact .kmt-review-rating{gap:6px;margin-bottom:7px;font-size:14px}
+.kmt-contact .kmt-google-reviews p{margin:0 0 8px;line-height:1.45}
+.kmt-contact .kmt-review-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0}
+.kmt-contact .kmt-review-theme{aspect-ratio:auto;min-height:0;justify-content:flex-start;padding:10px}
+.kmt-contact .kmt-review-theme h3{margin:0 0 5px;font-size:13px}
+.kmt-contact .kmt-review-theme p{margin:0;font-size:12px;line-height:1.45}
+.kmt-contact .kmt-mail-form>p{margin-bottom:10px;line-height:1.45}
+.kmt-contact .kmt-mail-fields{gap:9px}
+.kmt-contact .kmt-mail-field{min-width:0;gap:4px}
+.kmt-contact .kmt-mail-field input,.kmt-contact .kmt-mail-field textarea{min-height:44px;padding:9px;font-size:16px}
+.kmt-contact .kmt-mail-field textarea{min-height:88px}
+.kmt-contact .kmt-mail-privacy{margin-top:8px!important}
+.kmt-contact .kmt-mail-form .kmt-btn{margin-top:10px}
+.kmt-contact .kmt-mail-help{margin-top:6px}
+.kmt-contact .kmt-mail-form-status:empty{display:none}
+@media(max-width:750px){
+ .kmt-contact .kmt-contact-wrap{padding:12px 0 18px}
+ .kmt-contact .kmt-kicker{font-size:10px;letter-spacing:1.3px}
+ .kmt-contact h1{font-size:28px;margin-bottom:8px}
+ .kmt-contact .kmt-line{margin-bottom:10px}
+ .kmt-contact .kmt-contact-intro{max-width:none;font-size:14px;line-height:1.45}
+ .kmt-contact .kmt-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+ .kmt-contact .kmt-contact-card{padding:10px;min-width:0}
+ .kmt-contact .kmt-contact-card:last-child{grid-column:1/-1}
+ .kmt-contact .kmt-contact-card strong{font-size:14px}
+ .kmt-contact .kmt-contact-card p{font-size:12px}
+ .kmt-contact .kmt-contact-card a[href^="https://wa.me/"]{white-space:nowrap;font-variant-numeric:tabular-nums}
+ .kmt-contact .kmt-contact-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:9px}
+ .kmt-contact .kmt-contact-actions .kmt-btn{width:100%;min-width:0;padding:8px 6px}
+ .kmt-contact .kmt-location-map,.kmt-contact .kmt-google-reviews,.kmt-contact .kmt-mail-form{margin-top:12px;padding:10px}
+ .kmt-contact .kmt-location-map h2,.kmt-contact .kmt-google-reviews h2,.kmt-contact .kmt-mail-form h2{font-size:16px}
+ .kmt-contact .kmt-location-map iframe{height:220px}
+ .kmt-contact .kmt-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .kmt-contact .kmt-review-theme{padding:9px}
+ .kmt-contact .kmt-google-reviews>p{font-size:12px}
+ .kmt-contact .kmt-mail-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .kmt-contact .kmt-mail-field-wide{grid-column:1/-1}
+}
+@media(max-width:360px){.kmt-contact .kmt-contact-card{padding:8px}.kmt-contact .kmt-contact-card strong{font-size:13px}.kmt-contact .kmt-mail-fields{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
