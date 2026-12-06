@@ -315,7 +315,7 @@
                 <a href="/ozel-dersler">Özel Dersler</a>
                 <a href="/cocuk-krav-maga">Çocuk Dersleri</a>
                 <a href="/online-akademi">Online Eğitim</a>
-                <a href="/icerikler">Krav Maga İçerikler</a>
+                <a href="/icerikler">Krav Maga İçerikleri</a>
                 
               </div>
             </div>

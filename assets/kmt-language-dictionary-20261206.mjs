@@ -54,7 +54,7 @@ export default {
   "Formation en ligne",
   "Online-Training"
  ],
- "Krav Maga İçerikler": [
+ "Krav Maga İçerikleri": [
   "Krav Maga resources",
   "Ressources Krav Maga",
   "Krav Maga Inhalte"
@@ -324,7 +324,7 @@ export default {
   "Soutien aux débutants",
   "Unterstützung für Anfänger"
  ],
- "Sabırlı eğitmenler, öğrencilerle birebir ilgileniyor ve tekniklerin öğrenilmesine yardımcı oluyor.": [
+ "Sabırlı eğitmenler, öğrencilerle bire bir ilgileniyor ve tekniklerin öğrenilmesine yardımcı oluyor.": [
   "Patient instructors offer individual attention and help students learn techniques.",
   "Des instructeurs patients accompagnent chaque élève et l’aident à apprendre les techniques.",
   "Geduldige Trainer gehen individuell auf die Teilnehmenden ein und helfen beim Erlernen der Techniken."
