@@ -339,15 +339,28 @@ html,body{max-width:100%;overflow-x:hidden}
 .kmt-google-reviews{max-width:860px;margin:30px 0 0;padding:19px;border:1px solid var(--border);border-radius:10px;background:#101010}
 .kmt-google-reviews h2{margin:0 0 10px;color:#fff;font-size:21px}
 .kmt-google-reviews p{margin:0 0 14px;color:#bbb;font-size:13px;line-height:1.6}
-.kmt-google-reviews .kmt-google-word{display:inline-block;margin-bottom:10px;font:600 16px Arial,sans-serif;color:#fff}
+.kmt-google-word{display:inline-block;margin-bottom:10px;font:600 16px Arial,sans-serif;color:#fff}
+.kmt-review-rating{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:10px;color:#fff;font-size:16px;font-weight:800}
+.kmt-review-stars{color:#ffca28;letter-spacing:2px}
+.kmt-review-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.kmt-review-theme{min-width:0;min-height:150px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:12px;border:1px solid #533034;border-radius:8px;background:#171717;overflow-wrap:anywhere}
+.kmt-review-theme h3{font-size:14px;color:#fff;margin:0 0 8px;line-height:1.35}
+.kmt-review-theme p{font-size:12px;margin:0;line-height:1.55}
 .kmt-google-reviews .kmt-btn{margin-top:4px}
-@media(max-width:750px){.kmt-google-reviews{padding:14px}}
+@media(max-width:750px){.kmt-google-reviews{padding:14px}.kmt-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kmt-review-theme{aspect-ratio:auto;min-height:150px}}
 </style>
     <section class="kmt-google-reviews" id="kmt-google-reviews" aria-labelledby="kmt-google-reviews-title">
       <span class="kmt-google-word" translate="no">Google Maps</span>
       <h2 id="kmt-google-reviews-title">Google Öğrenci Yorumları</h2>
-      <p>Krav Maga Türk Akademi hakkındaki gerçek öğrenci ve ziyaretçi değerlendirmelerini Google Maps üzerinden inceleyebilirsiniz.</p>
-      <a class="kmt-btn kmt-btn-red" href="https://www.google.com/maps?cid=11436005464902541453" target="_blank" rel="noopener noreferrer">Google yorumlarını gör</a>
+      <div class="kmt-review-rating"><span class="kmt-review-stars" aria-label="5 yıldız">★★★★★</span><strong>5,0 / 5</strong><span>· 258 değerlendirme</span></div>
+      <p>6 Aralık 2026 tarihinde görülen genel işletme puanı. Aşağıdaki kartlar yorumlarda öne çıkan temaların Türkçe özetleridir; birebir yorum alıntısı veya ayrı ayrı yıldız puanı değildir.</p>
+      <div class="kmt-review-grid">
+        <article class="kmt-review-theme"><h3>Yeni başlayanlara destek</h3><p>Sabırlı eğitmenler, öğrencilerle birebir ilgileniyor ve tekniklerin öğrenilmesine yardımcı oluyor.</p></article>
+        <article class="kmt-review-theme"><h3>Özel ders deneyimi</h3><p>Birlikte özel ders alan ziyaretçiler, eğitmenin öğretme becerisini olumlu değerlendiriyor.</p></article>
+        <article class="kmt-review-theme"><h3>İngilizce iletişim</h3><p>Türkçe bilmeyen katılımcılar için eğitmen ve yardımcıların İngilizce desteği öne çıkıyor.</p></article>
+        <article class="kmt-review-theme"><h3>Düzenli ve sıcak ortam</h3><p>İyi organize edilmiş dersler ve katılımcıları karşılayan sıcak bir atmosfer vurgulanıyor.</p></article>
+      </div>
+      <a class="kmt-btn kmt-btn-red" href="https://www.google.com/maps?cid=11436005464902541453" target="_blank" rel="noopener noreferrer">Google'daki orijinal yorumları gör</a>
     </section>
     <form class="kmt-mail-form" id="kmt-mail-form">
 <h2>E-posta ile bize yazın</h2>
