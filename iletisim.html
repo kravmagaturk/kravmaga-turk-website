@@ -274,6 +274,13 @@ html,body{max-width:100%;overflow-x:hidden}
   .kmt-contact h1{font-size:26px}
 }
 </style>
+<style id="kmt-location-map-style">
+.kmt-location-map{max-width:860px;margin:30px 0 0;padding:19px;border:1px solid var(--border);border-radius:10px;background:rgba(12,12,12,.92)}
+.kmt-location-map h2{margin:0 0 12px;color:#fff;font-size:21px}
+.kmt-location-map iframe{display:block;width:100%;height:360px;border:0;border-radius:8px;background:#101010}
+.kmt-location-map .kmt-btn{margin-top:12px}
+@media(max-width:750px){.kmt-location-map{padding:14px}.kmt-location-map iframe{height:300px}}
+</style>
 <style id="kmt-mail-form-style">
 .kmt-mail-form{max-width:860px;margin:30px 0 0;padding:22px;border:1px solid var(--border);border-radius:10px;background:rgba(12,12,12,.92)}.kmt-mail-form h2{margin:0 0 6px;color:#fff;font-size:21px}.kmt-mail-form>p{margin:0 0 18px;color:#999;font-size:13px}.kmt-mail-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.kmt-mail-field{display:flex;flex-direction:column;gap:6px}.kmt-mail-field-wide{grid-column:1/-1}.kmt-mail-field label{color:#ddd;font-size:12px;font-weight:800}.kmt-mail-field input,.kmt-mail-field textarea{width:100%;min-height:46px;padding:12px;border:1px solid #3a3a3a;border-radius:6px;background:#080808;color:#fff;font:inherit}.kmt-mail-field textarea{min-height:120px;resize:vertical}.kmt-mail-field input:focus,.kmt-mail-field textarea:focus{outline:2px solid rgba(232,24,34,.6);border-color:var(--red)}.kmt-mail-form .kmt-btn{margin-top:15px;cursor:pointer}.kmt-mail-help{display:block;margin-top:9px;color:#777;font-size:11px}.kmt-mail-form-status{min-height:1.3em;margin:8px 0 0;color:#bbb;font-size:12px}.kmt-mail-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}.kmt-mail-privacy{margin:12px 0 0!important;font-size:12px!important;line-height:1.55;color:#bfc4c7!important}.kmt-mail-privacy a{color:#fff;text-decoration:underline;text-decoration-color:#e30620;text-underline-offset:3px}.kmt-mail-privacy a:focus-visible{outline:2px solid #e30620;outline-offset:3px}
 @media(max-width:750px){.kmt-mail-form{padding:17px}.kmt-mail-fields{grid-template-columns:1fr}.kmt-mail-field-wide{grid-column:auto}}
@@ -323,6 +330,11 @@ html,body{max-width:100%;overflow-x:hidden}
          href="https://www.google.com/maps/search/?api=1&amp;query=Krav%20Maga%20T%C3%BCrk%2C%20Osmana%C4%9Fa%20Mahallesi%2C%20Yo%C4%9Furt%C3%A7u%20%C5%9E%C3%BCkr%C3%BC%20Sokak%20No%3A19%2C%2034714%20Kad%C4%B1k%C3%B6y%20%2F%20%C4%B0stanbul"
          target="_blank" rel="noopener">Yol tarifi</a>
     </div>
+    <section class="kmt-location-map" id="kmt-location-map" aria-labelledby="kmt-location-map-title">
+      <h2 id="kmt-location-map-title">Haritada konumumuz</h2>
+      <iframe title="Krav Maga Türk Kadıköy Google Haritası" src="https://maps.google.com/maps?q=Krav%20Maga%20T%C3%BCrk%2C%20Osmana%C4%9Fa%20Mahallesi%2C%20Yo%C4%9Furt%C3%A7u%20%C5%9E%C3%BCkr%C3%BC%20Sokak%20No%3A19%2C%2034714%20Kad%C4%B1k%C3%B6y%20%2F%20%C4%B0stanbul&amp;z=17&amp;output=embed" width="860" height="360" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="kmt-btn kmt-btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Krav%20Maga%20T%C3%BCrk%2C%20Osmana%C4%9Fa%20Mahallesi%2C%20Yo%C4%9Furt%C3%A7u%20%C5%9E%C3%BCkr%C3%BC%20Sokak%20No%3A19%2C%2034714%20Kad%C4%B1k%C3%B6y%20%2F%20%C4%B0stanbul" target="_blank" rel="noopener">Google Maps ile yol tarifi al</a>
+    </section>
     <form class="kmt-mail-form" id="kmt-mail-form">
 <h2>E-posta ile bize yazın</h2>
 <p>Mesajınız, sayfadan ayrılmadan güvenli bağlantıyla doğrudan bize iletilir.</p>
