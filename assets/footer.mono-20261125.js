@@ -348,7 +348,7 @@
           </div>
           <div class="kmt-footer-info">
             <a href="/iletisim">İLETİŞİM</a>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6ztepe%20Ba%C4%9Fdat%20Caddesi%20No%3A%20167%2FBlok%2034730%20Kad%C4%B1k%C3%B6y-%C4%B0stanbul" target="_blank" rel="noopener">Göztepe Bağdat Caddesi No: 167/Blok 34730 Kadıköy-İstanbul</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6ztepe%20Ba%C4%9Fdat%20Caddesi%20No%3A%20167%2FB%20Blok%2034730%20Kad%C4%B1k%C3%B6y-%C4%B0stanbul" target="_blank" rel="noopener">Göztepe Bağdat Caddesi No: 167/B Blok 34730 Kadıköy-İstanbul</a>
             <a href="https://www.instagram.com/kravmagaturk" target="_blank" rel="noopener">INSTAGRAM</a>
             <a href="https://www.youtube.com/@KravMagaTurk" target="_blank" rel="noopener">YOUTUBE</a>
           </div>
