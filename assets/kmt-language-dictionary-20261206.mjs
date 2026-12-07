@@ -34,10 +34,10 @@ export default {
   "Références",
   "Referenzen"
  ],
- "Dersler, Seanslar ve Fiyatlar": [
-  "Classes, sessions and prices",
-  "Cours, séances et tarifs",
-  "Kurse, Termine und Preise"
+ "Krav Maga Grup Eğitimleri": [
+  "Krav Maga group training",
+  "Cours collectifs de Krav Maga",
+  "Krav Maga Gruppentraining"
  ],
  "Özel Dersler": [
   "Private lessons",
