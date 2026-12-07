@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/brand/logo-1948.png">
+<link rel="apple-touch-icon" href="/assets/brand/logo-1948.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Online Eğitim | Krav Maga Türk</title>
+<link rel="canonical" href="https://kravmaga.com.tr/online-akademi">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Krav Maga T&#252;rk">
+<meta property="og:title" content="Online Eğitim | Krav Maga Türk">
+<meta property="og:description" content="Krav Maga Türk Online Eğitim: Basic Combatives, The Best Defense, materyal eğitimleri, seviye test hazırlığı ve ilerleme takibi.">
+<meta property="og:url" content="https://kravmaga.com.tr/online-akademi">
+<meta property="og:image" content="https://kravmaga.com.tr/assets/social/online-akademi-1200x630.jpg?v=20261001">
+<meta property="og:image:secure_url" content="https://kravmaga.com.tr/assets/social/online-akademi-1200x630.jpg?v=20261001">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Krav Maga Turk Online Akademi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Online Eğitim | Krav Maga Türk">
+<meta name="twitter:description" content="Krav Maga Türk Online Eğitim: Basic Combatives, The Best Defense, materyal eğitimleri, seviye test hazırlığı ve ilerleme takibi.">
+<meta name="twitter:image" content="https://kravmaga.com.tr/assets/social/online-akademi-1200x630.jpg?v=20261001">
+<meta name="description" content="Krav Maga Türk Online Eğitim: Basic Combatives, The Best Defense, materyal eğitimleri, seviye test hazırlığı ve ilerleme takibi.">
+<link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css">
+<script src="https://cdn.plyr.io/3.7.8/plyr.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<style>
+:root{--bg:#050505;--panel:#0d0d0d;--panel2:#121212;--red:#e81822;--text:#f5f5f5;--muted:#969696;--line:#282828;--ok:#52c77a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topin{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:.5px}.brand b{color:var(--red)}
+.actions{display:flex;align-items:center;gap:10px}.btn{border:1px solid #333;background:#111;color:#fff;border-radius:7px;padding:11px 16px;font-weight:800;cursor:pointer}.btn.red{background:var(--red);border-color:var(--red)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.hero{padding:52px 0 32px;background:radial-gradient(circle at 85% 0,rgba(232,24,34,.18),transparent 34%)}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1;margin:0 0 14px}.hero p{max-width:780px;color:#aaa;line-height:1.7;margin:0}
+.status{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}.pill{padding:8px 11px;border:1px solid #333;border-radius:999px;font-size:12px;color:#bbb}.pill.ok{border-color:#245b37;color:#9be9b6}
+.loginBox{margin-top:22px;padding:18px;background:#10090a;border:1px solid #422126;border-radius:10px}.loginBox h3{margin:0 0 8px}.loginBox p{font-size:13px;margin-bottom:14px}.loginFields{display:grid;grid-template-columns:1fr 1fr auto;gap:9px}.loginFields input{min-width:0;background:#09090a;color:#fff;border:1px solid #38383d;border-radius:6px;padding:12px 13px;font-size:14px}.loginMsg{font-size:12px;margin-top:10px;color:#aaa}.loginMsg.error{color:#ff9090}
+.layout{display:grid;grid-template-columns:330px 1fr;gap:22px;padding:24px 0 70px}.side,.main{min-width:0}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sidehead{padding:18px;border-bottom:1px solid var(--line)}.sidehead strong{display:block}.sidehead small{color:var(--muted)}
+.sectionBtn{width:100%;text-align:left;border:0;border-bottom:1px solid #1f1f1f;background:transparent;color:#ddd;padding:15px 18px;font-weight:800;cursor:pointer}.sectionBtn.active{background:#151515;color:#fff;border-left:3px solid var(--red)}
+.module{padding:16px 18px;border-bottom:1px solid #1f1f1f}.module h3{margin:0 0 9px;font-size:15px}.lesson{display:flex;justify-content:space-between;gap:8px;padding:8px 0;color:#aaa;font-size:13px;cursor:pointer}.lesson:hover{color:#fff}.lesson.locked{opacity:.45;cursor:default}.lesson.done{color:#9be9b6}.lesson span:last-child{white-space:nowrap}
+.playerWrap{padding:18px}.now{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:13px}.now h2{margin:0;font-size:22px}.now p{margin:5px 0 0;color:var(--muted);font-size:13px}.now #nowAccess{color:#fff;font-weight:700;white-space:normal;text-align:center}.videoBox{position:relative;background:#000;border-radius:10px;overflow:hidden;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}.videoBox video{width:100%;height:100%}
+.empty{color:#888;text-align:center;padding:70px 25px}.progressGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:18px;border-top:1px solid var(--line)}.metric{background:var(--panel2);border:1px solid #252525;border-radius:9px;padding:15px}.metric b{font-size:22px;display:block}.metric span{font-size:11px;color:#888}
+.info{padding:18px;border-top:1px solid var(--line);color:#aaa;line-height:1.65;font-size:13px}.hidden{display:none!important}.special{color:#ffbd72}.error{color:#ff8d8d}.footerNote{padding:0 0 60px;color:#666;font-size:12px;text-align:center}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{order:1}.main{order:2}.side #lessonList{max-height:420px;overflow-y:auto;overscroll-behavior:contain}.progressGrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{width:min(100% - 20px,1200px)}.hero{padding-top:35px}.topin{min-height:60px;flex-wrap:wrap;padding:8px 0}.brand{font-size:13px}.actions{width:100%;flex-wrap:wrap}.actions .btn{font-size:12px;padding:8px 10px}.actions .userText{display:none}.side #lessonList{max-height:330px}.progressGrid{grid-template-columns:1fr 1fr}.now{display:block}.loginFields{grid-template-columns:1fr}.loginFields .btn{width:100%}}
+/* Keep Plyr's generated wrapper inside the lesson column. */
+.layout>.main,.playerWrap{min-width:0;max-width:100%}
+.now{flex-wrap:wrap}.now>div{min-width:0;flex:1 1 220px}.now #nowAccess{max-width:100%;overflow-wrap:anywhere}
+#videoBox{width:100%;max-width:100%;max-height:72vh;min-height:0;background:#000}
+#videoBox>.plyr{width:100%;height:100%;max-width:100%;min-width:0;flex:1 1 0}
+#videoBox .plyr__video-wrapper{width:100%;height:100%;aspect-ratio:auto!important;background:#000}
+#videoBox video{display:block;width:100%;height:100%;max-width:100%;object-fit:contain!important;object-position:center}
+#videoBox .plyr__poster{background-size:contain}
+#videoBox .plyr--fullscreen-active{max-height:none!important;height:100%!important}
+@media(max-width:760px){.now{gap:8px}.now h2{font-size:19px}.now #nowAccess{font-size:11px;text-align:left}.playerWrap{padding:12px}#videoBox{max-height:65vh}}
+
+/* KMT SUP: mobile video headings, control layout and overflow correction */
+@media(max-width:760px){
+html,body{max-width:100%;overflow-x:clip}
+.wrap,.layout,.side,.main,.main .card,.playerWrap{min-width:0;max-width:100%;box-sizing:border-box}
+.now{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+.now>div{width:100%;max-width:100%;min-width:0!important}
+.now h2,.now p{max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:normal;position:static!important}
+.now #nowAccess{display:block;justify-self:start;max-width:100%;min-width:0;white-space:normal!important;overflow-wrap:anywhere;text-align:left!important}
+#videoBox{width:100%;max-width:100%;min-width:0;height:auto;overflow:hidden}
+#videoBox .plyr,#videoBox video{min-width:0;max-width:100%}
+.kmtsp{max-width:100%;min-width:0;width:100%}
+}
+</style>
+<style id="kmt-smart-academy-player-20261109">
+/* Isolated controls; preserves video permissions, lesson lists and member records. */
+.kmtSmart{margin-top:13px;padding:15px;background:#15181e;border:1px solid #373c48;border-radius:12px}
+.kmtSmartTop{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;margin-bottom:11px}
+.kmtSmartEyebrow{color:#ff7884;font-size:11px;font-weight:900;letter-spacing:1.3px}
+.kmtSmartId{font-size:12px;color:#b7bcc7}
+.kmtSmartControls{display:grid;grid-template-columns:1.2fr 1fr 1.2fr 1fr 1.2fr;gap:7px}
+.kmtSmartBtn{min-height:46px;padding:9px 6px;border:1px solid #4a5360;border-radius:9px;background:#262b35;color:#fff;font:700 12px/1.2 Arial,Helvetica,sans-serif;cursor:pointer}
+.kmtSmartBtn.primary{background:#dc2939;border-color:#dc2939;font-size:13px}
+.kmtSmartBtn:disabled{opacity:.4;cursor:not-allowed}
+.kmtSmartBtn:focus-visible,.kmtSmartSeek:focus-visible,.kmtSmartTools select:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.kmtSmartSeek{display:block;width:100%;accent-color:#e81822;margin:14px 0 2px;cursor:pointer}
+.kmtSmartSeek:disabled{opacity:.45;cursor:default}
+.kmtSmartTimes{display:flex;justify-content:space-between;color:#b4bac4;font:12px Arial,sans-serif}
+.kmtSmartTools{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:12px}
+.kmtSmartTools label{display:flex;align-items:center;gap:7px;font-size:12px;color:#c5cbd4}
+.kmtSmartTools select{min-height:38px;padding:7px 10px;border:1px solid #4b5562;border-radius:8px;background:#252c36;color:#fff}
+.kmtSmartTools .kmtSmartBtn{min-height:38px;padding:8px 12px}
+.kmtSmartInfo{margin:10px 0 0;font-size:12px;line-height:1.5;color:#b3bac4}
+.kmtChapterList{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.kmtChapterList button{padding:9px 11px;border:1px solid #4a5360;border-radius:8px;background:#242a33;color:#fff;cursor:pointer;font:700 12px Arial,sans-serif}
+.kmtChapterList button.active{border-color:#e81822;background:#44242a}
+.kmt-smart-player-ready .videoBox{border:1px solid #343945}
+@media(max-width:620px){
+ .kmtSmart{padding:10px;border-radius:10px;margin-top:9px}
+ .kmtSmartControls{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .kmtSmartControls .kmtSmartBtn{min-height:42px;padding:7px 4px;font-size:11px}
+ .kmtSmartControls .kmtSmartBtn:first-child{grid-column:1/2}
+ .kmtSmartControls .kmtSmartBtn:nth-child(2){grid-column:2/3}
+ .kmtSmartControls .kmtSmartBtn:nth-child(3){grid-column:3/4}
+ .kmtSmartControls .kmtSmartBtn:nth-child(4){grid-column:1/2}
+ .kmtSmartControls .kmtSmartBtn:nth-child(5){grid-column:2/4}
+ .kmtSmartTools{gap:6px}
+ .kmtSmartInfo{font-size:11px}
+ .playerWrap{padding:11px}
+}
+</style>
+<style id="kmt-academy-list-player-20261207">
+/* Category accordion with a single player above its own lesson list. */
+.layout{display:block;padding-top:20px}
+.layout>.main{margin-top:14px}
+.layout:not(.has-selection)>.main .playerWrap{display:none}
+.categoryPanel{min-width:0;padding:0 10px 10px}
+.categoryPanel>.main{max-width:900px;margin:12px auto}
+.categoryLessons{min-width:0}
+.sectionBtn{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sectionBtn .sectionCount{display:flex;align-items:center;gap:9px;flex:none;color:#aaa;font-size:12px}
+.sectionBtn[aria-expanded="true"] .sectionArrow{transform:rotate(90deg)}
+.sectionBtn .sectionArrow{display:inline-block;color:#ddd}
+.categoryPanel .module{padding:12px 10px}
+.categoryPanel .module:last-child{border-bottom:0}
+.categoryPanel .lesson{width:100%;text-align:left;font:inherit;font-size:13px;background:transparent;border:1px solid transparent;border-radius:6px;padding:9px 8px;align-items:center;min-height:40px}
+.categoryPanel .lesson>span:first-child{min-width:0;overflow-wrap:anywhere}
+.categoryPanel .lesson.locked{cursor:default}
+.categoryPanel .lesson.selected{border-color:#e81822;background:#241215;color:#fff;font-weight:800}
+.categoryPanel .lesson.selected>span:last-child{color:#ff9ca2}
+.categoryPanel .lesson:focus-visible,.sectionBtn:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+.categoryPanel .videoBox:not(.has-video) .plyr{display:none!important}
+.categoryPanel .videoBox,.categoryPanel .playerWrap{scroll-margin-top:90px}
+.now #nowAccess,.sidehead #accessText{display:none}
+.now p:empty,.loginMsg:empty{display:none}
+.empty{padding:20px}
+@media(max-width:900px){.layout{padding-bottom:36px}.categoryPanel{padding:0 6px 6px}.categoryPanel>.main{margin:8px auto}.categoryPanel .module{padding:10px 6px}}
+@media(max-width:620px){.sectionBtn{padding:13px 12px}.categoryPanel .lesson{min-height:44px}.categoryPanel .playerWrap{padding:9px}.now h2{font-size:18px}.now p{font-size:12px}.categoryPanel .videoBox,.categoryPanel .playerWrap{scroll-margin-top:135px}.progressGrid{padding:10px;gap:6px}.metric{padding:9px}}
+</style>
+<style id="kmt-academy-live-20261207">.kmtsp-note,#courseInfo{display:none!important}.categoryPanel .lesson:not(button){width:auto}.categoryPanel .lesson.selected{scroll-margin-top:100px}</style>
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+<div class="brand">KRAV MAGA <b>TÜRK</b> • ONLINE EĞİTİM</div>
+<div class="actions"><span id="userText" class="userText" style="color:#999;font-size:12px"></span><button id="linkGoogleBtn" class="btn hidden" type="button">Google Hesabını Bağla</button><button id="logoutBtn" class="btn" type="button">Çıkış / Başka Üye</button></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div style="color:var(--red);font-size:11px;font-weight:900;letter-spacing:2px;margin-bottom:10px">KRAV MAGA TÜRK • EĞİTİM PLATFORMU</div>
+<h1>Online Eğitim</h1>
+<p>Basic Combatives, The Best Defense ve Materyal ana müfredatı; video dersleri, Practitioner / Graduate test hazırlığı ve kişisel ilerleme takibiyle tek platformda.</p>
+
+<div id="loginBox" class="loginBox">
+  <h3 id="loginTitle">Öğrenci Girişi</h3>
+  <p id="loginInfo">Online eğitim için yöneticiden onay alınız. Sicil numaranızı girerek erişim isteği gönderin. Onaydan sonra Google hesabınızı bağlayıp diğer cihazlardan giriş yapabilirsiniz.</p>
+  <div class="loginFields">
+    <input id="regInput" type="text" autocomplete="username" placeholder="Sicil numaranız">
+    <button id="studentLoginBtn" class="btn red" type="button">Online Eğitime Gir</button>
+  </div>
+  <button id="googleLoginBtn" class="btn" type="button" style="margin-top:10px">Google ile Giriş Yap</button>
+  <div id="loginMsg" class="loginMsg"></div>
+</div>
+</div></section>
+
+<div class="wrap layout">
+<aside class="side">
+<div class="card">
+<div class="sidehead"><strong>Müfredat</strong><small id="accessText">Giriş bekleniyor</small></div>
+<div id="sectionNav" data-kmt-revision="20261207-production"></div>
+</div>
+</aside>
+
+<section class="main">
+<div class="card">
+<div class="playerWrap">
+<div class="now"><div><h2 id="nowTitle">Bir ders seçin</h2><p id="nowMeta"></p></div><span id="nowAccess" class="pill">—</span></div>
+<div class="videoBox" id="videoBox"><div class="empty" id="emptyState">Ders oynatıcı burada açılacak.</div><video id="player" playsinline controls class="hidden"></video></div>
+<div id="kmtSmartPanel" class="kmtSmart hidden" aria-label="KMT akıllı video eğitim oynatıcısı">
+  <div class="kmtSmartTop"><span class="kmtSmartEyebrow">KMT AKILLI VİDEO PANELİ</span><span id="smartLessonPosition" class="kmtSmartId">—</span></div>
+  <div class="kmtSmartControls" role="group" aria-label="Video oynatma ve ders geçişleri">
+    <button id="smartPrev" class="kmtSmartBtn" type="button">‹ Önceki ders</button>
+    <button id="smartBack" class="kmtSmartBtn" type="button">↺ 10 sn</button>
+    <button id="smartPlay" class="kmtSmartBtn primary" type="button">▶ Oynat</button>
+    <button id="smartForward" class="kmtSmartBtn" type="button">10 sn ↻</button>
+    <button id="smartNext" class="kmtSmartBtn" type="button">Sonraki ders ›</button>
+  </div>
+  <input class="kmtSmartSeek" id="smartSeek" type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Video zaman çizelgesi">
+  <div class="kmtSmartTimes"><span id="smartElapsed">0:00</span><span id="smartDuration">0:00</span></div>
+  <div class="kmtSmartTools">
+    <label id="smartSpeedLabel" for="smartSpeed">Hız
+      <select id="smartSpeed" aria-label="Video oynatma hızı"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    </label>
+    <button id="smartLang" type="button" class="kmtSmartBtn" aria-pressed="false">TR / EN · Panel dili</button>
+    <button id="smartFull" type="button" class="kmtSmartBtn">⛶ Tam ekran</button>
+  </div>
+  <div id="smartChapters" class="kmtChapterList hidden" aria-label="İşaretlenmiş video bölümleri"></div>
+  
+</div>
+<div id="academyGuide" hidden style="padding:16px;border-top:1px solid #49604b"><h3>Ders açıklaması</h3><p id="academyGuideText" style="white-space:pre-wrap;line-height:1.6"></p><a id="academyGuidePdf" hidden download>PDF ders dokümanını indir</a></div>
+</div>
+<div class="progressGrid">
+<div class="metric"><b id="mDone">0</b><span>TAMAMLANAN</span></div>
+<div class="metric"><b id="mTotal">0</b><span>TOPLAM DERS</span></div>
+<div class="metric"><b id="mPct">%0</b><span>İLERLEME</span></div>
+<div class="metric"><b id="mMinutes">0</b><span>İZLENEN DK.</span></div>
+</div>
+
+<div class="info" id="courseInfo">Online eğitim erişimi diploma/sicil yönetici panelinden onaylanır.</div>
+</div>
+</section>
+</div>
+<div class="wrap footerNote">© Krav Maga Türk • Online Eğitim</div>
+</main>
+
+<script type="application/json" id="kmtCatalogData">{"sections":[]}</script>
+
+<script>
+(() => {
+  const API='https://kravmaga-online-video.bulicet.workers.dev';
+  const studentFirebaseApp=firebase.initializeApp({apiKey:'AIzaSyAS8VB0ikbZXuhVQNzgn_ZbQWGXExijmKA',authDomain:'kravmaga-diploma.firebaseapp.com',projectId:'kravmaga-diploma'},'academy-student');
+  const studentAuth=studentFirebaseApp.auth();
+  const googleProvider=new firebase.auth.GoogleAuthProvider();
+  googleProvider.setCustomParameters({prompt:'select_account'});
+  const params=new URLSearchParams(location.search);
+  const wantedLesson=params.get('lesson')||'';
+  const isBookEntry=false;
+  let session=sessionStorage.getItem('kmtStudentSession')||'';
+  let profile=null,catalog=null,progress={},current=null,plyr=null,saveTimer=null;
+  let smartLang='tr',openingEpoch=0,lastResumeCacheTime=-1,mediaReady=false;
+  let activeSection='basic-combatives',metadataHandler=null,ticketController=null;
+  const progressWrites=new Map();
+
+  const $=id=>document.getElementById(id);
+  const playerEl=$('player'),emptyState=$('emptyState'),layout=document.querySelector('.layout'),mainPanel=document.querySelector('.main');
+  playerEl.addEventListener('loadedmetadata',()=>{if(playerEl.videoWidth&&playerEl.videoHeight)$('videoBox').style.aspectRatio=playerEl.videoWidth+'/'+playerEl.videoHeight;});
+
+  async function api(path,opts={}){
+    const h=new Headers(opts.headers||{});
+    if(session)h.set('X-Student-Session',session);
+    if(opts.body&&!h.has('Content-Type'))h.set('Content-Type','application/json');
+    const r=await fetch(API+path,{...opts,headers:h,cache:'no-store'});
+    let data=null;try{data=await r.json()}catch{}
+    if(!r.ok)throw new Error((data&&data.error)||('HTTP '+r.status));
+    return data;
+  }
+
+  function visibleSections(){
+    if(!catalog)return[];
+    const bookOnly=(profile&&profile.sessionMode==='book')||(!profile&&isBookEntry);
+    const sections=bookOnly?catalog.sections.filter(s=>s.id==='basic-combatives').map(s=>({
+      ...s,modules:s.modules.filter(m=>m.id==='core').map(m=>({...m,lessons:m.lessons.filter(l=>l.bookEligible)}))
+    })):catalog.sections;
+    return [...sections].sort((a,b)=>Number(a.order)-Number(b.order)).map(s=>({
+      ...s,modules:s.modules.map(m=>({...m,lessons:[...m.lessons].sort((a,b)=>Number(a.order)-Number(b.order))}))
+    }));
+  }
+  function flatLessons(){
+    const out=[];visibleSections().forEach(s=>s.modules.forEach(m=>m.lessons.forEach(l=>out.push({...l,sectionId:s.id,sectionTitle:s.title,moduleId:m.id,moduleTitle:m.title}))));
+    return out;
+  }
+  function fmt(sec){if(!sec)return'0:00';const s=Math.round(sec);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+  function canAccess(l){if(!profile)return false;if(profile.sessionMode==='book')return !!l.bookEligible;return profile.sessionMode==='member';}
+
+  function renderNav(){
+    const nav=$('sectionNav'),sections=visibleSections();
+    if(activeSection&&!sections.some(s=>s.id===activeSection))activeSection=sections[0]?.id||'';
+    const key=sections.map(s=>s.id).join('|');
+    if(nav.dataset.sections!==key){
+      if(mainPanel.parentElement!==layout)layout.appendChild(mainPanel);
+      nav.replaceChildren();nav.dataset.sections=key;
+      sections.forEach(s=>{
+        const group=document.createElement('div');group.className='categoryGroup';
+        const b=document.createElement('button');b.type='button';b.id='category-'+s.id;b.className='sectionBtn';
+        b.setAttribute('aria-controls','category-panel-'+s.id);
+        const label=document.createElement('span');label.textContent=s.order+'. '+s.title;
+        const count=document.createElement('span');count.className='sectionCount';
+        const total=document.createElement('span');total.textContent=s.modules.reduce((n,m)=>n+m.lessons.length,0)+' video';
+        const arrow=document.createElement('span');arrow.className='sectionArrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
+        count.append(total,arrow);b.append(label,count);
+        b.onclick=()=>{activeSection=activeSection===s.id?'':s.id;renderNav();renderLessons();};
+        const panel=document.createElement('div');panel.id='category-panel-'+s.id;panel.className='categoryPanel';panel.setAttribute('role','region');panel.setAttribute('aria-labelledby',b.id);
+        const list=document.createElement('div');list.id='lessons-'+s.id;list.className='categoryLessons';
+        panel.appendChild(list);group.append(b,panel);nav.appendChild(group);
+      });
+    }
+    sections.forEach(s=>{
+      const b=$('category-'+s.id),panel=$('category-panel-'+s.id);
+      const expanded=s.id===activeSection||!!(current&&current.sectionId===s.id);
+      b.classList.toggle('active',expanded);b.setAttribute('aria-expanded',String(expanded));
+      panel.classList.toggle('hidden',!expanded);
+    });
+    const target=current&&$('category-panel-'+current.sectionId);
+    if(target&&mainPanel.parentElement!==target)target.insertBefore(mainPanel,target.firstChild);
+    else if(!target&&mainPanel.parentElement!==layout)layout.appendChild(mainPanel);
+    layout.classList.toggle('has-selection',!!target);
+  }
+  function renderLessons(){
+    const focused=document.activeElement?.dataset?.lessonId;
+    visibleSections().forEach(s=>{
+      const host=$('lessons-'+s.id);if(!host)return;
+      const panel=$('category-panel-'+s.id);
+      if(panel.classList.contains('hidden')){host.replaceChildren();return;}
+      host.replaceChildren();
+      s.modules.forEach(m=>{
+        const box=document.createElement('div');box.className='module';
+        const h=document.createElement('h3');h.textContent=m.title+' ('+m.lessons.length+')';box.appendChild(h);
+        m.lessons.forEach(l=>{
+          const p=progress[l.id]||{},ok=canAccess(l),selected=current?.id===l.id;
+          const row=document.createElement('button');row.type='button';row.dataset.lessonId=l.id;row.id='lesson-'+l.id;
+          row.className='lesson'+(!ok?' locked':'')+(p.completed?' done':'')+(selected?' selected':'');
+          row.disabled=!ok;if(selected)row.setAttribute('aria-current','true');
+          const left=document.createElement('span');left.textContent=(p.completed?'✓ ':'')+l.order+'. '+l.title;
+          const right=document.createElement('span');right.textContent=selected?'▶ Seçili':ok?(l.durationSec?fmt(l.durationSec):'▶'):'🔒';
+          if(!ok)row.setAttribute('aria-label',l.title+' — giriş gerekli');
+          row.append(left,right);if(ok)row.onclick=()=>openLesson({...l,sectionId:s.id,sectionTitle:s.title,moduleId:m.id,moduleTitle:m.title});box.appendChild(row);
+        });host.appendChild(box);
+      });
+    if(s.id==='dim-mak'){
+      const box=document.createElement('div');box.className='module';
+      const heading=document.createElement('h3');heading.textContent='Instructor Kaynağı';box.appendChild(heading);
+      const row=document.createElement('div');row.className='lesson'+(!profile?' locked':'');
+      const label=document.createElement('span');label.textContent='Instructor eğitim kaynağı (PDF, 42 sayfa)';
+      const action=document.createElement('span');action.textContent=profile?'PDF indir':'Giriş gerekli';
+      row.append(label,action);
+      if(profile)row.onclick=async()=>{
+        try{
+          const response=await fetch(API+'/api/academy-resource/instructor-pdf',{headers:{'X-Student-Session':session},cache:'no-store'});
+          if(!response.ok)throw new Error('PDF açılamadı');
+          const blob=await response.blob(),href=URL.createObjectURL(blob),link=document.createElement('a');
+          link.href=href;link.download='instructor.pdf';document.body.appendChild(link);link.click();link.remove();
+          setTimeout(()=>URL.revokeObjectURL(href),60000);
+        }catch(error){alert(error.message||'PDF açılamadı')}
+      };
+      box.appendChild(row);host.appendChild(box);
+    }
+
+    });
+    if(focused){const row=$('lesson-'+focused);if(row&&!row.disabled)row.focus({preventScroll:true});}
+  }
+  function updateMetrics(){
+    const lessons=flatLessons();let done=0,mins=0;
+    lessons.forEach(l=>{const p=progress[l.id];if(p){if(p.completed)done++;mins+=Number(p.watched_sec||0)/60;}});
+    $('mDone').textContent=done;$('mTotal').textContent=lessons.length;$('mPct').textContent='%'+(lessons.length?Math.round(done/lessons.length*100):0);$('mMinutes').textContent=Math.round(mins);
+  }
+  async function loadProgress(){
+    if(!profile)return;
+    const startedSession=session;
+    try{const d=await api('/api/progress');if(!profile||session!==startedSession)return;progress={};(d.progress||[]).forEach(p=>progress[p.lesson_id]=p);renderLessons();updateMetrics();}catch(e){console.warn(e);}
+  }
+  async function loadAcademyGuide(l){const epoch=openingEpoch;const box=$('academyGuide'),link=$('academyGuidePdf');box.hidden=true;link.hidden=true;try{const guide=await api('/api/lesson-guide/'+encodeURIComponent(l.id));if(epoch!==openingEpoch||current?.id!==l.id)return;box.hidden=!guide.description&&!guide.hasPdf;$('academyGuideText').textContent=guide.description||'';link.hidden=!guide.hasPdf;if(guide.hasPdf){link.href='/api/lesson-guide/'+encodeURIComponent(l.id)+'/pdf';link.download=guide.pdfName||'ders.pdf'}}catch{if(epoch===openingEpoch)box.hidden=true}}
+  /* Per-student resume; backend progress and authorization remain authoritative. */
+  function resumeKey(l){return 'kmtAcademyResume:v2:'+(profile?profile.registerNo:'guest')+':'+l.id;}
+  function cacheResume(l,time,duration,ended=false){
+    if(!l||!profile||!Number.isFinite(time)||time<0)return;
+    try{
+      const key=resumeKey(l);
+      if(ended||(Number.isFinite(duration)&&duration>0&&time>=duration-1))localStorage.removeItem(key);
+      else localStorage.setItem(key,String(time));
+    }catch(e){}
+  }
+  function savedPosition(l,duration){
+    if(!l||!Number.isFinite(duration)||duration<=3)return 0;
+    let local=0;
+    try{local=Number(localStorage.getItem(resumeKey(l)))||0;}catch(e){}
+    const p=progress[l.id]||{};
+    const explicit=Number(p.resume_sec??p.last_position_sec??p.position_sec??p.last_position??0)||0;
+    const legacy=Number(p.watched_sec)||0;
+    let shared=0;try{shared=Number(localStorage.getItem('kmtSmartShared:v1:'+encodeURIComponent(String(profile?.registerNo||''))+':'+encodeURIComponent(l.id)))||0;}catch(e){}
+    const candidate=local>0?local:(shared>0?shared:(explicit>0?explicit:(!p.completed?legacy:0)));
+    return candidate>2&&candidate<duration-2?candidate:0;
+  }
+  function smartCopy(tr,en){return smartLang==='en'?en:tr;}
+  function lessonNeighbors(){
+    const ls=flatLessons().filter(canAccess);
+    const index=current?ls.findIndex(x=>x.id===current.id):-1;
+    return {ls,index};
+  }
+  function updateSmart(){
+    const duration=Number(playerEl.duration),time=Number(playerEl.currentTime)||0;
+    const valid=mediaReady&&Number.isFinite(duration)&&duration>0;
+    $('smartElapsed').textContent=fmt(time);
+    $('smartDuration').textContent=valid?fmt(duration):'0:00';
+    const seek=$('smartSeek');seek.disabled=!current||!valid;seek.max=valid?String(duration):'0';seek.value=valid?String(Math.min(time,duration)):'0';
+    $('smartPlay').textContent=playerEl.paused?smartCopy('▶ Oynat','▶ Play'):smartCopy('Ⅱ Duraklat','Ⅱ Pause');
+    $('smartPrev').textContent=smartCopy('‹ Önceki ders','‹ Previous lesson');
+    $('smartNext').textContent=smartCopy('Sonraki ders ›','Next lesson ›');
+    $('smartBack').textContent=smartCopy('↺ 10 sn','↺ 10 sec');
+    $('smartForward').textContent=smartCopy('10 sn ↻','10 sec ↻');
+    $('smartSpeedLabel').firstChild.textContent=smartCopy('Hız ','Speed ');
+    $('smartFull').textContent=smartCopy('⛶ Tam ekran','⛶ Fullscreen');
+    $('smartLang').textContent=smartLang==='tr'?'TR / EN · Panel dili':'EN / TR · Panel language';
+    $('smartLang').setAttribute('aria-pressed',String(smartLang==='en'));
+    const {ls,index}=lessonNeighbors();
+    $('smartPrev').disabled=index<=0;
+    $('smartNext').disabled=index<0||index>=ls.length-1;
+    $('smartBack').disabled=!current||!valid||time<=.2;
+    $('smartForward').disabled=!current||!valid||time>=duration-.2;
+    $('smartPlay').disabled=!current||!mediaReady;
+    const categoryLessons=current?ls.filter(l=>l.sectionId===current.sectionId):[];
+    const categoryIndex=current?categoryLessons.findIndex(l=>l.id===current.id):-1;
+    $('smartLessonPosition').textContent=categoryIndex>=0?current.sectionTitle+' · '+(categoryIndex+1)+' / '+categoryLessons.length:'—';
+    const chapters=$('smartChapters');
+    if(current&&Array.isArray(current.chapters)&&current.chapters.length){
+      chapters.classList.remove('hidden');
+      [...chapters.children].forEach((btn)=>{
+        const t=Number(btn.dataset.time);
+        btn.classList.toggle('active',time>=t&&(!btn.nextElementSibling||time<Number(btn.nextElementSibling.dataset.time)));
+      });
+    }else chapters.classList.add('hidden');
+  }
+  function populateChapters(l){
+    const host=$('smartChapters');host.replaceChildren();
+    if(!l||!Array.isArray(l.chapters)){host.classList.add('hidden');return;}
+    l.chapters.forEach((c,i)=>{
+      if(!Number.isFinite(Number(c.start))||Number(c.start)<0||!c.title)return;
+      const b=document.createElement('button');b.type='button';b.dataset.time=String(Number(c.start));
+      b.textContent=(i+1)+' · '+c.title;
+      b.onclick=()=>{if(mediaReady&&playerEl.readyState>=1){playerEl.currentTime=Number(c.start);playerEl.play().catch(()=>{});}};
+      host.appendChild(b);
+    });
+    host.classList.toggle('hidden',!host.children.length);
+  }
+  function resetMedia(){
+    mediaReady=false;clearInterval(saveTimer);
+    if(metadataHandler){playerEl.removeEventListener('loadedmetadata',metadataHandler);metadataHandler=null;}
+    if(ticketController){ticketController.abort();ticketController=null;}
+    playerEl.pause();playerEl.removeAttribute('src');playerEl.load();
+    playerEl.classList.add('hidden');$('videoBox').classList.remove('has-video');
+    emptyState.classList.remove('hidden');
+  }
+  function scrollToPlayer(){
+    const host=mainPanel.querySelector('.playerWrap');
+    host.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  async function openLesson(l){
+    l=flatLessons().find(item=>item.id===l.id);
+    if(!l||!canAccess(l))return;
+    if(current?.id===l.id&&mediaReady){activeSection=l.sectionId;renderNav();renderLessons();scrollToPlayer();return;}
+    const requestId=++openingEpoch;
+    if(current&&mediaReady)void saveProgress(false);
+    resetMedia();
+    current=l;activeSection=l.sectionId;
+    void loadAcademyGuide(l);
+    $('nowTitle').textContent=l.title;
+    $('nowMeta').textContent=l.sectionTitle+' • '+l.moduleTitle;
+    $('nowAccess').textContent=profile?'Kayıtlı Öğrenci: '+profile.registerNo:'—';
+    emptyState.textContent='Video yükleniyor…';
+    $('kmtSmartPanel').classList.remove('hidden');
+    document.body.classList.add('kmt-smart-player-ready');
+    populateChapters(l);lastResumeCacheTime=-1;
+    renderNav();renderLessons();updateSmart();scrollToPlayer();
+    const controller=new AbortController();ticketController=controller;
+    try{
+      const d=await api('/api/video-ticket/'+encodeURIComponent(l.id),{method:'POST',signal:controller.signal});
+      if(requestId!==openingEpoch)return;
+      if(!d||!d.url)throw new Error('video-url-missing');
+      const u=new URL(location.href);u.searchParams.set('lesson',l.id);
+      if(profile&&profile.sessionMode==='book')u.searchParams.set('mode','book');
+      history.replaceState(null,'',u.pathname+'?'+u.searchParams.toString());
+      playerEl.classList.remove('hidden');$('videoBox').classList.add('has-video');
+      emptyState.classList.add('hidden');
+      if(!plyr&&typeof Plyr==='function'){
+        try{plyr=new Plyr(playerEl,{controls:['play-large','play','progress','current-time','duration','mute','volume','settings','fullscreen'],speed:{selected:1,options:[.25,.5,.75,1,1.25,1.5,2]}});}catch(e){console.warn('Plyr başlatılamadı',e);}
+      }
+      metadataHandler=()=>{
+        metadataHandler=null;
+        if(requestId!==openingEpoch||current?.id!==l.id)return;
+        const resume=savedPosition(l,playerEl.duration);
+        if(resume>0)playerEl.currentTime=resume;
+        mediaReady=true;playerEl.playbackRate=Number($('smartSpeed').value)||1;
+        updateSmart();playerEl.play().catch(()=>{});
+      };
+      playerEl.addEventListener('loadedmetadata',metadataHandler,{once:true});
+      playerEl.src=d.url;playerEl.load();updateSmart();
+    }catch(e){
+      if(requestId===openingEpoch){
+        resetMedia();emptyState.textContent=e.message&&e.message.length<200?e.message:'Video açılamadı. Dersi yeniden seçin.';updateSmart();
+        console.warn('Video açılamadı',e);
+      }
+    }finally{if(ticketController===controller)ticketController=null;}
+  }
+  async function saveProgress(ended=false){
+    const l=current,d=Number(playerEl.duration),time=Number(playerEl.currentTime),startedSession=session;
+    if(!mediaReady||!l||!profile||!canAccess(l)||!Number.isFinite(d)||d<=0||!Number.isFinite(time))return;
+    cacheResume(l,time,d,ended);
+    const key=startedSession+':'+l.id,payload=JSON.stringify({watchedSec:time,durationSec:d,ended});
+    const previous=progressWrites.get(key)||Promise.resolve();
+    const pending=previous.catch(()=>{}).then(async()=>{
+      if(session!==startedSession||!profile)return;
+      try{await api('/api/progress/'+encodeURIComponent(l.id),{method:'PUT',body:payload});}
+      catch(e){console.warn('İzleme ilerlemesi sunucuya kaydedilemedi',e);}
+    });
+    progressWrites.set(key,pending);
+    try{await pending;}finally{if(progressWrites.get(key)===pending)progressWrites.delete(key);}
+  }
+  $('smartPrev').onclick=()=>{const {ls,index}=lessonNeighbors();if(index>0)openLesson(ls[index-1]);};
+  $('smartNext').onclick=()=>{const {ls,index}=lessonNeighbors();if(index>=0&&index<ls.length-1)openLesson(ls[index+1]);};
+  $('smartPlay').onclick=()=>{if(!current||!mediaReady)return;playerEl.paused?playerEl.play().catch(()=>{}):playerEl.pause();};
+  $('smartBack').onclick=()=>{if(!current||!mediaReady||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.max(0,playerEl.currentTime-10);updateSmart();};
+  $('smartForward').onclick=()=>{if(!current||!mediaReady||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.min(playerEl.duration,playerEl.currentTime+10);updateSmart();};
+  $('smartSeek').oninput=e=>{if(!current||!mediaReady||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.min(playerEl.duration,Math.max(0,Number(e.target.value)));updateSmart();};
+  $('smartSpeed').onchange=e=>{playerEl.playbackRate=Number(e.target.value)||1;};
+  $('smartLang').onclick=()=>{smartLang=smartLang==='tr'?'en':'tr';updateSmart();};
+  $('smartFull').onclick=()=>{
+    const host=$('videoBox');
+    if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+    else if(host.requestFullscreen)host.requestFullscreen().catch(()=>{});
+    else if(playerEl.webkitEnterFullscreen)playerEl.webkitEnterFullscreen();
+  };
+  playerEl.addEventListener('loadedmetadata',updateSmart);
+  playerEl.addEventListener('timeupdate',()=>{
+    updateSmart();
+    if(mediaReady&&current&&profile&&Math.abs(playerEl.currentTime-lastResumeCacheTime)>=1){
+      lastResumeCacheTime=playerEl.currentTime;
+      cacheResume(current,playerEl.currentTime,playerEl.duration);
+    }
+  });
+  playerEl.addEventListener('seeking',updateSmart);
+  playerEl.addEventListener('play',()=>{
+    clearInterval(saveTimer);
+    if(mediaReady)saveTimer=setInterval(()=>saveProgress(false),15000);
+    updateSmart();
+  });
+  playerEl.addEventListener('pause',()=>{
+    clearInterval(saveTimer);
+    saveProgress(false);
+    updateSmart();
+  });
+  playerEl.addEventListener('ended',async()=>{
+    clearInterval(saveTimer);
+    if(!mediaReady||!current)return;
+    const startedSession=session;
+    cacheResume(current,0,playerEl.duration,true);
+    await saveProgress(true);
+    if(session===startedSession&&profile)await loadProgress();
+    updateSmart();
+  });
+  playerEl.addEventListener('error',()=>{
+    if(!current||!playerEl.getAttribute('src'))return;
+    resetMedia();emptyState.textContent='Video açılamadı. Dersi yeniden seçin.';updateSmart();
+  });
+  playerEl.addEventListener('ratechange',()=>{
+    if(document.activeElement!==$('smartSpeed'))$('smartSpeed').value=String(playerEl.playbackRate);
+  });
+  updateSmart();
+  document.addEventListener('contextmenu',e=>{if(e.target.closest('.videoBox'))e.preventDefault();});
+
+  async function restoreSession(){
+    if(!session)return false;
+    try{const d=await api('/api/me');profile=d.user;return true;}catch{session='';sessionStorage.removeItem('kmtStudentSession');return false;}
+  }
+  function updateLoginState(){
+    const loginBox=$('loginBox'),logoutBtn=$('logoutBtn'),linkGoogleBtn=$('linkGoogleBtn'),userText=$('userText'),accessText=$('accessText');
+    $('nowAccess').textContent=profile?'Kayıtlı Öğrenci: '+profile.registerNo:'—';
+    if(profile){
+      if(loginBox)loginBox.classList.add('hidden');if(linkGoogleBtn)linkGoogleBtn.classList.remove('hidden');if(userText)userText.textContent=(profile.display_name||profile.registerNo||'Öğrenci');
+      if(accessText)accessText.textContent=profile.sessionMode==='book'?'Kitap QR erişimi':'Online eğitim erişimi';
+    }else{
+      if(loginBox)loginBox.classList.remove('hidden');if(linkGoogleBtn)linkGoogleBtn.classList.add('hidden');if(userText)userText.textContent='';if(accessText)accessText.textContent='Giriş bekleniyor';
+    }
+    renderNav();renderLessons();updateMetrics();
+  }
+  function stopApprovalPoll(){}
+  let approvalPending=false,approvalEmail='';
+  const deviceRead=k=>{try{return localStorage.getItem(k)||''}catch{return ''}},deviceSave=(email,device)=>{try{localStorage.setItem('kmt-academy-email',email);if(device)localStorage.setItem('kmt-academy-device:'+email.toLowerCase(),device)}catch{}};
+  const memberBar=document.createElement('div');memberBar.className='info';memberBar.hidden=true;
+  const memberLabel=document.createElement('span'),emailExit=document.createElement('button');emailExit.type='button';emailExit.className='btn';emailExit.textContent='Üye çıkışı';emailExit.style.marginLeft='12px';
+  memberBar.append(memberLabel,emailExit);$('loginBox').before(memberBar);
+  const pendingBox=document.createElement('div');pendingBox.className='card';pendingBox.style.cssText='display:none;padding:24px;margin:18px 0';
+  const pendingTitle=document.createElement('h2');pendingTitle.textContent='Yönetici onayı bekleniyor.';
+  const pendingText=document.createElement('p'),pendingHint=document.createElement('p'),pendingRefresh=document.createElement('button'),pendingExit=document.createElement('button');
+  pendingHint.textContent='Bu ekranı açık bırakabilirsin. Yönetici onay verince dersler otomatik açılır; yeniden kod veya şifre girmen gerekmez.';pendingRefresh.type='button';pendingRefresh.className='btn';pendingRefresh.textContent='Onay durumunu kontrol et';pendingExit.type='button';pendingExit.className='btn';pendingExit.textContent='Üye çıkışı';pendingExit.style.marginLeft='12px';pendingBox.append(pendingTitle,pendingText,pendingHint,pendingRefresh,pendingExit);$('loginBox').after(pendingBox);
+  const previousUpdateLoginState=updateLoginState;updateLoginState=function(){previousUpdateLoginState();memberBar.hidden=!profile;if(profile){memberLabel.textContent=profile.email||profile.display_name||profile.registerNo||'Üye';$('nowAccess').textContent='Üye: '+(profile.email||profile.display_name||profile.registerNo||'');}pendingBox.style.display=approvalPending?'block':'none';if(approvalPending){$('loginBox').classList.add('hidden');pendingText.textContent=approvalEmail+' adresi doğrulandı. Yönetici erişimini onayladığında eğitimine başlayabilirsin.';}const layout=document.querySelector('.layout');if(layout)layout.style.display=approvalPending?'none':'';};
+  const previousRestoreSession=restoreSession;restoreSession=async function(){if(!session)return false;try{const r=await api('/api/academy-email/status');approvalPending=!r.approved;approvalEmail=r.user.email;profile=r.approved?r.user:null;if(!deviceRead('kmt-academy-device:'+r.user.email)){try{const remembered=await api('/api/academy-email/request',{method:'POST',body:JSON.stringify({email:r.user.email})});if(remembered.remembered){deviceSave(r.user.email,remembered.device);session=remembered.session;sessionStorage.setItem('kmtStudentSession',session)}}catch{}}return !!profile;}catch{return previousRestoreSession()}};
+  let emailToken=new URLSearchParams(location.hash.slice(1)).get('email-token')||'';
+  if(emailToken)history.replaceState(null,'',location.pathname+location.search);
+  $('regInput').type='email';$('regInput').placeholder='E-posta adresiniz';$('regInput').setAttribute('aria-label','E-posta adresi');
+  $('regInput').value=deviceRead('kmt-academy-email');
+  $('googleLoginBtn').hidden=true;$('linkGoogleBtn').hidden=true;$('linkGoogleBtn').style.display='none';
+  $('loginTitle').textContent=emailToken?'E-posta adresini doğrula':'E-posta ile öğrenci girişi';
+  $('studentLoginBtn').textContent=emailToken?'E-postamı doğrula':'Üye girişi / devam et';
+  if(emailToken)$('regInput').hidden=true;
+  const emailIntro=$('loginBox').querySelector('p');if(emailIntro)emailIntro.textContent='İlk girişte e-postanı doğrula ve yönetici onayını bekle. Sonraki girişlerde aynı cihazda e-posta adresinle devam et; yeniden e-posta gönderilmez veya yönetici onayı istenmez.';
+  const forgetDevice=document.createElement('button');forgetDevice.type='button';forgetDevice.className='btn';forgetDevice.textContent='Bu cihazı unut';forgetDevice.style.margin='12px 0';$('loginBox').append(forgetDevice);forgetDevice.onclick=()=>{try{localStorage.removeItem('kmt-academy-device:'+$('regInput').value.trim().toLowerCase());localStorage.removeItem('kmt-academy-email')}catch{}$('regInput').value='';$('loginMsg').textContent='Cihaz kaydı temizlendi. Sonraki girişte e-posta doğrulaması gerekir.'};
+  $('courseInfo').textContent='KMT yönetiminde online eğitim erişimi açılmış kayıtlı öğrenciler derslere erişebilir.';
+  async function refreshGoogleLink(){const b=$('linkGoogleBtn');if(b)b.style.display='none';}
+  async function emailLogin(){const btn=$('studentLoginBtn');if(btn.disabled)return;btn.disabled=true;$('loginMsg').className='loginMsg';$('loginMsg').textContent='İşlem yapılıyor…';
+   try{
+    if(emailToken){const r=await api('/api/academy-email/verify',{method:'POST',body:JSON.stringify({token:emailToken})});emailToken='';await acceptEmailAuth(r);}
+    else{const email=$('regInput').value.trim().toLowerCase();const r=await api('/api/academy-email/request',{method:'POST',body:JSON.stringify({email,device:deviceRead('kmt-academy-device:'+email)})});if(r.remembered)await acceptEmailAuth(r);else $('loginMsg').textContent=r.message;}
+   }catch(e){$('loginMsg').className='loginMsg error';$('loginMsg').textContent=e.message;if(emailToken){emailToken='';$('regInput').hidden=false;$('studentLoginBtn').textContent='Üye girişi / devam et';$('loginMsg').textContent='Bu bağlantı tek kullanımlıktır. E-posta adresinle Üye girişi / devam et düğmesinden giriş yapabilirsin.';}}
+   finally{btn.disabled=false;}
+  }
+  async function acceptEmailAuth(r){session=r.session;sessionStorage.setItem('kmtStudentSession',session);deviceSave(r.user.email,r.device);approvalPending=!r.user.approved;approvalEmail=r.user.email;profile=r.user.approved?r.user:null;updateLoginState();if(profile)await loadProgress();$('loginMsg').textContent=approvalPending?'Yönetici onayı bekleniyor.':'Giriş yapıldı.';}
+  let registeredMode=true;
+  const registeredChoice=document.createElement('button');registeredChoice.type='button';registeredChoice.className='btn';registeredChoice.textContent='Üye kayıt numarasıyla giriş';registeredChoice.hidden=true;registeredChoice.style.margin='12px 0';
+  $('loginBox').append(registeredChoice);
+  
+  function selectLoginMode(registered){
+    registeredMode=registered;
+    $('loginTitle').textContent=registered?'Üye girişi':'E-posta ile öğrenci girişi';
+    $('regInput').type=registered?'text':'email';$('regInput').value=registered?'':deviceRead('kmt-academy-email');
+    $('regInput').placeholder='';
+    $('regInput').setAttribute('aria-label',registered?'Kayıt numarası':'E-posta adresi');
+    $('studentLoginBtn').textContent=registered?'Derslere gir':'Üye girişi / devam et';
+    registeredChoice.textContent=registered?'E-posta ile giriş':'Akademi kayıtlı öğrenci girişi';
+    forgetDevice.hidden=registered;
+    if(emailIntro)emailIntro.textContent=registered?'Yalnız KMT yönetiminde online eğitim erişimi açılmış faal öğrenciler giriş yapabilir.':'İlk girişte e-postanı doğrula ve yönetici onayını bekle. Sonraki girişlerde aynı cihazda e-posta adresinle devam et; yeniden e-posta gönderilmez veya yönetici onayı istenmez.';
+    $('loginMsg').textContent='';
+  }
+  emailToken='';selectLoginMode(true);registeredChoice.hidden=true;registeredChoice.style.display='none';$('regInput').hidden=false;$('regInput').placeholder='KM sicil numaranız';$('loginTitle').textContent='Sicil numarasıyla giriş';
+  registeredChoice.onclick=()=>selectLoginMode(!registeredMode);
+  async function registeredLogin(){
+    const btn=$('studentLoginBtn');if(btn.disabled)return;
+    btn.disabled=true;$('loginMsg').className='loginMsg';$('loginMsg').textContent='Giriş kontrol ediliyor…';
+    try{
+      const r=await api('/api/academy-registered/login',{method:'POST',body:JSON.stringify({registerNo:$('regInput').value.trim().toUpperCase()})});
+      session=r.session;sessionStorage.setItem('kmtStudentSession',session);
+      approvalPending=false;approvalEmail='';profile=r.user;updateLoginState();await loadProgress();
+      $('loginMsg').textContent='Giriş yapıldı.';
+    }catch(e){
+      $('loginMsg').className='loginMsg error';
+      $('loginMsg').textContent=e.message==='student-not-authorized'?'Kayıt bulunamadı veya online eğitim erişiminiz henüz açılmadı.':e.message==='too-many-attempts'?'Çok fazla deneme yapıldı. 15 dakika sonra yeniden deneyin.':e.message;
+    }finally{btn.disabled=false;}
+  }
+  $('studentLoginBtn').onclick=()=>registeredLogin();
+  $('regInput').addEventListener('keydown',e=>{if(e.key==='Enter')registeredLogin()});
+  const exitAcademy=async()=>{openingEpoch++;if(current&&mediaReady)void saveProgress(false);resetMedia();try{await api('/api/student-logout',{method:'POST'})}catch{}sessionStorage.removeItem('kmtStudentSession');location.href='/online-akademi';};
+  if($('logoutBtn'))$('logoutBtn').onclick=exitAcademy;emailExit.onclick=exitAcademy;pendingExit.onclick=exitAcademy;
+  let approvalCheckBusy=false;async function checkApproval(){if(!session||approvalCheckBusy)return;approvalCheckBusy=true;try{const r=await api('/api/academy-email/status');const before=approvalPending;approvalPending=!r.approved;approvalEmail=r.user.email;profile=r.approved?r.user:null;if(approvalPending){openingEpoch++;resetMedia();current=null;$('academyGuide').hidden=true;$('kmtSmartPanel').classList.add('hidden');}updateLoginState();if(before&&!approvalPending)await loadProgress();}catch(e){if(approvalPending)pendingHint.textContent='Oturumun kapandı veya erişimin durduruldu. Üye çıkışı yapıp yeniden giriş yapabilirsin.';}finally{approvalCheckBusy=false;}}
+  pendingRefresh.onclick=checkApproval;setInterval(()=>{if(!document.hidden&&session&&approvalEmail)checkApproval()},5000);
+
+  const pre=null;
+  Promise.resolve(JSON.parse($('kmtCatalogData').textContent||'{"sections":[]}')).then(async d=>{
+    catalog=d;await restoreSession();updateLoginState();if(profile)await Promise.all([loadProgress(),refreshGoogleLink()]);
+    if(wantedLesson){const l=flatLessons().find(x=>x.id===wantedLesson);if(l){activeSection=l.sectionId;renderNav();renderLessons();if(profile)openLesson(l);else{$('nowTitle').textContent=l.title;$('nowMeta').textContent='Dersi izlemek için üye kayıt numaranızla giriş yapın.';}}}
+  }).catch(e=>{console.error('Online akademi başlatılamadı',e);if(!catalog){$('sectionNav').innerHTML='<div class="error" style="padding:18px">Müfredat verisi yüklenemedi.</div>';}else{renderNav();renderLessons();updateMetrics();}});
+})();
+</script>
+<script src="assets/footer.js" defer></script>
+<section id="instructor-documents" style="max-width:900px;margin:35px auto;padding:20px;border:1px solid #555;border-radius:12px;background:#17191a;color:#fff"><h2>Online Akademi Belgeleri</h2><p>Belgeler yükleme sırasında seçilen erişim iznine göre gösterilir.</p><button id="instructor-doc-load" type="button" style="background:#e8c377;color:#171b17;border:0;border-radius:7px;padding:11px 16px;font-weight:700;cursor:pointer">Belgeleri göster</button><p id="instructor-doc-message" role="status"></p><div id="instructor-doc-list"></div></section><script>(function(){const button=document.getElementById('instructor-doc-load'),list=document.getElementById('instructor-doc-list'),message=document.getElementById('instructor-doc-message'),base='https://kravmaga-online-video.bulicet.workers.dev';button.onclick=async()=>{const session=sessionStorage.getItem('kmtStudentSession');if(!session){message.textContent='Önce Online Akademi hesabınızla giriş yapın.';return}button.disabled=true;try{const response=await fetch(base+'/api/instructor-documents',{headers:{'X-Student-Session':session},cache:'no-store'});if(response.status===403){message.textContent='Bu belge için KM Instructor sicili gerekli.';return}if(!response.ok)throw Error('Belgelere ulaşılamadı.');const data=await response.json();list.replaceChildren();for(const file of data.files){const row=document.createElement('p'),name=document.createElement('strong'),info=document.createElement('button'),link=document.createElement('button');name.textContent=file.name+' · '+(file.access==='instructor'?'KM Instructor sicili':'Online Akademi')+' · Yüklendi: '+new Intl.DateTimeFormat('tr-TR',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Istanbul'}).format(new Date(file.created))+' ';info.textContent='ⓘ Açıklama';info.setAttribute('aria-expanded','false');const bubble=document.createElement('span');bubble.textContent=file.description||'Açıklama eklenmedi.';bubble.hidden=true;bubble.style.cssText='display:inline-block;margin:4px;padding:8px 12px;border:1px solid #e8c377;border-radius:8px;background:#26342b;color:#fff';info.onclick=()=>{bubble.hidden=!bubble.hidden;info.setAttribute('aria-expanded',String(!bubble.hidden))};info.style.cssText=link.style.cssText='margin:4px;padding:8px 12px;background:#e8c377;color:#171b17;border:0;border-radius:6px;cursor:pointer';link.textContent='İndir';link.onclick=async()=>{const r=await fetch(base+'/api/instructor-documents?id='+encodeURIComponent(file.id),{headers:{'X-Student-Session':session}});if(!r.ok){message.textContent='İndirme başarısız.';return}const url=URL.createObjectURL(await r.blob()),a=document.createElement('a');a.href=url;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000)};row.append(name,info,bubble,link);list.append(row)}message.textContent=data.files.length?data.files.length+' belge':'Henüz Instructor belgesi eklenmedi.'}catch(e){message.textContent=e.message}finally{button.disabled=false}}})();</script></body>
+</html>
