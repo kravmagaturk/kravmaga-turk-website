@@ -88,6 +88,34 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
  .playerWrap{padding:11px}
 }
 </style>
+<style id="kmt-academy-list-player-20261207">
+/* Category accordion with a single player above its own lesson list. */
+.layout{display:block;padding-top:20px}
+.layout>.main{margin-top:14px}
+.layout:not(.has-selection)>.main .playerWrap{display:none}
+.categoryPanel{min-width:0;padding:0 10px 10px}
+.categoryPanel>.main{max-width:900px;margin:12px auto}
+.categoryLessons{min-width:0}
+.sectionBtn{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sectionBtn .sectionCount{display:flex;align-items:center;gap:9px;flex:none;color:#aaa;font-size:12px}
+.sectionBtn[aria-expanded="true"] .sectionArrow{transform:rotate(90deg)}
+.sectionBtn .sectionArrow{display:inline-block;color:#ddd}
+.categoryPanel .module{padding:12px 10px}
+.categoryPanel .module:last-child{border-bottom:0}
+.categoryPanel .lesson{width:100%;text-align:left;font:inherit;font-size:13px;background:transparent;border:1px solid transparent;border-radius:6px;padding:9px 8px;align-items:center;min-height:40px}
+.categoryPanel .lesson>span:first-child{min-width:0;overflow-wrap:anywhere}
+.categoryPanel .lesson.locked{cursor:default}
+.categoryPanel .lesson.selected{border-color:#e81822;background:#241215;color:#fff;font-weight:800}
+.categoryPanel .lesson.selected>span:last-child{color:#ff9ca2}
+.categoryPanel .lesson:focus-visible,.sectionBtn:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+.categoryPanel .videoBox:not(.has-video) .plyr{display:none!important}
+.categoryPanel .videoBox,.categoryPanel .playerWrap{scroll-margin-top:90px}
+.now #nowAccess,.sidehead #accessText{display:none}
+.now p:empty,.loginMsg:empty{display:none}
+.empty{padding:20px}
+@media(max-width:900px){.layout{padding-bottom:36px}.categoryPanel{padding:0 6px 6px}.categoryPanel>.main{margin:8px auto}.categoryPanel .module{padding:10px 6px}}
+@media(max-width:620px){.sectionBtn{padding:13px 12px}.categoryPanel .lesson{min-height:44px}.categoryPanel .playerWrap{padding:9px}.now h2{font-size:18px}.now p{font-size:12px}.categoryPanel .videoBox,.categoryPanel .playerWrap{scroll-margin-top:135px}.progressGrid{padding:10px;gap:6px}.metric{padding:9px}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap topin">
@@ -102,7 +130,7 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
 
 <div id="loginBox" class="loginBox">
   <h3 id="loginTitle">Öğrenci Girişi</h3>
-  <p id="loginInfo">Online eğitim için yöneticiden onay alınız. Sicil numaranızı girerek erişim isteği gönderin. Onaydan sonra Google hesabınızı bağlayıp diğer cihazlardan giriş yapabilirsiniz.</p>
+  <p id="loginInfo">Sicil numaranızla erişim isteği gönderin. Yönetici onayından sonra Google hesabınızı bağlayabilirsiniz.</p>
   <div class="loginFields">
     <input id="regInput" type="text" autocomplete="username" placeholder="Sicil numaranız">
     <button id="studentLoginBtn" class="btn red" type="button">Online Eğitime Gir</button>
@@ -117,14 +145,13 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
 <div class="card">
 <div class="sidehead"><strong>Müfredat</strong><small id="accessText">Giriş bekleniyor</small></div>
 <div id="sectionNav"></div>
-<div id="lessonList"></div>
 </div>
 </aside>
 
 <section class="main">
 <div class="card">
 <div class="playerWrap">
-<div class="now"><div><h2 id="nowTitle">Bir ders seçin</h2><p id="nowMeta">Müfredattan video seçerek başlayın.</p></div><span id="nowAccess" class="pill">—</span></div>
+<div class="now"><div><h2 id="nowTitle">Bir ders seçin</h2><p id="nowMeta"></p></div><span id="nowAccess" class="pill">—</span></div>
 <div class="videoBox" id="videoBox"><div class="empty" id="emptyState">Ders oynatıcı burada açılacak.</div><video id="player" playsinline controls preload="metadata" class="hidden"></video></div>
 <div id="kmtSmartPanel" class="kmtSmart hidden" aria-label="KMT akıllı video eğitim oynatıcısı">
   <div class="kmtSmartTop"><span class="kmtSmartEyebrow">KMT AKILLI VİDEO PANELİ</span><span id="smartLessonPosition" class="kmtSmartId">—</span></div>
@@ -145,7 +172,7 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
     <button id="smartFull" type="button" class="kmtSmartBtn">⛶ Tam ekran</button>
   </div>
   <div id="smartChapters" class="kmtChapterList hidden" aria-label="İşaretlenmiş video bölümleri"></div>
-  <p id="smartNote" class="kmtSmartInfo">İzleme konumunuz kaydedilir. TR/EN seçimi yalnızca panel düğmelerini çevirir; videonun sesini veya yazılarını değiştirmez.</p>
+  
 </div>
 </div>
 <div class="progressGrid">
@@ -154,7 +181,7 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
 <div class="metric"><b id="mPct">%0</b><span>İLERLEME</span></div>
 <div class="metric"><b id="mMinutes">0</b><span>İZLENEN DK.</span></div>
 </div>
-<div class="info" id="courseInfo">Online eğitim erişimi diploma/sicil yönetici panelinden onaylanır.</div>
+
 </div>
 </section>
 </div>
@@ -175,10 +202,11 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
   let session=sessionStorage.getItem('kmtStudentSession')||'';
   let profile=null,catalog=null,progress={},current=null,plyr=null,saveTimer=null;
   let smartLang='tr',openingEpoch=0,lastResumeCacheTime=-1,mediaReady=false;
-  let activeSection='basic-combatives';
+  let activeSection='basic-combatives',metadataHandler=null,ticketController=null;
+  const progressWrites=new Map();
 
   const $=id=>document.getElementById(id);
-  const playerEl=$('player'),emptyState=$('emptyState');
+  const playerEl=$('player'),emptyState=$('emptyState'),layout=document.querySelector('.layout'),mainPanel=document.querySelector('.main');
 
   async function api(path,opts={}){
     const h=new Headers(opts.headers||{});
@@ -192,19 +220,14 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
 
   function visibleSections(){
     if(!catalog)return[];
-    if(profile&&profile.sessionMode==='book'){
-      return catalog.sections.filter(s=>s.id==='basic-combatives').map(s=>({
-        ...s,modules:s.modules.filter(m=>m.id==='core').map(m=>({...m,lessons:m.lessons.filter(l=>l.bookEligible)}))
-      }));
-    }
-    if(!profile&&isBookEntry){
-      return catalog.sections.filter(s=>s.id==='basic-combatives').map(s=>({
-        ...s,modules:s.modules.filter(m=>m.id==='core').map(m=>({...m,lessons:m.lessons.filter(l=>l.bookEligible)}))
-      }));
-    }
-    return catalog.sections;
+    const bookOnly=(profile&&profile.sessionMode==='book')||(!profile&&isBookEntry);
+    const sections=bookOnly?catalog.sections.filter(s=>s.id==='basic-combatives').map(s=>({
+      ...s,modules:s.modules.filter(m=>m.id==='core').map(m=>({...m,lessons:m.lessons.filter(l=>l.bookEligible)}))
+    })):catalog.sections;
+    return [...sections].sort((a,b)=>Number(a.order)-Number(b.order)).map(s=>({
+      ...s,modules:s.modules.map(m=>({...m,lessons:[...m.lessons].sort((a,b)=>Number(a.order)-Number(b.order))}))
+    }));
   }
-
   function flatLessons(){
     const out=[];visibleSections().forEach(s=>s.modules.forEach(m=>m.lessons.forEach(l=>out.push({...l,sectionId:s.id,sectionTitle:s.title,moduleId:m.id,moduleTitle:m.title}))));
     return out;
@@ -213,29 +236,61 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
   function canAccess(l){if(!profile)return false;if(profile.sessionMode==='book')return !!l.bookEligible;return profile.sessionMode==='member';}
 
   function renderNav(){
-    const nav=$('sectionNav');nav.innerHTML='';
-    visibleSections().forEach(s=>{
-      const count=s.modules.reduce((n,m)=>n+m.lessons.length,0);
-      const b=document.createElement('button');b.className='sectionBtn'+(s.id===activeSection?' active':'');
-      b.innerHTML='<div>'+s.order+'. '+s.title+'</div><small style="color:#777">'+count+' video</small>';
-      b.onclick=()=>{activeSection=s.id;renderNav();renderLessons();};nav.appendChild(b);
+    const nav=$('sectionNav'),sections=visibleSections();
+    if(activeSection&&!sections.some(s=>s.id===activeSection))activeSection=sections[0]?.id||'';
+    const key=sections.map(s=>s.id).join('|');
+    if(nav.dataset.sections!==key){
+      if(mainPanel.parentElement!==layout)layout.appendChild(mainPanel);
+      nav.replaceChildren();nav.dataset.sections=key;
+      sections.forEach(s=>{
+        const group=document.createElement('div');group.className='categoryGroup';
+        const b=document.createElement('button');b.type='button';b.id='category-'+s.id;b.className='sectionBtn';
+        b.setAttribute('aria-controls','category-panel-'+s.id);
+        const label=document.createElement('span');label.textContent=s.order+'. '+s.title;
+        const count=document.createElement('span');count.className='sectionCount';
+        const total=document.createElement('span');total.textContent=s.modules.reduce((n,m)=>n+m.lessons.length,0)+' video';
+        const arrow=document.createElement('span');arrow.className='sectionArrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
+        count.append(total,arrow);b.append(label,count);
+        b.onclick=()=>{activeSection=activeSection===s.id?'':s.id;renderNav();renderLessons();};
+        const panel=document.createElement('div');panel.id='category-panel-'+s.id;panel.className='categoryPanel';panel.setAttribute('role','region');panel.setAttribute('aria-labelledby',b.id);
+        const list=document.createElement('div');list.id='lessons-'+s.id;list.className='categoryLessons';
+        panel.appendChild(list);group.append(b,panel);nav.appendChild(group);
+      });
+    }
+    sections.forEach(s=>{
+      const b=$('category-'+s.id),panel=$('category-panel-'+s.id);
+      const expanded=s.id===activeSection||!!(current&&current.sectionId===s.id);
+      b.classList.toggle('active',expanded);b.setAttribute('aria-expanded',String(expanded));
+      panel.classList.toggle('hidden',!expanded);
     });
+    const target=current&&$('category-panel-'+current.sectionId);
+    if(target&&mainPanel.parentElement!==target)target.insertBefore(mainPanel,target.firstChild);
+    else if(!target&&mainPanel.parentElement!==layout)layout.appendChild(mainPanel);
+    layout.classList.toggle('has-selection',!!target);
   }
   function renderLessons(){
-    const host=$('lessonList');host.innerHTML='';
-    const s=visibleSections().find(x=>x.id===activeSection)||visibleSections()[0];if(!s)return;
-    activeSection=s.id;
-    s.modules.forEach(m=>{
-      const box=document.createElement('div');box.className='module';
-      const h=document.createElement('h3');h.textContent=m.title+' ('+m.lessons.length+')';box.appendChild(h);
-      m.lessons.forEach(l=>{
-        const p=progress[l.id]||{},ok=canAccess(l);
-        const row=document.createElement('div');row.className='lesson'+(!ok?' locked':'')+(p.completed?' done':'');
-        const left=document.createElement('span');left.textContent=(p.completed?'✓ ':'')+l.order+'. '+l.title;
-        const right=document.createElement('span');right.textContent=ok?fmt(l.durationSec):'Giriş gerekli';
-        row.append(left,right);if(ok)row.onclick=()=>openLesson({...l,sectionTitle:s.title,moduleTitle:m.title});box.appendChild(row);
-      });host.appendChild(box);
+    const focused=document.activeElement?.dataset?.lessonId;
+    visibleSections().forEach(s=>{
+      const host=$('lessons-'+s.id);if(!host)return;
+      const panel=$('category-panel-'+s.id);
+      if(panel.classList.contains('hidden')){host.replaceChildren();return;}
+      host.replaceChildren();
+      s.modules.forEach(m=>{
+        const box=document.createElement('div');box.className='module';
+        const h=document.createElement('h3');h.textContent=m.title+' ('+m.lessons.length+')';box.appendChild(h);
+        m.lessons.forEach(l=>{
+          const p=progress[l.id]||{},ok=canAccess(l),selected=current?.id===l.id;
+          const row=document.createElement('button');row.type='button';row.dataset.lessonId=l.id;row.id='lesson-'+l.id;
+          row.className='lesson'+(!ok?' locked':'')+(p.completed?' done':'')+(selected?' selected':'');
+          row.disabled=!ok;if(selected)row.setAttribute('aria-current','true');
+          const left=document.createElement('span');left.textContent=(p.completed?'✓ ':'')+l.order+'. '+l.title;
+          const right=document.createElement('span');right.textContent=selected?'▶ Seçili':ok?(l.durationSec?fmt(l.durationSec):'▶'):'🔒';
+          if(!ok)row.setAttribute('aria-label',l.title+' — giriş gerekli');
+          row.append(left,right);if(ok)row.onclick=()=>openLesson({...l,sectionId:s.id,sectionTitle:s.title,moduleId:m.id,moduleTitle:m.title});box.appendChild(row);
+        });host.appendChild(box);
+      });
     });
+    if(focused){const row=$('lesson-'+focused);if(row&&!row.disabled)row.focus({preventScroll:true});}
   }
   function updateMetrics(){
     const lessons=flatLessons();let done=0,mins=0;
@@ -244,7 +299,8 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
   }
   async function loadProgress(){
     if(!profile)return;
-    try{const d=await api('/api/progress');progress={};(d.progress||[]).forEach(p=>progress[p.lesson_id]=p);renderLessons();updateMetrics();}catch(e){console.warn(e);}
+    const startedSession=session;
+    try{const d=await api('/api/progress');if(!profile||session!==startedSession)return;progress={};(d.progress||[]).forEach(p=>progress[p.lesson_id]=p);renderLessons();updateMetrics();}catch(e){console.warn(e);}
   }
   /* Per-student resume; backend progress and authorization remain authoritative. */
   function resumeKey(l){return 'kmtAcademyResume:v2:'+(profile?profile.registerNo:'guest')+':'+l.id;}
@@ -274,7 +330,7 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
   }
   function updateSmart(){
     const duration=Number(playerEl.duration),time=Number(playerEl.currentTime)||0;
-    const valid=Number.isFinite(duration)&&duration>0;
+    const valid=mediaReady&&Number.isFinite(duration)&&duration>0;
     $('smartElapsed').textContent=fmt(time);
     $('smartDuration').textContent=valid?fmt(duration):'0:00';
     const seek=$('smartSeek');seek.disabled=!current||!valid;seek.max=valid?String(duration):'0';seek.value=valid?String(Math.min(time,duration)):'0';
@@ -292,12 +348,10 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
     $('smartNext').disabled=index<0||index>=ls.length-1;
     $('smartBack').disabled=!current||!valid||time<=.2;
     $('smartForward').disabled=!current||!valid||time>=duration-.2;
-    $('smartPlay').disabled=!current;
-    $('smartLessonPosition').textContent=index>=0?(index+1)+' / '+ls.length:'—';
-    $('smartNote').textContent=smartCopy(
-      'İzleme konumunuz kaydedilir. TR/EN yalnızca paneli çevirir; video sesi ve yazıları değişmez.',
-      'Your position is saved. TR/EN translates controls only; original video audio and titles stay unchanged.'
-    );
+    $('smartPlay').disabled=!current||!mediaReady;
+    const categoryLessons=current?ls.filter(l=>l.sectionId===current.sectionId):[];
+    const categoryIndex=current?categoryLessons.findIndex(l=>l.id===current.id):-1;
+    $('smartLessonPosition').textContent=categoryIndex>=0?current.sectionTitle+' · '+(categoryIndex+1)+' / '+categoryLessons.length:'—';
     const chapters=$('smartChapters');
     if(current&&Array.isArray(current.chapters)&&current.chapters.length){
       chapters.classList.remove('hidden');
@@ -314,72 +368,89 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
       if(!Number.isFinite(Number(c.start))||Number(c.start)<0||!c.title)return;
       const b=document.createElement('button');b.type='button';b.dataset.time=String(Number(c.start));
       b.textContent=(i+1)+' · '+c.title;
-      b.onclick=()=>{if(playerEl.readyState>=1){playerEl.currentTime=Number(c.start);playerEl.play().catch(()=>{});}};
+      b.onclick=()=>{if(mediaReady&&playerEl.readyState>=1){playerEl.currentTime=Number(c.start);playerEl.play().catch(()=>{});}};
       host.appendChild(b);
     });
     host.classList.toggle('hidden',!host.children.length);
   }
+  function resetMedia(){
+    mediaReady=false;clearInterval(saveTimer);
+    if(metadataHandler){playerEl.removeEventListener('loadedmetadata',metadataHandler);metadataHandler=null;}
+    if(ticketController){ticketController.abort();ticketController=null;}
+    playerEl.pause();playerEl.removeAttribute('src');playerEl.load();
+    playerEl.classList.add('hidden');$('videoBox').classList.remove('has-video');
+    emptyState.classList.remove('hidden');
+  }
+  function scrollToPlayer(){
+    const host=mainPanel.querySelector('.playerWrap');
+    host.scrollIntoView({behavior:'smooth',block:'start'});
+  }
   async function openLesson(l){
-    if(!canAccess(l))return;
+    l=flatLessons().find(item=>item.id===l.id);
+    if(!l||!canAccess(l))return;
+    if(current?.id===l.id&&mediaReady){activeSection=l.sectionId;renderNav();renderLessons();scrollToPlayer();return;}
     const requestId=++openingEpoch;
-    clearInterval(saveTimer);
-    if(current&&mediaReady){
-      const wasPlaying=!playerEl.paused;
-      if(wasPlaying)playerEl.pause();
-      await saveProgress(false);
-      if(requestId!==openingEpoch)return;
-    }
+    if(current&&mediaReady)void saveProgress(false);
+    resetMedia();
+    current=l;activeSection=l.sectionId;
+    $('nowTitle').textContent=l.title;
+    $('nowMeta').textContent=l.sectionTitle+' • '+l.moduleTitle;
+    $('nowAccess').textContent=profile?'Kayıtlı Öğrenci: '+profile.registerNo:'—';
+    emptyState.textContent='Video yükleniyor…';
+    $('kmtSmartPanel').classList.remove('hidden');
+    document.body.classList.add('kmt-smart-player-ready');
+    populateChapters(l);lastResumeCacheTime=-1;
+    renderNav();renderLessons();updateSmart();scrollToPlayer();
+    const controller=new AbortController();ticketController=controller;
     try{
-      const d=await api('/api/video-ticket/'+encodeURIComponent(l.id),{method:'POST'});
+      const d=await api('/api/video-ticket/'+encodeURIComponent(l.id),{method:'POST',signal:controller.signal});
       if(requestId!==openingEpoch)return;
       if(!d||!d.url)throw new Error('video-url-missing');
-      mediaReady=false;
-      current=l;
-      $('nowTitle').textContent=l.title;
-      $('nowMeta').textContent=l.sectionTitle+' • '+l.moduleTitle;
-      $('nowAccess').textContent=profile?'Kayıtlı Öğrenci: '+profile.registerNo:'—';
       const u=new URL(location.href);u.searchParams.set('lesson',l.id);
       if(profile&&profile.sessionMode==='book')u.searchParams.set('mode','book');
       history.replaceState(null,'',u.pathname+'?'+u.searchParams.toString());
-      emptyState.classList.add('hidden');playerEl.classList.remove('hidden');
-      $('kmtSmartPanel').classList.remove('hidden');document.body.classList.add('kmt-smart-player-ready');
+      playerEl.classList.remove('hidden');$('videoBox').classList.add('has-video');
+      emptyState.classList.add('hidden');
       if(!plyr&&typeof Plyr==='function'){
-        plyr=new Plyr(playerEl,{controls:['play-large','play','progress','current-time','duration','mute','volume','settings','fullscreen'],speed:{selected:1,options:[.25,.5,.75,1,1.25,1.5,2]}});
+        try{plyr=new Plyr(playerEl,{controls:['play-large','play','progress','current-time','duration','mute','volume','settings','fullscreen'],speed:{selected:1,options:[.25,.5,.75,1,1.25,1.5,2]}});}catch(e){console.warn('Plyr başlatılamadı',e);}
       }
-      populateChapters(l);
-      lastResumeCacheTime=-1;
-      playerEl.addEventListener('loadedmetadata',()=>{
-        if(requestId!==openingEpoch||!current||current.id!==l.id)return;
+      metadataHandler=()=>{
+        metadataHandler=null;
+        if(requestId!==openingEpoch||current?.id!==l.id)return;
         const resume=savedPosition(l,playerEl.duration);
         if(resume>0)playerEl.currentTime=resume;
-        mediaReady=true;
-        playerEl.playbackRate=Number($('smartSpeed').value)||1;
-        updateSmart();
-        playerEl.play().catch(()=>{});
-      },{once:true});
-      playerEl.src=d.url;playerEl.load();
-      updateSmart();
-      if(window.innerWidth<=900){$('videoBox').scrollIntoView({behavior:'smooth',block:'center'});}
+        mediaReady=true;playerEl.playbackRate=Number($('smartSpeed').value)||1;
+        updateSmart();playerEl.play().catch(()=>{});
+      };
+      playerEl.addEventListener('loadedmetadata',metadataHandler,{once:true});
+      playerEl.src=d.url;playerEl.load();updateSmart();
     }catch(e){
-      if(requestId===openingEpoch){$('nowMeta').textContent='Video açılamadı: '+e.message;}
-    }
+      if(requestId===openingEpoch){
+        resetMedia();emptyState.textContent='Video açılamadı. Dersi yeniden seçin.';updateSmart();
+        console.warn('Video açılamadı',e);
+      }
+    }finally{if(ticketController===controller)ticketController=null;}
   }
   async function saveProgress(ended=false){
-    const l=current,d=Number(playerEl.duration),time=Number(playerEl.currentTime);
+    const l=current,d=Number(playerEl.duration),time=Number(playerEl.currentTime),startedSession=session;
     if(!mediaReady||!l||!profile||!canAccess(l)||!Number.isFinite(d)||d<=0||!Number.isFinite(time))return;
     cacheResume(l,time,d,ended);
-    try{
-      await api('/api/progress/'+encodeURIComponent(l.id),{
-        method:'PUT',body:JSON.stringify({watchedSec:time,durationSec:d,ended})
-      });
-    }catch(e){console.warn('İzleme ilerlemesi sunucuya kaydedilemedi',e);}
+    const key=startedSession+':'+l.id,payload=JSON.stringify({watchedSec:time,durationSec:d,ended});
+    const previous=progressWrites.get(key)||Promise.resolve();
+    const pending=previous.catch(()=>{}).then(async()=>{
+      if(session!==startedSession||!profile)return;
+      try{await api('/api/progress/'+encodeURIComponent(l.id),{method:'PUT',body:payload});}
+      catch(e){console.warn('İzleme ilerlemesi sunucuya kaydedilemedi',e);}
+    });
+    progressWrites.set(key,pending);
+    try{await pending;}finally{if(progressWrites.get(key)===pending)progressWrites.delete(key);}
   }
   $('smartPrev').onclick=()=>{const {ls,index}=lessonNeighbors();if(index>0)openLesson(ls[index-1]);};
   $('smartNext').onclick=()=>{const {ls,index}=lessonNeighbors();if(index>=0&&index<ls.length-1)openLesson(ls[index+1]);};
-  $('smartPlay').onclick=()=>{if(!current)return;playerEl.paused?playerEl.play().catch(()=>{}):playerEl.pause();};
-  $('smartBack').onclick=()=>{if(!current||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.max(0,playerEl.currentTime-10);updateSmart();};
-  $('smartForward').onclick=()=>{if(!current||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.min(playerEl.duration,playerEl.currentTime+10);updateSmart();};
-  $('smartSeek').oninput=e=>{if(!current||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.min(playerEl.duration,Math.max(0,Number(e.target.value)));updateSmart();};
+  $('smartPlay').onclick=()=>{if(!current||!mediaReady)return;playerEl.paused?playerEl.play().catch(()=>{}):playerEl.pause();};
+  $('smartBack').onclick=()=>{if(!current||!mediaReady||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.max(0,playerEl.currentTime-10);updateSmart();};
+  $('smartForward').onclick=()=>{if(!current||!mediaReady||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.min(playerEl.duration,playerEl.currentTime+10);updateSmart();};
+  $('smartSeek').oninput=e=>{if(!current||!mediaReady||!Number.isFinite(playerEl.duration))return;playerEl.currentTime=Math.min(playerEl.duration,Math.max(0,Number(e.target.value)));updateSmart();};
   $('smartSpeed').onchange=e=>{playerEl.playbackRate=Number(e.target.value)||1;};
   $('smartLang').onclick=()=>{smartLang=smartLang==='tr'?'en':'tr';updateSmart();};
   $('smartFull').onclick=()=>{
@@ -399,7 +470,7 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
   playerEl.addEventListener('seeking',updateSmart);
   playerEl.addEventListener('play',()=>{
     clearInterval(saveTimer);
-    saveTimer=setInterval(()=>saveProgress(false),15000);
+    if(mediaReady)saveTimer=setInterval(()=>saveProgress(false),15000);
     updateSmart();
   });
   playerEl.addEventListener('pause',()=>{
@@ -409,10 +480,16 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
   });
   playerEl.addEventListener('ended',async()=>{
     clearInterval(saveTimer);
-    if(current)cacheResume(current,0,playerEl.duration,true);
+    if(!mediaReady||!current)return;
+    const startedSession=session;
+    cacheResume(current,0,playerEl.duration,true);
     await saveProgress(true);
-    await loadProgress();
+    if(session===startedSession&&profile)await loadProgress();
     updateSmart();
+  });
+  playerEl.addEventListener('error',()=>{
+    if(!current||!playerEl.getAttribute('src'))return;
+    resetMedia();emptyState.textContent='Video açılamadı. Dersi yeniden seçin.';updateSmart();
   });
   playerEl.addEventListener('ratechange',()=>{
     if(document.activeElement!==$('smartSpeed'))$('smartSpeed').value=String(playerEl.playbackRate);
@@ -514,13 +591,13 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
     }finally{button.disabled=false;button.textContent='Google ile Giriş Yap';await studentAuth.signOut().catch(()=>{});}
   };
   $('studentLoginBtn').onclick=login;$('regInput').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
-  $('logoutBtn').onclick=async()=>{stopApprovalPoll();try{await api('/api/student-logout',{method:'POST'});}catch{}await studentAuth.signOut().catch(()=>{});session='';profile=null;current=null;progress={};openingEpoch++;mediaReady=false;clearInterval(saveTimer);sessionStorage.removeItem('kmtStudentSession');playerEl.pause();$('kmtSmartPanel').classList.add('hidden');document.body.classList.remove('kmt-smart-player-ready');playerEl.removeAttribute('src');playerEl.load();playerEl.classList.add('hidden');emptyState.classList.remove('hidden');$('nowTitle').textContent='Bir ders seçin';$('nowMeta').textContent='Müfredattan video seçerek başlayın.';$('regInput').value='';$('linkGoogleBtn').textContent='Google Hesabını Bağla';$('linkGoogleBtn').disabled=false;$('loginMsg').className='loginMsg';$('loginMsg').textContent='Çıkış yapıldı. Başka üyenin sicil numarasını girin.';const nextUrl=new URL(location.href);nextUrl.searchParams.delete('reg');history.replaceState(null,'',nextUrl);updateLoginState();$('regInput').focus();};
+  $('logoutBtn').onclick=async()=>{stopApprovalPoll();try{await api('/api/student-logout',{method:'POST'});}catch{}await studentAuth.signOut().catch(()=>{});session='';profile=null;current=null;progress={};openingEpoch++;resetMedia();sessionStorage.removeItem('kmtStudentSession');$('kmtSmartPanel').classList.add('hidden');document.body.classList.remove('kmt-smart-player-ready');emptyState.textContent='Ders oynatıcı burada açılacak.';$('nowTitle').textContent='Bir ders seçin';$('nowMeta').textContent='';activeSection='basic-combatives';$('regInput').value='';$('linkGoogleBtn').textContent='Google Hesabını Bağla';$('linkGoogleBtn').disabled=false;$('loginMsg').className='loginMsg';$('loginMsg').textContent='Çıkış yapıldı. Başka üyenin sicil numarasını girin.';const nextUrl=new URL(location.href);nextUrl.searchParams.delete('reg');history.replaceState(null,'',nextUrl);updateLoginState();$('regInput').focus();};
 
   const pre=params.get('reg');if(pre)$('regInput').value=pre.toUpperCase();
   Promise.resolve(JSON.parse($('kmtCatalogData').textContent||'{"sections":[]}')).then(async d=>{
     catalog=d;await restoreSession();updateLoginState();if(profile)await Promise.all([loadProgress(),refreshGoogleLink()]);
     if(wantedLesson){const l=flatLessons().find(x=>x.id===wantedLesson);if(l){activeSection=l.sectionId;renderNav();renderLessons();if(profile)openLesson(l);else{$('nowTitle').textContent=l.title;$('nowMeta').textContent='Dersi izlemek için sicil numaranızla erişim isteği gönderin.';}}}
-  }).catch(e=>{console.error('Online akademi başlatılamadı',e);if(!catalog){$('lessonList').innerHTML='<div class="error" style="padding:18px">Müfredat verisi yüklenemedi.</div>';}else{renderNav();renderLessons();updateMetrics();}});
+  }).catch(e=>{console.error('Online akademi başlatılamadı',e);if(!catalog){$('sectionNav').innerHTML='<div class="error" style="padding:18px">Müfredat verisi yüklenemedi.</div>';}else{renderNav();renderLessons();updateMetrics();}});
 })();
 </script>
 <script src="assets/footer.mono-20261125.js" defer></script>
