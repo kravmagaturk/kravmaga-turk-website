@@ -63,20 +63,21 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deployments list --config wrangler.toml
       - name: Upload candidate version without changing live traffic
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: versions upload --config wrangler.toml
       - name: Publish existing website Worker
-        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY == 'true')
+        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY != 'false')
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy --config wrangler.toml --keep-vars
       - name: Verify public endpoints
-        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY == 'true')
+        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY != 'false')
         run: |
           for path in / /iletisim /krav-maga /online-akademi /kitap /admin; do
             curl --fail --silent --show-error --location --max-time 30 "https://kravmaga.com.tr$path" -o /dev/null
