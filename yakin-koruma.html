@@ -1053,9 +1053,9 @@ Fiyat Teklifi Al
 
 <div class="cpo-wrap">
 
-<div class="cpo-gallery">
+<div class="cpo-gallery" aria-label="Yakın koruma görsel galerisi">
 
-<div class="cpo-photo">
+<div class="cpo-photo" role="button" tabindex="0" aria-label="Görseli büyüt">
 <img
 src="assets/education/cpo.webp"
 alt="Yakın koruma eğitimi"
@@ -1063,14 +1063,14 @@ loading="lazy" decoding="async" fetchpriority="low" width="540" height="720">
 <span>Yakın Koruma</span>
 </div>
 
-<div class="cpo-photo">
+<div class="cpo-photo" role="button" tabindex="0" aria-label="Görseli büyüt">
 <img
 src="assets/security/ozel-guvenlik-xray.webp" alt="Özel güvenlik eğitimi"
 loading="lazy" decoding="async" fetchpriority="low" width="624" height="412">
 <span>Güvenlik</span>
 </div>
 
-<div class="cpo-photo">
+<div class="cpo-photo" role="button" tabindex="0" aria-label="Görseli büyüt">
 <img
 src="hero.webp"
 alt="Krav Maga yakın koruma"
@@ -1311,6 +1311,17 @@ Kadıköy
 
 </main>
 <script src="assets/footer.mono-20261125.js" defer></script>
+
+<style id="cpo-lightbox-style">
+.cpo-gallery .cpo-photo{cursor:zoom-in}.cpo-gallery .cpo-photo:focus-visible{outline:3px solid #d92332;outline-offset:3px}
+.cpo-lightbox{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;padding:56px 16px 24px}
+.cpo-lightbox[hidden]{display:none}.cpo-lightbox img{max-width:100%;max-height:calc(100dvh - 96px);width:auto;height:auto;object-fit:contain;filter:none!important}
+.cpo-lightbox button{position:absolute;right:16px;top:12px;color:#fff;background:#292929;border:1px solid #aaa;border-radius:50%;width:44px;height:44px;font-size:28px;cursor:pointer}
+</style>
+<div class="cpo-lightbox" id="cpo-lightbox" role="dialog" aria-modal="true" aria-label="Büyütülmüş görsel" hidden><button type="button" aria-label="Kapat">×</button><img alt=""></div>
+<script>
+(()=>{const box=document.getElementById('cpo-lightbox');const big=box.querySelector('img');let previous=null;function close(){box.hidden=true;big.removeAttribute('src');document.body.style.overflow='';previous?.focus()}document.querySelectorAll('.cpo-gallery .cpo-photo').forEach(card=>{function open(){const img=card.querySelector('img');if(!img)return;previous=card;big.src=img.dataset.full||img.currentSrc||img.src;big.alt=img.alt;box.hidden=false;document.body.style.overflow='hidden';box.querySelector('button').focus()}card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});box.querySelector('button').addEventListener('click',close);box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()})})();
+</script>
 </body>
 </html>
 
