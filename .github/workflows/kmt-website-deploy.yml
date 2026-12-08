@@ -1,5 +1,18 @@
 name: KMT Website Deployment
 on:
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - '*.js'
+      - '*.png'
+      - '*.webp'
+      - '*.txt'
+      - '*.xml'
+      - '_headers'
+      - '_redirects'
+      - 'assets/**'
+      - '.github/workflows/kmt-website-deploy.yml'
   workflow_dispatch:
     inputs:
       publish:
@@ -44,14 +57,14 @@ jobs:
           git diff --check
           printf '%s\n' 'name = "kravmaga-turk-website"' 'compatibility_date = "2026-12-01"' '[assets]' 'directory = "./site-dist"' > wrangler.toml
       - name: Publish existing website Worker
-        if: inputs.publish
+        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY == 'true')
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy --config wrangler.toml --keep-vars
       - name: Verify public endpoints
-        if: inputs.publish
+        if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY == 'true')
         run: |
           for path in / /iletisim /krav-maga /online-akademi /kitap /admin; do
             curl --fail --silent --show-error --location --max-time 30 "https://kravmaga.com.tr$path" -o /dev/null
