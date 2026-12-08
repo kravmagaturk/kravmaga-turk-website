@@ -1,0 +1,58 @@
+name: KMT Website Deployment
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish to production after validation (false = validation only)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: kmt-main-website-deployment
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare public assets only
+        run: |
+          python3 - <<'PY'
+          import pathlib, subprocess, shutil
+          root=pathlib.Path("site-dist")
+          root.mkdir()
+          allowed={".html",".png",".webp",".js",".txt",".xml"}
+          for name in subprocess.check_output(["git","ls-files","-z"]).decode().split("\0"):
+              if not name: continue
+              p=pathlib.Path(name)
+              if not (name.startswith("assets/") or (len(p.parts)==1 and (p.suffix in allowed or name in {"_headers","_redirects"}))): continue
+              if p.is_symlink() or any(part.startswith(".") for part in p.parts): raise SystemExit("Unexpected public path: "+name)
+              dest=root/p
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copyfile(p,dest)
+          for name in ["index.html","iletisim.html","krav-maga.html","online-akademi.html","_headers","_redirects","robots.txt","sitemap.xml"]:
+              if not (root/name).is_file(): raise SystemExit("Missing "+name)
+          print("Public files:",sum(p.is_file() for p in root.rglob("*")))
+          PY
+      - name: Check patch and prepare Worker configuration
+        run: |
+          git diff --check
+          printf '%s\n' 'name = "kravmaga-turk-website"' 'compatibility_date = "2026-12-01"' '[assets]' 'directory = "./site-dist"' > wrangler.toml
+      - name: Publish existing website Worker
+        if: inputs.publish
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy --config wrangler.toml --keep-vars
+      - name: Verify public endpoints
+        if: inputs.publish
+        run: |
+          for path in / /iletisim /krav-maga /online-akademi /kitap /admin; do
+            curl --fail --silent --show-error --location --max-time 30 "https://kravmaga.com.tr$path" -o /dev/null
+          done
