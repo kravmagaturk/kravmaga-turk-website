@@ -56,6 +56,12 @@ jobs:
         run: |
           git diff --check
           printf '%s\n' 'name = "kravmaga-turk-website"' 'compatibility_date = "2026-12-01"' '[assets]' 'directory = "./site-dist"' > wrangler.toml
+      - name: Verify Cloudflare authorization and existing Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deployments list --config wrangler.toml
       - name: Publish existing website Worker
         if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY == 'true')
         uses: cloudflare/wrangler-action@v3
