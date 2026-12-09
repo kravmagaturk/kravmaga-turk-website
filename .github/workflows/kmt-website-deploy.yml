@@ -97,6 +97,28 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy --config wrangler.toml --keep-vars
+      - name: Purge stale public HTML from Cloudflare edge
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.parse
+          token=os.environ["CF_TOKEN"]
+          def call(method,url,data=None):
+              req=urllib.request.Request(url,data=json.dumps(data).encode() if data is not None else None,method=method,headers={"Authorization":"Bearer "+token,"Content-Type":"application/json"})
+              with urllib.request.urlopen(req,timeout=25) as response: return json.load(response)
+          try:
+              q=urllib.parse.urlencode({"name":"kravmaga.com.tr"})
+              zones=call("GET","https://api.cloudflare.com/client/v4/zones?"+q)
+              ids=[z["id"] for z in zones.get("result",[]) if z.get("name")=="kravmaga.com.tr"]
+              if not ids: raise RuntimeError("Zone not available to deployment token")
+              urls=["https://kravmaga.com.tr/","https://kravmaga.com.tr/index.html","https://kravmaga.com.tr/yakin-koruma","https://kravmaga.com.tr/yakin-koruma.html"]
+              result=call("POST","https://api.cloudflare.com/client/v4/zones/"+ids[0]+"/purge_cache",{"files":urls})
+              if not result.get("success"): raise RuntimeError(str(result.get("errors",[])))
+              print("Purged homepage and close protection HTML cache")
+          except Exception as exc:
+              print("Cache purge requires zone permissions:",str(exc))
+          PY
       - name: Verify public endpoints
         if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY != 'false')
         run: |
