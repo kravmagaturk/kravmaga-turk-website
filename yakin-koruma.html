@@ -1059,7 +1059,7 @@ Fiyat Teklifi Al
 
 <div class="cpo-photo cpo-poster" role="button" tabindex="0" aria-label="Yakın koruma özel eğitim afişini büyüt">
 <img
-src="/assets/security/yakin-koruma-ozel-egitim-cpo-20261208.webp?v=20261209-fix3"
+src="/assets/security/yakin-koruma-ozel-egitim-20261209-final.png"
 alt="İstanbul Kadıköy Krav Maga Türk yakın koruma özel eğitimi (CPO), temel ve ileri program, ücretler ve katılım koşulları"
 loading="lazy" decoding="async" fetchpriority="low" width="1122" height="1402">
 <span>Yakın Koruma · Büyüt</span>
@@ -1314,7 +1314,7 @@ Kadıköy
 .cpo-lightbox[hidden]{display:none}.cpo-lightbox img{max-width:100%;max-height:calc(100dvh - 96px);width:auto;height:auto;object-fit:contain;filter:none!important}
 .cpo-lightbox button{position:absolute;right:16px;top:12px;color:#fff;background:#292929;border:1px solid #aaa;border-radius:50%;width:44px;height:44px;font-size:28px;cursor:pointer}
 </style>
-<div class="cpo-lightbox" id="cpo-lightbox" role="dialog" aria-modal="true" aria-label="Büyütülmüş görsel" hidden><button type="button" aria-label="Kapat">×</button><a class="cpo-full-link" href="/assets/security/yakin-koruma-ozel-egitim-cpo-20261208.webp?v=20261209-fix3" target="_blank" rel="noopener" hidden>Tam boyut aç</a><img alt=""></div>
+<div class="cpo-lightbox" id="cpo-lightbox" role="dialog" aria-modal="true" aria-label="Büyütülmüş görsel" hidden><button type="button" aria-label="Kapat">×</button><a class="cpo-full-link" href="/assets/security/yakin-koruma-ozel-egitim-20261209-final.png" target="_blank" rel="noopener" hidden>Tam boyut aç</a><img alt=""></div>
 <script>
 (()=>{const box=document.getElementById('cpo-lightbox');const big=box.querySelector('img');let previous=null;function close(){box.hidden=true;big.removeAttribute('src');document.body.style.overflow='';previous?.focus()}document.querySelectorAll('.cpo-gallery .cpo-photo').forEach(card=>{function open(){const img=card.querySelector('img');if(!img)return;previous=card;big.src=img.dataset.full||img.currentSrc||img.src;big.alt=img.alt;const full=box.querySelector(".cpo-full-link");full.href=big.src;full.hidden=!card.classList.contains("cpo-poster");box.hidden=false;document.body.style.overflow='hidden';box.querySelector('button').focus()}card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});box.querySelector('button').addEventListener('click',close);box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()})})();
 </script>
