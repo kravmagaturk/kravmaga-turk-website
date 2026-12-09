@@ -69,8 +69,8 @@ jobs:
           for i,line in enumerate(lines):
               assert d.textlength(line,font=font)<=362
               d.text((68,1058+i*16),line,font=font,fill=(15,15,15),anchor="lt")
-          im.save(p/"yakin-koruma-ozel-egitim-cpo-20261209.webp",quality=94,method=6)
-          im.resize((240,300),Image.Resampling.LANCZOS).save(p/"home-cpo-240w-20261209.webp",quality=82,method=6)
+          im.save(p/"yakin-koruma-ozel-egitim-cpo-20261209-r2.webp",quality=94,method=6)
+          im.resize((240,300),Image.Resampling.LANCZOS).save(p/"home-cpo-240w-20261209-r2.webp",quality=82,method=6)
           print("CPO poster and thumbnail updated; original QR preserved")
           PY
       - name: Check patch and prepare Worker configuration
@@ -101,7 +101,7 @@ jobs:
         if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY != 'false')
         run: |
           failed=0
-          for path in / /iletisim /krav-maga /online-akademi /kitap /admin; do
+          for path in / /iletisim /krav-maga /online-akademi /kitap /admin /yakin-koruma /assets/security/yakin-koruma-ozel-egitim-cpo-20261209-r2.webp /assets/security/home-cpo-240w-20261209-r2.webp; do
             code=$(curl --silent --show-error --location --max-time 30 -A 'Mozilla/5.0 (compatible; KMT-HealthCheck/1.0)' -o /dev/null -w '%{http_code}' "https://kravmaga.com.tr$path") || code=000
             echo "$path HTTP $code"
             case "$code" in 2*) ;; *) failed=1;; esac
