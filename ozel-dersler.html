@@ -1028,6 +1028,12 @@ img{max-width:100%}
 .kmt-page .kmt-info-row{min-width:0;box-sizing:border-box;overflow-wrap:anywhere;}
 .kmt-page .kmt-info-row strong{max-width:100%;overflow-wrap:anywhere;}
 @media(max-width:750px){.kmt-page .kmt-info-card{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
+
+/* Three evenly spaced fee cards, side by side on every screen */
+.kmt-page .kmt-price-info{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:clamp(5px,1.5vw,12px)!important;width:100%;box-sizing:border-box;}
+.kmt-page .kmt-price-item{min-width:0;box-sizing:border-box;padding:clamp(8px,1.8vw,16px)!important;overflow-wrap:break-word;}
+.kmt-page .kmt-price-item strong{display:block;font-size:clamp(11px,2.8vw,14px)!important;line-height:1.35;overflow-wrap:anywhere;}
+.kmt-page .kmt-price-item small{font-size:clamp(9px,2.2vw,10px);}
 </style>
 </head>
 
@@ -1099,7 +1105,6 @@ ilerleme hızına ve çalışma ihtiyaçlarına göre uygulanır.
 <div class="kmt-info-row"><small>Seans</small><strong>60 Dakika</strong></div>
 <div class="kmt-info-row"><small>Paket</small><strong>1 Paket</strong></div>
 <div class="kmt-info-row"><small>Ders</small><strong>1 Ders</strong></div>
-<div class="kmt-info-row"><small>Fiyat</small><strong>4.000 ₺ + KDV</strong></div>
 <div class="kmt-info-row"><small>Önerilen Düzen</small><strong>Haftada 2 Seans</strong></div>
 
 </div>
@@ -1484,6 +1489,11 @@ Eğitmen ile bire bir 60 dakikalık Krav Maga seansı.
 
 <strong>1 Ders</strong>
 
+</div>
+
+<div class="kmt-price-item">
+<small>Fiyat</small>
+<strong>4.000 ₺ + KDV</strong>
 </div>
 
 </div>
