@@ -1020,6 +1020,14 @@ img{max-width:100%}
   .kmt-page .kmt-info-row{min-width:0!important;overflow-wrap:break-word!important;}
   .kmt-page .kmt-info-row strong{font-size:clamp(11px,3.2vw,13px)!important;line-height:1.35!important;overflow-wrap:anywhere!important;}
 }
+
+/* Summary cards: equal-width columns on desktop and mobile */
+.kmt-page .kmt-intro-grid-aligned>.kmt-info-card{min-width:0;box-sizing:border-box;}
+.kmt-page .kmt-info-card{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:clamp(10px,2vw,22px)!important;align-content:start;}
+.kmt-page .kmt-info-card h3{grid-column:1/-1;}
+.kmt-page .kmt-info-row{min-width:0;box-sizing:border-box;overflow-wrap:anywhere;}
+.kmt-page .kmt-info-row strong{max-width:100%;overflow-wrap:anywhere;}
+@media(max-width:750px){.kmt-page .kmt-info-card{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
 </style>
 </head>
 
@@ -1093,7 +1101,7 @@ ilerleme hızına ve çalışma ihtiyaçlarına göre uygulanır.
 <div class="kmt-info-row"><small>Ders</small><strong>1 Ders</strong></div>
 <div class="kmt-info-row"><small>Fiyat</small><strong>4.000 ₺ + KDV</strong></div>
 <div class="kmt-info-row"><small>Önerilen Düzen</small><strong>Haftada 2 Seans</strong></div>
-<div class="kmt-info-row"><small>Eğitmen</small><strong>Bülent Çetin</strong></div>
+
 </div>
 
 </div>
