@@ -1010,6 +1010,16 @@ img{max-width:100%}
 .kmt-page .kmt-location p{font-size:14px;}
 .kmt-page .kmt-location-card{padding:16px;}
 }
+
+/* Private lesson summary: balanced two-column layout on phones */
+@media(max-width:750px){
+  .kmt-page .kmt-intro-grid-aligned{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;max-width:100%!important;gap:16px!important;}
+  .kmt-page .kmt-intro-grid-aligned>.kmt-intro-text,
+  .kmt-page .kmt-intro-grid-aligned>.kmt-info-card{min-width:0!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;}
+  .kmt-page .kmt-info-card{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:12px!important;padding:16px 14px!important;}
+  .kmt-page .kmt-info-row{min-width:0!important;overflow-wrap:break-word!important;}
+  .kmt-page .kmt-info-row strong{font-size:clamp(11px,3.2vw,13px)!important;line-height:1.35!important;overflow-wrap:anywhere!important;}
+}
 </style>
 </head>
 
@@ -1081,7 +1091,7 @@ ilerleme hızına ve çalışma ihtiyaçlarına göre uygulanır.
 <div class="kmt-info-row"><small>Seans</small><strong>60 Dakika</strong></div>
 <div class="kmt-info-row"><small>Paket</small><strong>1 Paket</strong></div>
 <div class="kmt-info-row"><small>Ders</small><strong>1 Ders</strong></div>
-<div class="kmt-info-row"><small>Fiyat</small><strong>4.000 ₺ + KDV / Seans</strong></div>
+<div class="kmt-info-row"><small>Fiyat</small><strong>4.000 ₺ + KDV</strong></div>
 <div class="kmt-info-row"><small>Önerilen Düzen</small><strong>Haftada 2 Seans</strong></div>
 <div class="kmt-info-row"><small>Eğitmen</small><strong>Bülent Çetin</strong></div>
 </div>
