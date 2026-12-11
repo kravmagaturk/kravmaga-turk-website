@@ -112,7 +112,7 @@ jobs:
               zones=call("GET","https://api.cloudflare.com/client/v4/zones?"+q)
               ids=[z["id"] for z in zones.get("result",[]) if z.get("name")=="kravmaga.com.tr"]
               if not ids: raise RuntimeError("Zone not available to deployment token")
-              urls=["https://kravmaga.com.tr/","https://kravmaga.com.tr/index.html","https://kravmaga.com.tr/yakin-koruma","https://kravmaga.com.tr/yakin-koruma.html"]
+              urls=["https://kravmaga.com.tr/","https://kravmaga.com.tr/index.html","https://kravmaga.com.tr/yakin-koruma","https://kravmaga.com.tr/yakin-koruma.html","https://kravmaga.com.tr/ozel-dersler","https://kravmaga.com.tr/ozel-dersler.html"]
               result=call("POST","https://api.cloudflare.com/client/v4/zones/"+ids[0]+"/purge_cache",{"files":urls})
               if not result.get("success"): raise RuntimeError(str(result.get("errors",[])))
               print("Purged homepage and close protection HTML cache")
