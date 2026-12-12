@@ -1,20 +1,17 @@
-# Retired URLs with direct current equivalents. Do not redirect unknown URLs.
-/index.htm / 301
-/egitimmodul /egitim-icerigi 301
-/egitimler /icerikler 301
-/egitimler.html /icerikler 301
-/krav-maga-egitimleri /icerikler 301
-/cocuklar-seansi-katilim-bilgileri /cocuk-krav-maga 301
-/online-egitim /online-akademi 301
-
-/hakkimizda/ /bulent-cetin 301
-/hakkimizda /bulent-cetin 301
-/ozel-ders /ozel-dersler 301
-/bulent-cetin-kimdir /bulent-cetin 301
-/krav-maga-egitim-kitabi /blog-krav-maga-turk-yeni-kitap 301
-/krav-maga-kurslari /krav-maga 301
-
-/udemy-online-egitim-platformu /blog-online-egitim-27-ulkede 301
-/juniour /cocuk-krav-maga 301
-/kidsyetenek /cocuk-krav-maga 301
-/krav-maga-sisteminde-guncel-bilgiler /blog 301
+/index.htm https://kravmaga.com.tr/ 301
+/egitimmodul https://kravmaga.com.tr/egitim-icerigi 301
+/egitimler https://kravmaga.com.tr/icerikler 301
+/egitimler.html https://kravmaga.com.tr/icerikler 301
+/krav-maga-egitimleri https://kravmaga.com.tr/icerikler 301
+/cocuklar-seansi-katilim-bilgileri https://kravmaga.com.tr/cocuk-krav-maga 301
+/online-egitim https://kravmaga.com.tr/online-akademi 301
+/hakkimizda/ https://kravmaga.com.tr/bulent-cetin 301
+/hakkimizda https://kravmaga.com.tr/bulent-cetin 301
+/ozel-ders https://kravmaga.com.tr/ozel-dersler 301
+/bulent-cetin-kimdir https://kravmaga.com.tr/bulent-cetin 301
+/krav-maga-egitim-kitabi https://kravmaga.com.tr/blog-krav-maga-turk-yeni-kitap 301
+/krav-maga-kurslari https://kravmaga.com.tr/krav-maga 301
+/udemy-online-egitim-platformu https://kravmaga.com.tr/blog-online-egitim-27-ulkede 301
+/juniour https://kravmaga.com.tr/cocuk-krav-maga 301
+/kidsyetenek https://kravmaga.com.tr/cocuk-krav-maga 301
+/krav-maga-sisteminde-guncel-bilgiler https://kravmaga.com.tr/blog 301
