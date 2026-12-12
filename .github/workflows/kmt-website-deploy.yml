@@ -112,7 +112,7 @@ jobs:
               zones=call("GET","https://api.cloudflare.com/client/v4/zones?"+q)
               ids=[z["id"] for z in zones.get("result",[]) if z.get("name")=="kravmaga.com.tr"]
               if not ids: raise RuntimeError("Zone not available to deployment token")
-              urls=["https://kravmaga.com.tr/","https://kravmaga.com.tr/index.html","https://kravmaga.com.tr/yakin-koruma","https://kravmaga.com.tr/yakin-koruma.html","https://kravmaga.com.tr/ozel-dersler","https://kravmaga.com.tr/ozel-dersler.html"]
+              urls=["https://kravmaga.com.tr/","https://kravmaga.com.tr/index.html","https://kravmaga.com.tr/yakin-koruma","https://kravmaga.com.tr/yakin-koruma.html","https://kravmaga.com.tr/ozel-dersler","https://kravmaga.com.tr/ozel-dersler.html","https://kravmaga.com.tr/blog","https://kravmaga.com.tr/blog.html","https://kravmaga.com.tr/icerikler","https://kravmaga.com.tr/icerikler.html","https://kravmaga.com.tr/blog-boyun-kilitleri-ve-riskler"]
               result=call("POST","https://api.cloudflare.com/client/v4/zones/"+ids[0]+"/purge_cache",{"files":urls})
               if not result.get("success"): raise RuntimeError(str(result.get("errors",[])))
               print("Purged homepage and close protection HTML cache")
@@ -123,8 +123,12 @@ jobs:
         if: (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && vars.KMT_AUTO_DEPLOY != 'false')
         run: |
           failed=0
-          for path in / /iletisim /krav-maga /online-akademi /kitap /admin /yakin-koruma /assets/security/yakin-koruma-ozel-egitim-cpo-20261209-r2.webp /ozel-dersler; do
-            code=$(curl --silent --show-error --location --max-time 30 -A 'Mozilla/5.0 (compatible; KMT-HealthCheck/1.0)' -o /dev/null -w '%{http_code}' "https://kravmaga.com.tr$path") || code=000
+          for path in / /iletisim /krav-maga /online-akademi /kitap /admin /yakin-koruma /assets/security/yakin-koruma-ozel-egitim-cpo-20261209-r2.webp /ozel-dersler /blog /icerikler /blog-boyun-kilitleri-ve-riskler; do
+            for attempt in 1 2 3 4 5; do
+              code=$(curl --silent --show-error --location --max-time 30 -A 'Mozilla/5.0 (compatible; KMT-HealthCheck/1.0)' -o /dev/null -w '%{http_code}' "https://kravmaga.com.tr$path") || code=000
+              case "$code" in 2*) break;; esac
+              sleep 5
+            done
             echo "$path HTTP $code"
             case "$code" in 2*) ;; *) failed=1;; esac
           done
