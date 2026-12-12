@@ -89,7 +89,7 @@
 #new26 .devices img{object-fit:contain}
 #new26 .in+#kmt-egitim-title{padding-top:45px}
 #new26 #kmt-egitim-title+.in{padding-top:14px}
-body #academy-footer{display:grid!important;grid-template-columns:1.1fr .75fr 1fr 1.55fr!important;gap:28px!important;width:89%!important;max-width:1420px!important;margin:auto!important;align-items:start!important;padding:42px 0!important;text-align:left!important}
+body #academy-footer{display:grid!important;grid-template-columns:1.1fr .75fr 1fr 1.55fr!important;gap:28px!important;width:89%!important;max-width:1420px!important;margin:auto!important;align-items:start!important;padding:22px 0!important;text-align:left!important}
 #academy-footer>div,#academy-footer form{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:9px!important;min-width:0!important;text-align:left!important}
 #academy-footer>div>a{font:14px/1.45 Arial!important;letter-spacing:0!important;color:#ccc!important;text-decoration:none!important;overflow-wrap:anywhere}
 #academy-footer>div>a:hover{color:#ff8585!important}
@@ -111,9 +111,9 @@ body #academy-footer>.kmt-footer-info>:not(.kmt-footer-social){grid-column:1/-1!
 body #academy-footer>.kmt-footer-info>.kmt-footer-social{width:36px!important;height:36px!important;margin:0!important;justify-self:start!important}
 
 @media(max-width:800px){
-body #academy-footer{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr)!important;gap:21px 12px!important;padding:22px 0!important}
-body #academy-footer>.kmt-footer-brand{display:grid!important;grid-column:1/-1!important;grid-template-columns:44px minmax(0,1fr)!important;grid-template-rows:auto auto!important;gap:2px 11px!important;align-items:center!important}
-body #academy-footer>.kmt-footer-brand img{grid-row:1/3!important;width:44px!important;height:44px!important;object-fit:contain!important;margin:0!important}
+body #academy-footer{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr)!important;gap:13px 12px!important;padding:14px 0!important}
+body #academy-footer>.kmt-footer-brand{display:grid!important;grid-column:1/-1!important;grid-template-columns:38px minmax(0,1fr)!important;grid-template-rows:auto auto!important;gap:2px 11px!important;align-items:center!important}
+body #academy-footer>.kmt-footer-brand img{grid-row:1/3!important;width:38px!important;height:38px!important;object-fit:contain!important;margin:0!important}
 body #academy-footer>.kmt-footer-brand strong{align-self:end!important;font-size:15px!important;letter-spacing:.6px!important}
 body #academy-footer>.kmt-footer-brand small{align-self:start!important;font-size:10px!important;margin:0!important;letter-spacing:1px!important}
 body #academy-footer form{grid-column:1/-1!important;width:100%!important}
@@ -122,3 +122,5 @@ body #academy-footer .kmt-subscribe-row input{width:100%!important;box-sizing:bo
 body #academy-footer .kmt-footer-unsubscribe{grid-column:1/-1!important;justify-self:start!important}
 body #academy-footer>div>a{font-size:clamp(13px,3.6vw,14px)!important}
 }
+
+body #academy-footer form{gap:4px!important}body #academy-footer .kmt-subscribe-options{margin:0!important;gap:4px 8px!important}

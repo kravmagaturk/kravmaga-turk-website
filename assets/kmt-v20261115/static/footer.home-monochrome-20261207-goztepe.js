@@ -57,7 +57,7 @@
         border-top:2px solid #d60000;font-family:Arial,Helvetica,sans-serif
       }
       .kmt-footer-inner{
-        max-width:1536px;margin:0 auto;padding:18px 5% 15px;
+        max-width:1536px;margin:0 auto;padding:12px 5% 10px;
         display:flex;align-items:center;justify-content:space-between;gap:18px
       }
       .kmt-footer-brand strong{
@@ -231,7 +231,7 @@
         .kmt-nav-drop a{white-space:normal}
         /* Compact but readable mobile footer — keep subscribe and KVKK controls intact */
         .kmt-site-footer{padding:0!important;max-width:100%;overflow-x:clip}
-        .kmt-site-footer .kmt-footer-inner{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;padding:10px 14px 7px}
+        .kmt-site-footer .kmt-footer-inner{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:8px 14px 5px}
         .kmt-site-footer .kmt-footer-brand strong{font-size:16px;line-height:1.08}
         .kmt-site-footer .kmt-footer-brand small{font-size:8px;letter-spacing:.6px;margin-top:2px}
         .kmt-site-footer .kmt-footer-info{margin-top:1px;justify-content:flex-start;gap:4px 12px}
@@ -346,7 +346,6 @@
           </div>
           <div class="kmt-footer-info">
             <a href="/iletisim">İLETİŞİM</a>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6ztepe%20Ba%C4%9Fdat%20Caddesi%20No%3A%20167%2FB%20Blok%2034730%20Kad%C4%B1k%C3%B6y-%C4%B0stanbul" target="_blank" rel="noopener">Göztepe Bağdat Caddesi No: 167/B Blok 34730 Kadıköy-İstanbul</a>
             <a href="https://www.instagram.com/kravmagaturk" target="_blank" rel="noopener">INSTAGRAM</a>
             <a href="https://www.youtube.com/@KravMagaTurk" target="_blank" rel="noopener">YOUTUBE</a>
           </div>
