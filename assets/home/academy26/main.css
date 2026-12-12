@@ -105,3 +105,7 @@ body #academy-footer{display:grid!important;grid-template-columns:1.1fr .75fr 1f
 @media(prefers-reduced-motion:reduce){#new26 *{transition:none!important;transform:none!important}}
 @media(hover:none){#new26 .brands svg:nth-child(n){filter:none}}
 body #academy-footer .kmt-footer-info>*{white-space:normal!important;max-width:100%!important;overflow-wrap:anywhere!important;min-width:0!important}body #academy-footer .kmt-footer-info{white-space:normal!important;overflow-wrap:anywhere!important}body #academy-footer form>*{max-width:100%!important;min-width:0!important}
+
+body #academy-footer>.kmt-footer-info{display:grid!important;grid-template-columns:36px minmax(0,1fr)!important;gap:6px 8px!important;align-content:start!important}
+body #academy-footer>.kmt-footer-info>:not(.kmt-footer-social){grid-column:1/-1!important}
+body #academy-footer>.kmt-footer-info>.kmt-footer-social{width:36px!important;height:36px!important;margin:0!important;justify-self:start!important}
