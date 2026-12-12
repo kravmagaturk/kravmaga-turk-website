@@ -73,6 +73,7 @@ body.kmt-home-dark #abonelik .kmt-subscribe-options input[type="checkbox"]{width
 body.kmt-home-dark #abonelik .kmt-footer-privacy-link{display:inline-flex;align-items:center;min-height:24px;padding:3px 0}
 </style>
 <link rel="preload" as="image" imagesrcset="/assets/home/kmt-ellik-600.webp 600w, /assets/home/kmt-ellik-960.webp 960w, /assets/home/kmt-ellik-1536.webp 1536w" imagesizes="(max-width: 800px) 100vw, 61vw" fetchpriority="high">
+<link rel="stylesheet" href="/assets/home/academy26/main.css">
 </head>
 <body class="kmt-home-dark">
 <main id="top" data-build="production-20261123-review-cards-compact-v13">
@@ -118,94 +119,13 @@ body.kmt-home-dark #abonelik .kmt-footer-privacy-link{display:inline-flex;align-
 #ellik .ec a{font-size:clamp(14px,3.7vw,20px);padding:.8em 1em;margin:0 1vw}
 }
 </style>
-<style id="kmt-home-hero-v20261122">
-.kmt-selected-hero,.kmt-selected-hero *{box-sizing:border-box}
-.kmt-selected-hero{position:relative;isolation:isolate;width:100%;min-height:max(440px,50vw);display:flex;align-items:center;margin:0;padding:0;overflow:hidden;background:#08090b;color:#fff;font-family:Arial,Helvetica,sans-serif}
-.kmt-selected-hero .kmt-hero-photo{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;margin:0}
-.kmt-selected-hero .kmt-hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
-.kmt-selected-hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:none}
-.kmt-home-hero-inner{position:relative;z-index:2;max-width:1500px;width:100%;padding:54px clamp(20px,5vw,85px);margin:auto}
-.kmt-home-hero-copy{width:min(100%,535px);max-width:100%;margin:0}
-.kmt-home-eyebrow{font-weight:800;font-size:12px;letter-spacing:2px;color:#ff344a!important;line-height:1.5;margin:0 0 15px}
-.kmt-selected-hero h1{color:#fff!important;font-size:clamp(35px,4.2vw,69px);line-height:1.02;font-weight:900;letter-spacing:-.025em;margin:0 0 22px;text-align:left;overflow-wrap:normal}
-.kmt-selected-hero h1 span{display:block;color:#f22d43!important;white-space:nowrap;font-size:.96em}
-.kmt-home-lead{color:#edeef1!important;font-size:clamp(15px,1.25vw,19px);line-height:1.65;max-width:500px;margin:0 0 28px;text-align:left}
-.kmt-home-hero-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:260px;max-width:100%}
-.kmt-home-hero-actions .kmt-home-btn{width:100%}
-.kmt-home-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:13px 19px;border-radius:6px;font-size:14px;font-weight:800;line-height:1.35;text-decoration:none!important;white-space:normal;text-align:center}
-.kmt-home-btn-primary{background:#cf1127;color:#fff!important;border:1px solid #df2238}
-.kmt-home-btn-primary:hover{background:#ed1b35}
-.kmt-home-btn-outline{background:#08090baa;border:1px solid #888;color:#fff!important}
-.kmt-home-btn-outline:hover{background:#303236}
-.kmt-home-btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
-.kmt-home-dark .kmt-nav-brand{display:inline-flex;align-items:center;gap:7px}
-.kmt-home-dark .kmt-nav-brand::before{content:"";display:inline-block;flex:0 0 38px;width:38px;height:38px;background:url("/assets/home/kmt-badge-20261122.webp") center/contain no-repeat}
-@media(max-width:760px){
-  .kmt-selected-hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:0;overflow:hidden}
-  .kmt-selected-hero::after{display:none}
-  .kmt-selected-hero .kmt-hero-photo{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:2/1;z-index:0}
-  .kmt-selected-hero .kmt-hero-photo img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;object-position:center}
-  .kmt-home-hero-inner{width:100%;margin:0;max-width:none;padding:30px 20px 34px;background:linear-gradient(145deg,#100b0e,#07090b)}
-  .kmt-home-hero-copy{width:100%;max-width:540px;margin:0 auto;text-align:center}
-  .kmt-home-eyebrow{font-size:clamp(10px,2.7vw,12px);letter-spacing:1.3px;margin:0 0 14px;overflow-wrap:anywhere}
-  .kmt-selected-hero h1{font-size:clamp(30px,8vw,48px);line-height:1.07;text-align:center;margin:0 0 18px;letter-spacing:-.025em;overflow-wrap:anywhere}
-  .kmt-selected-hero h1 span{font-size:.94em;white-space:normal}
-  .kmt-home-lead{max-width:420px;margin:0 auto 24px;font-size:clamp(14px,3.7vw,16px);line-height:1.65;text-align:center}
-  .kmt-home-hero-actions{width:100%;max-width:420px;margin:0 auto;flex-direction:column;gap:10px}
-  .kmt-home-btn{width:100%;min-width:0;min-height:48px;font-size:14px;padding:12px 14px}
-}
-@media(min-width:761px) and (max-width:1060px){
- .kmt-home-hero-copy{max-width:430px}
- .kmt-selected-hero h1{font-size:clamp(34px,4.3vw,50px)}
- .kmt-home-lead{font-size:15px}
-}
-/* Keep desktop hero text entirely in the dark left side, slightly lower; photo is unchanged. */
-@media(min-width:761px){
-  .kmt-home-hero-inner{padding-left:clamp(22px,3vw,44px);padding-right:clamp(22px,3vw,44px)}
-  .kmt-home-hero-copy{width:min(270px,22vw);max-width:100%;transform:translateY(20px)}
-  .kmt-home-eyebrow{font-size:clamp(9px,.77vw,11px);letter-spacing:1px;line-height:1.35;margin-bottom:12px}
-  .kmt-selected-hero h1{font-size:clamp(24px,2.55vw,37px);line-height:1.05;letter-spacing:-.025em;margin-bottom:16px}
-  .kmt-selected-hero h1 span{font-size:.78em;white-space:normal}
-  .kmt-home-lead{font-size:clamp(12px,1vw,14px);line-height:1.45;margin-bottom:18px;max-width:100%}
-  .kmt-home-hero-actions{width:min(240px,100%);gap:8px}
-  .kmt-home-btn{min-height:44px;padding:10px 12px;font-size:12px}
-}
-@media(max-width:360px){.kmt-home-hero-inner{padding-left:14px;padding-right:14px}.kmt-selected-hero h1{font-size:29px}}
-@media(prefers-reduced-motion:reduce){.kmt-home-btn{transition:none!important}}
-/* Original main photo retained; the additional translucent technique overlay has been removed. */
-.kmt-selected-hero .kmt-home-hero-inner{position:absolute!important;left:0;top:0;width:1px!important;height:1px!important;padding:0!important;margin:0!important;overflow:hidden!important;clip-path:inset(50%)}
-.kmt-selected-hero .kmt-hero-visually-hidden-title{position:absolute!important;width:1px!important;height:1px!important;white-space:nowrap!important;overflow:hidden!important;clip-path:inset(50%);margin:0!important;padding:0!important}
-/* Kravolution: preserve the entire 16:9 composition on all screens. */
-.kmt-selected-hero{min-height:0!important;height:auto!important;display:block!important;background:#08090b!important}
-.kmt-selected-hero .kmt-hero-photo{position:relative!important;inset:auto!important;width:100%!important;max-width:1920px;margin:0 auto!important;height:auto!important;aspect-ratio:16/9!important}
-.kmt-selected-hero .kmt-hero-photo img{width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:center!important}
-</style>
-
-<section class="kmt-seo-intro" aria-labelledby="kmt-seo-intro-title">
-  <div class="kmt-seo-intro-inner">
-    <span>KRAV MAGA TÜRK • KADIKÖY</span>
-    <h2 id="kmt-seo-intro-title">Krav Maga nedir, nasıl çalışılır?</h2>
-    <p class="kmt-intro-desktop-copy">Krav Maga, günlük yaşamda karşılaşılabilecek tehditlere karşı kişisel güvenlik ve yakın savunma becerileri geliştirmeyi amaçlayan bir eğitim sistemidir. Eğitimlerde çevresel farkındalık, güvenli mesafe, tehlikeden uzaklaşma ve gerektiğinde kontrollü savunma üzerinde çalışılır.</p>
-    <p class="kmt-intro-desktop-copy">Kadıköy, İstanbul’daki Krav Maga Türk Akademi’de genel seanslar, gruplara özel eğitimler ve bire bir özel ders seçenekleri sunulur. Dersler, öğrencinin seviyesine uygun teknik çalışma, kontrollü uygulama ve tekrarlarla eğitmen eşliğinde yürütülür.</p>
-      <p class="kmt-intro-mobile-copy">Krav Maga, güvenli mesafe ve kontrollü savunma becerilerini geliştirir. Kadıköy’de çocuk, bire bir özel ders ve genel seans eğitimleri sunuyoruz.</p>
-    <div class="kmt-home-contact-actions"><a class="kmt-intro-contact" href="/iletisim">Konum ve İletişim <span aria-hidden="true">→</span></a>
-<a class="kmt-wa-intro" href="https://wa.me/905321621821?text=Merhaba%2C%20Krav%20Maga%20T%C3%BCrk%20e%C4%9Fitimleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp ile Bilgi Al</a></div>
-  </div>
-</section>
-<style>
-.kmt-seo-intro{background:linear-gradient(135deg,#08090a,#190b0f 58%,#08090a);padding:40px 18px 34px;border-bottom:1px solid #302126;font-family:Arial,Helvetica,sans-serif}
-.kmt-seo-intro-inner{max-width:980px;margin:0 auto;text-align:left}
-.kmt-seo-intro-inner>span{display:block;color:#f04455;font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:10px}
-.kmt-seo-intro h2{margin:0 0 16px;color:#f5f5f5;font-size:32px;line-height:1.2}
-.kmt-seo-intro p{margin:0 0 14px;max-width:none;color:#c8c6c9;font-size:16px;line-height:1.75;text-align:left;text-wrap:pretty}
-.kmt-seo-intro p.kmt-intro-mobile-copy{display:none}
-.kmt-seo-intro a.kmt-intro-contact{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;margin:6px 0 0;padding:11px 20px;border:1px solid #c81025;border-radius:7px;background:#c81025;color:#fff;font-size:13px;font-weight:700;line-height:1.4;text-decoration:none;transition:background .18s ease,border-color .18s ease}
-.kmt-seo-intro a.kmt-intro-contact span{display:inline;margin:0;color:inherit;font-size:16px;letter-spacing:0}
-.kmt-seo-intro a.kmt-intro-contact:hover{background:#e31b32;border-color:#e31b32}
-.kmt-seo-intro a.kmt-intro-contact:focus-visible{outline:2px solid #fff;outline-offset:3px}
-@media(max-width:600px){.kmt-seo-intro{padding:23px 14px 22px}.kmt-seo-intro-inner>span{font-size:10px;letter-spacing:1.2px;line-height:1.35;margin-bottom:7px}.kmt-seo-intro h2{font-size:clamp(21px,5.7vw,25px);line-height:1.2;margin-bottom:10px}.kmt-seo-intro p.kmt-intro-desktop-copy{display:none}.kmt-seo-intro p.kmt-intro-mobile-copy{display:block;font-size:13px;line-height:1.5;margin:0 0 14px;max-width:100%}}
-</style>
-
+<div id="new26">
+<div class="shade"><div class="in bio"><img loading="lazy" alt="" src="/assets/about/bc26-960.webp"><div><div class="tag">BÜLENT ÇETİN • KURUCU EĞİTMEN</div><h2>Savunmanın Evrimi</h2><p>1979’da başlayan spor yolculuğu, bugün Kadıköy’de her seviyeye açık Krav Maga eğitimleriyle devam ediyor.</p><div class="years"><span><b>1979</b>Spora başlangıç</span><span><b>1994</b>Fransız Yabancı Lejyonu</span><span><b>1996</b>Yakın koruma</span></div><a class="go" href="/bulent-cetin">Bülent Çetin’i tanıyın</a></div></div></div>
+<div class="in" id="kmt-egitim-title"><div class="row"><div><div class="tag">EĞİTİM PROGRAMLARI</div><h2>Size uygun dersi seçin</h2></div><a class="go" href="/icerikler">Tüm eğitim içerikleri</a></div><div class="grid"><a href="/krav-maga" class="tile"><img loading="lazy" alt="" src="/assets/kmt-class26/krav-maga-960.webp"><h3>Grup Eğitimleri</h3><span>Seanslar ve ücretler</span><i>↗</i></a><a href="/ozel-dersler" class="tile"><img loading="lazy" alt="" src="/assets/kmt-class26/ozel-dersler-960.webp"><h3>Özel Ders</h3><span>Bire bir ders paketleri</span><i>↗</i></a><a href="/cocuk-krav-maga" class="tile"><img loading="lazy" alt="" src="/assets/kmt-class26/cocuk-krav-maga-960.webp"><h3>Çocuk Eğitimi</h3><span>Program ve katılım</span><i>↗</i></a></div></div>
+<div class="in"><div class="row"><div><div class="tag">KURUMLAR İÇİN</div><h2>Kurumsal Hizmetler</h2></div><a class="go" href="/iletisim">Teklif alın</a></div><div class="grid two"><a href="/yakin-koruma" class="tile"><img loading="lazy" alt="" src="/assets/kmt-corp26/yakin-koruma-960.webp"><h3>Yakın Koruma</h3><span>CPO eğitim programı</span><i>↗</i></a><a href="/ozel-guvenlik" class="tile"><img loading="lazy" alt="" src="/assets/kmt-corp26/ozel-guvenlik-960.webp"><h3>Özel Güvenlik</h3><span>Personel eğitimleri</span><i>↗</i></a></div></div><div class="in refs"><div class="row"><div class="tag">KURUMSAL REFERANSLAR</div><a class="go" href="/referanslar">Tüm referanslar</a></div><div class="brands"><svg role="img" aria-label="Turkcell" viewBox="0 0 320 150" font-family="Arial,sans-serif" font-weight="800"><g><circle cx="68" cy="75" r="34" fill="#ffdd00"/><path d="M48 72c18-24 42-24 55 0-18-9-37-9-55 0z" fill="#184a9b"/><text x="120" y="88" fill="#fff" font-size="37">Turkcell</text></g></svg><svg role="img" aria-label="Vodafone" viewBox="0 0 330 150" font-family="Arial,sans-serif" font-weight="800"><g><circle cx="76" cy="78" r="40" fill="#e60000"/><circle cx="76" cy="78" r="24" fill="none" stroke="#fff" stroke-width="8"/><path d="M77 53c-18 8-22 26-12 38" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><text x="132" y="90" fill="#e60000" font-size="34">vodafone</text></g></svg><svg role="img" aria-label="H&amp;M" viewBox="0 0 300 150" font-family="Arial,sans-serif" font-weight="800"><g><text x="42" y="94" fill="#e50010" font-family="Georgia,serif" font-style="italic" font-size="72">H&amp;M</text></g></svg><svg role="img" aria-label="Türkiye Bankalar Birliği" viewBox="0 0 400 150" font-family="Arial,sans-serif" font-weight="800"><g><rect x="33" y="35" width="80" height="80" rx="10" fill="none" stroke="#1671b9" stroke-width="8"/><text x="73" y="86" text-anchor="middle" fill="#1671b9" font-size="34">TBB</text><text x="135" y="68" fill="#fff" font-size="25">TÜRKİYE BANKALAR</text><text x="135" y="101" fill="#fff" font-size="25">BİRLİĞİ</text></g></svg><svg role="img" aria-label="Cumhuriyet" viewBox="0 0 355 150" font-family="Arial,sans-serif" font-weight="800"><g><circle cx="65" cy="72" r="34" fill="none" stroke="#e81822" stroke-width="8"/><text x="65" y="84" text-anchor="middle" fill="#e81822" font-size="38">C</text><text x="120" y="83" fill="#fff" font-family="Georgia,serif" font-size="35">Cumhuriyet</text></g></svg><svg role="img" aria-label="MEF Okulları" viewBox="0 0 310 150" font-family="Arial,sans-serif" font-weight="800"><g><path d="M50 40h58v65H50z" fill="#e2232a"/><text x="79" y="86" text-anchor="middle" fill="#fff" font-size="30">MEF</text><text x="130" y="82" fill="#fff" font-size="30">OKULLARI</text></g></svg></div></div><div class="online"><div class="in split"><div><div class="tag">ONLINE AKADEMİ</div><h2>Her yerde eğitim</h2><p>Ders videolarını kendi hızınızda izleyin. Antrenmanlar arasında öğrendiklerinizi tekrar edin.</p><a class="red" href="/online-akademi">Online Akademi’ye girin ↗</a></div><div class="devices" aria-hidden="true"><img loading="lazy" alt="" class="pc" src="/assets/home/academy26/pc.webp"><img loading="lazy" alt="" class="tab" src="/assets/home/academy26/tab.webp"><img loading="lazy" alt="" class="phone" src="/assets/home/academy26/phone.webp"></div></div></div>
+<div class="in"><div class="row"><div><div class="tag">ÖĞRENCİ GÖRÜŞLERİ</div><h2>Öğrencilerimizden</h2></div></div><div class="grid two"><figure class="quote"><img loading="lazy" alt="" src="/assets/home/ugur-tatar-portrait-clean-20261125-480w.webp"><div>Krav Maga'nın etkili bir dövüş sistemi olduğunu biliyordum ve eğitim almaya karar verdim. Bülent Çetin Hoca ile tanıştıktan sonra ne kadar doğru bir seçim yaptığımı anladım.<b>Uğur Tatar</b><small>Yönetmen</small></div></figure><figure class="quote"><img loading="lazy" alt="" src="/assets/home/burcu-ergulen-portrait-20261123.webp"><div>Son yedi yıldır devam ediyorum. Şimdi antrenörlük yapıyorum ve bu süreçte akademinin sağladığı olanaklarla öz güvenim büyük ölçüde gelişti.<b>Burcu Ergülen</b><small>Mimar</small></div></figure></div></div>
+<div class="shade">
+<div class="in"><div class="row"><div><div class="tag">KRAV MAGA BLOG</div><h2>Son Yazılar</h2></div><a class="go" href="/blog">Tüm yazılar</a></div><div class="grid" id="latest26"><a class="post" href="/blog-boyun-kilitleri-ve-riskler"><img loading="lazy" alt="" src="/assets/blog/boyun-kilitleri-riskler-20261212-card720.webp"><small>GÜVENLİK • 12 ARALIK 2026</small><h3>Krav Maga’da Boyun Kilitleri ve Riskler</h3></a><a class="post" href="/blog-kadinlar-icin-kapkac-ve-sokakta-guvenlik"><img loading="lazy" alt="" src="/assets/blog/kadin-guvenligi-bag-obje-20261207-card720.webp"><small>GÜVENLİK • 7 ARALIK 2026</small><h3>Kadınlar İçin Kapkaç ve Sokakta Güvenlik</h3></a><a class="post" href="/blog-yere-dustukten-sonra-guvenli-kalkis"><img loading="lazy" alt="" src="/assets/blog/yerden-kalkis-20261130-1672w.webp"><small>TEKNİK EĞİTİM • 30 KASIM 2026</small><h3>Yere Düştüğümüzde Nasıl Kalkmalıyız? Beton Zeminde Güvenli Kalkış</h3></a></div></div></div></div>
 <style id="kmt-home-whatsapp-style">
 .kmt-home-contact-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .kmt-seo-intro a.kmt-wa-intro{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:6px 0 0;padding:11px 20px;border-radius:7px;border:1px solid #348956;background:#155733;color:#fff;font:700 13px/1.4 Arial,Helvetica,sans-serif;text-decoration:none}
@@ -216,135 +136,6 @@ body.kmt-home-dark #abonelik .kmt-footer-privacy-link{display:inline-flex;align-
 .kmt-wa-float svg{height:24px;width:24px;flex-shrink:0;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
 @media(max-width:600px){.kmt-home-contact-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:8px}.kmt-seo-intro a.kmt-intro-contact,.kmt-seo-intro a.kmt-wa-intro{box-sizing:border-box;display:flex;width:100%;max-width:100%;min-width:0;min-height:46px;padding:9px 7px;margin:0;font-size:12px;line-height:1.3;text-align:center;white-space:normal}.kmt-wa-float{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:12px}.kmt-wa-float span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
 </style>
-
-<section class="kmt-egitim-sec" aria-labelledby="kmt-egitim-title">
-  <div class="kmt-egitim-baslik">
-    <span>KRAV MAGA TÜRK · KADIKÖY</span>
-    <h2 id="kmt-egitim-title">EĞİTİM <strong>SEÇENEKLERİMİZ</strong></h2>
-    <p>Genel seanslar, kişiye özel eğitim ve çocuklar için kontrollü Krav Maga çalışmaları.</p>
-  </div>
-  <div class="kmt-egitim-kartlar">
-    <a class="kmt-egitim-kart" href="/krav-maga" aria-label="Grup eğitimleri hakkında bilgi al">
-      <figure><img src="/assets/home/kmt-genel-seans-20261123.webp" srcset="/assets/home/kmt-genel-seans-20261123-320w.webp 320w, /assets/home/kmt-genel-seans-20261123.webp 768w" sizes="(max-width: 900px) 31vw, (min-width: 1700px) 490px, 30vw" alt="Grup eğitimi: yetişkin katılımcılarla kontrollü savunma çalışması" width="768" height="768" loading="lazy" decoding="async"></figure>
-      <div class="kmt-egitim-kart-yazi"><h3>GENEL SEANS</h3><p>Ders programı, seans saatleri ve fiyatlar</p><span>Programı incele <b aria-hidden="true">→</b></span></div>
-    </a>
-    <a class="kmt-egitim-kart" href="/ozel-dersler" aria-label="ÖZEL SEANS Hedef ve seviyeye göre bire bir teknik eğitim Özel dersleri incele">
-      <figure><img src="/assets/home/kmt-ozel-seans-20261123.webp" srcset="/assets/home/kmt-ozel-seans-20261123-320w.webp 320w, /assets/home/kmt-ozel-seans-20261123.webp 768w" sizes="(max-width: 900px) 31vw, (min-width: 1700px) 490px, 30vw" alt="Özel Krav Maga seansı: eğitmenin yetişkin öğrencinin savunma tekniğini bire bir düzeltmesi" width="768" height="768" loading="lazy" decoding="async"></figure>
-      <div class="kmt-egitim-kart-yazi"><h3>ÖZEL SEANS</h3><p>Hedef ve seviyeye göre bire bir teknik eğitim</p><span>Özel dersleri incele <b aria-hidden="true">→</b></span></div>
-    </a>
-    <a class="kmt-egitim-kart" href="/cocuk-krav-maga" aria-label="ÇOCUK SEANSI Çocuklara uygun, güvenli ve kontrollü egzersizler Çocuk eğitimini incele">
-      <figure><img src="/assets/home/kmt-cocuk-seansi-20261123.webp" srcset="/assets/home/kmt-cocuk-seansi-20261123-320w.webp 320w, /assets/home/kmt-cocuk-seansi-20261123.webp 768w" sizes="(max-width: 900px) 31vw, (min-width: 1700px) 490px, 30vw" alt="Çocuk Krav Maga seansı: bir çocuğun eğitmen gözetiminde güvenli darbe yastığı çalışması" width="768" height="768" loading="lazy" decoding="async"></figure>
-      <div class="kmt-egitim-kart-yazi"><h3>ÇOCUK SEANSI</h3><p>Çocuklara uygun, güvenli ve kontrollü egzersizler</p><span>Çocuk eğitimini incele <b aria-hidden="true">→</b></span></div>
-    </a>
-  </div>
-</section>
-<style id="kmt-egitim-kartlar-v20261123">
-.kmt-egitim-sec,.kmt-egitim-sec *{box-sizing:border-box}
-.kmt-egitim-sec{width:100%;padding:46px 18px 42px;margin:0;background:#202123;font-family:Arial,Helvetica,sans-serif;color:#eee}
-.kmt-egitim-baslik{text-align:center;max-width:900px;margin:0 auto 28px}
-.kmt-egitim-baslik>span{display:block;color:#bcb8bb;font-size:11px;font-weight:700;letter-spacing:3px;margin-bottom:10px}
-.kmt-egitim-baslik h2{margin:0;color:#f6f6f6;font-size:clamp(27px,3vw,37px);line-height:1.15;font-weight:900}
-.kmt-egitim-baslik h2 strong{color:#f04455}
-.kmt-egitim-baslik p{margin:10px 0 0;color:#d0cdd0;font-size:15px;line-height:1.6}
-.kmt-egitim-kartlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,26px);max-width:1500px;width:100%;margin:0 auto;background:#202123}
-.kmt-egitim-kart{display:block;min-width:0;overflow:hidden;background:#111214;color:#fff!important;text-decoration:none!important;border:1px solid #383a3d;border-bottom:3px solid #a60e22;transition:border-color .2s ease,transform .2s ease}
-.kmt-egitim-kart figure{display:block;margin:0;aspect-ratio:1/1;overflow:hidden;background:#090909}
-.kmt-egitim-kart img{display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;transition:transform .25s ease}
-.kmt-egitim-kart-yazi{padding:16px 17px 18px;min-height:128px}
-.kmt-egitim-kart h3{color:#fff;margin:0 0 6px;font-size:clamp(17px,1.6vw,22px);font-weight:900;letter-spacing:.6px;line-height:1.2}
-.kmt-egitim-kart p{color:#d2cdd0;margin:0 0 11px;font-size:13px;line-height:1.55}
-.kmt-egitim-kart-yazi>span{color:#ff5063;font-size:12px;font-weight:800}
-.kmt-egitim-kart-yazi b{font-size:17px;margin-left:4px}
-.kmt-egitim-kart:hover,.kmt-egitim-kart:focus-visible{border-color:#e22d43;transform:translateY(-2px)}
-.kmt-egitim-kart:hover img{transform:scale(1.035)}
-.kmt-egitim-kart:focus-visible{outline:3px solid #ff5368;outline-offset:3px}
-@media(max-width:900px){.kmt-egitim-sec{padding:32px 12px}.kmt-egitim-kartlar{grid-template-columns:repeat(3,minmax(0,1fr));max-width:100%;gap:10px}.kmt-egitim-kart{min-width:0}.kmt-egitim-kart figure{aspect-ratio:1/1}.kmt-egitim-kart-yazi{min-height:0;padding:10px 8px 12px}.kmt-egitim-kart h3{font-size:clamp(12px,1.8vw,18px);line-height:1.2;margin:0 0 4px}.kmt-egitim-kart p{font-size:clamp(10px,1.4vw,13px);line-height:1.35;margin:0 0 6px}.kmt-egitim-kart-yazi>span{font-size:clamp(10px,1.4vw,12px)}}
-@media(max-width:600px){.kmt-egitim-sec{padding:28px 9px;background:#202123}.kmt-egitim-baslik{margin-bottom:18px}.kmt-egitim-baslik>span{font-size:10px;letter-spacing:1.8px}.kmt-egitim-baslik p{font-size:13px}.kmt-egitim-kartlar{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.kmt-egitim-kart-yazi{padding:9px 6px 11px}.kmt-egitim-kart h3{font-size:clamp(10px,2.8vw,13px);line-height:1.18;letter-spacing:0}.kmt-egitim-kart p{font-size:clamp(9px,2.5vw,11px);line-height:1.3}.kmt-egitim-kart-yazi>span{font-size:clamp(9px,2.4vw,11px);line-height:1.25;display:block}.kmt-egitim-kart-yazi b{font-size:12px;margin-left:2px}}
-@media(prefers-reduced-motion:reduce){.kmt-egitim-kart,.kmt-egitim-kart img{transition:none}}
-</style>
-<!-- Compact corporate services: full posters are fetched only on navigation. -->
-<section class="kmt-corporate" aria-labelledby="kmt-corporate-title">
-  <header class="kmt-corporate-heading"><span>KRAV MAGA TÜRK • KURUMSAL HİZMETLER</span><h2 id="kmt-corporate-title">GÜVENLİK DANIŞMANLIĞI <strong>HİZMETLERİ</strong></h2></header>
-  <div class="kmt-corporate-grid">
-    <article class="kmt-corporate-card">
-      <a class="kmt-corporate-poster" href="/assets/security/cpo-yakin-koruma-esit-20261209.webp" target="_blank" rel="noopener" aria-label="Yakın koruma eğitim afişini tam boyut aç (yeni sekme)"><img src="/assets/security/home-cpo-192x240-20261209.webp" width="192" height="240" loading="lazy" decoding="async" fetchpriority="low" alt="Yakın koruma özel eğitim programı ve ücret afişi"></a>
-      <div class="kmt-corporate-copy"><h3>Yakın Koruma</h3><p>CPO özel eğitim programı</p><a href="/yakin-koruma#yakin-koruma-ozel-egitim">Programı incele <span aria-hidden="true">→</span></a></div>
-    </article>
-    <article class="kmt-corporate-card">
-      <a class="kmt-corporate-poster" href="/assets/security/cpo-guvenlik-esit-20261209.webp" target="_blank" rel="noopener" aria-label="Güvenlik danışmanlığı afişini tam boyut aç (yeni sekme)"><img src="/assets/security/home-security-240w.webp" width="240" height="300" loading="lazy" decoding="async" fetchpriority="low" alt="Kurumsal güvenlik danışmanlığı, denetim ve personel eğitimi afişi"></a>
-      <div class="kmt-corporate-copy"><h3>Güvenlik Danışmanlığı</h3><p>Denetim ve personel eğitimi</p><a href="/yakin-koruma#guvenlik-danismanligi">Hizmetleri incele <span aria-hidden="true">→</span></a></div>
-    </article>
-  </div>
-</section>
-<style id="kmt-corporate-20261208">
-.kmt-corporate,.kmt-corporate *{box-sizing:border-box}
-.kmt-corporate{margin:0;width:100%;padding:24px 4% 26px;background:#17181a;color:#f5f5f5;font-family:Arial,Helvetica,sans-serif}
-.kmt-corporate-heading{text-align:center;margin:0 auto 15px}
-.kmt-corporate-heading>span{display:block;color:#c8c4c6;font-size:10px;font-weight:700;letter-spacing:2px;margin-bottom:6px}
-.kmt-corporate-heading h2{font-size:clamp(19px,2.2vw,28px);line-height:1.2;margin:0;font-weight:900;color:#f5f5f5}
-.kmt-corporate-heading h2 strong{color:#f04455}
-.kmt-corporate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1180px;margin:0 auto}
-.kmt-corporate-card{min-width:0;display:flex;align-items:center;gap:18px;background:#111214;border:1px solid #393639;border-bottom:3px solid #a60e22;border-radius:10px;padding:12px 16px}
-.kmt-corporate-poster{display:block;flex:0 0 96px;width:96px;aspect-ratio:4/5;border-radius:4px;overflow:hidden;cursor:zoom-in}
-.kmt-corporate-poster img{display:block;width:100%;height:100%;object-fit:contain}
-.kmt-corporate-copy{min-width:0}
-.kmt-corporate-copy h3{margin:0 0 6px;color:#fff;font-size:clamp(16px,1.6vw,22px);line-height:1.2;font-weight:800}
-.kmt-corporate-copy p{margin:0 0 4px;color:#d0cdd0;font-size:13px;line-height:1.4}
-.kmt-corporate-copy a{display:inline-flex;align-items:center;gap:5px;min-height:44px;color:#ff6576!important;text-decoration:none;font-size:13px;font-weight:700}
-.kmt-corporate a:focus-visible{outline:2px solid #ff6576;outline-offset:3px}
-.kmt-corporate-copy a:hover{text-decoration:underline}
-@media(max-width:600px){.kmt-corporate{padding:18px 9px 20px}.kmt-corporate-heading{margin-bottom:12px}.kmt-corporate-heading>span{font-size:9px;letter-spacing:1.2px}.kmt-corporate-grid{gap:8px}.kmt-corporate-card{flex-direction:column;align-items:center;text-align:center;gap:8px;padding:10px 6px 4px}.kmt-corporate-poster{width:80px;flex:0 0 auto}.kmt-corporate-copy h3{font-size:14px;min-height:34px;margin-bottom:3px;display:flex;align-items:center;justify-content:center}.kmt-corporate-copy p{font-size:11px;min-height:31px;margin:0}.kmt-corporate-copy a{font-size:12px;justify-content:center}}
-</style>
-<section class="kmt-reviews">
-<div class="kmt-reviews-title"><span>KRAV MAGA TÜRK</span><h2>ÖĞRENCİ GÖRÜŞLERİ</h2></div>
-<div class="kmt-review-grid">
-<article class="kmt-review-card"><img src="assets/home/ugur-tatar-portrait-clean-20261125-480w.webp" srcset="assets/home/ugur-tatar-portrait-clean-20261125-compact-128w.webp 128w, assets/home/ugur-tatar-portrait-clean-20261125-compact-192w.webp 192w, assets/home/ugur-tatar-portrait-clean-20261125-240w.webp 240w, assets/home/ugur-tatar-portrait-clean-20261125-480w.webp 480w" sizes="(max-width: 750px) 58px, 94px" alt="Uğur Tatar" loading="lazy" decoding="async" fetchpriority="low" width="480" height="600"><div class="kmt-review-content"><div class="kmt-quote">“</div><p class="kmt-review-excerpt">Ne kadar doğru bir seçim yaptığımı anladım.</p><details class="kmt-review-more"><summary>Yorumun tamamını oku</summary><p class="kmt-review-full">Krav Maga'nın etkili bir dövüş sistemi olduğunu biliyordum ve eğitim almaya karar verdim. Bülent Çetin Hoca ile tanıştıktan sonra ne kadar doğru bir seçim yaptığımı anladım.</p></details><strong>Uğur Tatar</strong><span>Yönetmen</span></div></article>
-<article class="kmt-review-card"><img src="assets/home/burcu-ergulen-portrait-20261123.webp" srcset="assets/home/burcu-ergulen-portrait-20261123-compact-128w.webp 128w, assets/home/burcu-ergulen-portrait-20261123-compact-192w.webp 192w, assets/home/burcu-ergulen-portrait-20261123-240w.webp 240w, assets/home/burcu-ergulen-portrait-20261123.webp 480w" sizes="(max-width: 750px) 58px, 94px" alt="Burcu Ergülen" loading="lazy" decoding="async" fetchpriority="low" width="480" height="600"><div class="kmt-review-content"><div class="kmt-quote">“</div><p class="kmt-review-excerpt">Şimdi antrenörlük yapıyorum…</p><details class="kmt-review-more"><summary>Yorumun tamamını oku</summary><p class="kmt-review-full">Son yedi yıldır devam ediyorum. Şimdi antrenörlük yapıyorum ve bu süreçte akademinin sağladığı olanaklarla öz güvenim büyük ölçüde gelişti.</p></details><strong>Burcu Ergülen</strong><span>Mimar</span></div></article>
-</div></section>
-<style>
-.kmt-reviews,.kmt-reviews *{box-sizing:border-box}.kmt-reviews{width:100%;background:linear-gradient(145deg,#08090a,#180b0f 56%,#08090a);padding:45px 5%;margin:0;font-family:Arial,Helvetica,sans-serif}.kmt-reviews-title{text-align:center;margin:0 0 28px}.kmt-reviews-title span{display:block;color:#f04455;font-size:11px;font-weight:700;letter-spacing:4px;margin-bottom:6px}.kmt-reviews-title h2{margin:0;color:#f5f5f5;font-size:32px;font-weight:900}.kmt-review-grid{width:100%;max-width:1350px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}.kmt-review-card{display:flex;align-items:center;gap:24px;min-height:230px;padding:25px;background:#111214;border-radius:12px;border:1px solid #35252b;border-bottom:3px solid #c81025;box-shadow:none}.kmt-review-card img{width:155px;height:185px;flex-shrink:0;display:block;object-fit:cover;object-position:center;border-radius:10px}.kmt-review-content{position:relative;min-width:0}.kmt-quote{position:absolute;top:-27px;left:-4px;color:#f04455;font-size:55px;font-weight:900;line-height:1}.kmt-review-content p{margin:20px 0 15px;color:#d1cdd0;font-size:16px;line-height:1.55}.kmt-review-content strong{display:block;color:#f5f5f5;font-size:16px}.kmt-review-content span{display:block;margin-top:3px;color:#aaa4a9;font-size:13px}
-@media(min-width:751px) and (max-width:1100px){.kmt-reviews{padding:26px 22px 24px}.kmt-reviews-title{margin-bottom:18px}.kmt-reviews-title h2{font-size:27px}.kmt-review-grid{gap:14px}.kmt-review-card{min-height:0;gap:14px;padding:16px}.kmt-review-card img{width:105px;height:135px}.kmt-review-content p{margin:14px 0 9px;font-size:13px;line-height:1.4}.kmt-review-content strong{font-size:14px}.kmt-review-content span{font-size:11px}.kmt-quote{top:-17px;font-size:38px}}
-@media(max-width:750px){.kmt-reviews{padding:30px 14px 24px}.kmt-reviews-title{margin-bottom:20px}.kmt-reviews-title h2{font-size:25px}.kmt-review-grid{grid-template-columns:1fr;gap:15px}.kmt-review-card{min-height:0;align-items:flex-start;gap:15px;padding:16px}.kmt-review-card img{width:92px;height:116px;border-radius:8px}.kmt-review-content p{margin:14px 0 10px;font-size:13px;line-height:1.5}.kmt-review-content strong{font-size:14px}.kmt-review-content span{font-size:12px}.kmt-quote{top:-16px;font-size:38px}}
-@media(max-width:420px){.kmt-review-card{gap:12px;padding:14px}.kmt-review-card img{width:78px;height:102px}.kmt-review-content p{font-size:12.5px}}
-@media(max-width:750px){.kmt-reviews{padding:24px 12px}.kmt-reviews-title{margin-bottom:16px}.kmt-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kmt-review-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:11px;min-width:0}.kmt-review-card img{width:64px;height:68px;object-fit:cover;border-radius:7px}.kmt-quote{display:none}.kmt-review-content p{margin:0 0 9px;font-size:11.5px;line-height:1.4}.kmt-review-content strong{font-size:12px}.kmt-review-content span{font-size:10px}}
-.kmt-review-card{min-height:182px;padding:18px;gap:17px}
-.kmt-review-card img{width:122px;height:152px}
-.kmt-review-content p.kmt-review-excerpt{margin:13px 0 8px;font-size:14px;line-height:1.43}
-.kmt-review-content .kmt-review-more{margin:0 0 10px;max-width:100%}
-.kmt-review-content .kmt-review-more summary{display:list-item;color:#fa5266;cursor:pointer;font-size:12px;font-weight:700;line-height:1.35}
-.kmt-review-content .kmt-review-more summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.kmt-review-content .kmt-review-more p.kmt-review-full{margin:8px 0 0;font-size:13px;line-height:1.48;color:#d1cdd0}
-@media(max-width:750px){.kmt-review-card{min-height:0;padding:11px;gap:8px}.kmt-review-card img{width:72px;height:80px}.kmt-review-content p.kmt-review-excerpt{font-size:11px;line-height:1.38;margin:0 0 8px}.kmt-review-content .kmt-review-more{margin:0 0 8px}.kmt-review-content .kmt-review-more summary{font-size:10px}.kmt-review-content .kmt-review-more p.kmt-review-full{font-size:10.5px;line-height:1.42}}
-
-/* Compact review cards: retain full testimonials and both original review portraits. */
-.kmt-reviews{padding:26px 4% 24px}
-.kmt-reviews-title{margin-bottom:15px}
-.kmt-reviews-title h2{font-size:clamp(21px,2vw,28px)}
-.kmt-review-grid{max-width:1180px;gap:14px;align-items:stretch}
-.kmt-review-card{min-height:0;align-items:center;padding:12px 14px;gap:13px;border-radius:10px}
-.kmt-review-card img{width:94px;height:112px;border-radius:8px}
-.kmt-quote{display:none}
-.kmt-review-content p.kmt-review-excerpt{font-size:13px;line-height:1.34;margin:0 0 8px}
-.kmt-review-content .kmt-review-more{margin-bottom:9px}
-.kmt-review-content .kmt-review-more summary{font-size:11.5px}
-.kmt-review-content strong{font-size:14px;line-height:1.25}
-.kmt-review-content span{font-size:11px;margin-top:2px}
-@media(max-width:750px){
-.kmt-reviews{padding:17px 9px 18px}
-.kmt-reviews-title{margin-bottom:10px}
-.kmt-reviews-title h2{font-size:21px}
-.kmt-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.kmt-review-card{min-height:0;align-items:flex-start;flex-direction:column;gap:5px;padding:8px 9px 10px;border-radius:9px}
-.kmt-review-card img{width:58px;height:66px;border-radius:6px}
-.kmt-review-content p.kmt-review-excerpt{font-size:10.6px;line-height:1.28;margin:0 0 6px}
-.kmt-review-content .kmt-review-more{margin:0 0 7px}
-.kmt-review-content .kmt-review-more summary{font-size:9.5px;line-height:1.3}
-.kmt-review-content .kmt-review-more p.kmt-review-full{font-size:10px;line-height:1.4}
-.kmt-review-content strong{font-size:11.5px;line-height:1.2}
-.kmt-review-content span{font-size:10px;margin-top:1px}
-}
-@media(hover:none){.kmt-link{-webkit-tap-highlight-color:rgba(227,6,32,.18)}}
-</style>
 </main>
 <a class="kmt-wa-float" href="https://wa.me/905321621821?text=Merhaba%2C%20Krav%20Maga%20T%C3%BCrk%20e%C4%9Fitimleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="Krav Maga Türk WhatsApp işletme hattı: 0532 162 18 21" title="Krav Maga Türk WhatsApp">
 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 12a8.5 8.5 0 0 1-12.8 7.3L3 21l1.6-4.8A8.5 8.5 0 1 1 20.5 12Z"/><path d="M9 8.5c.3-.3.6-.2.8 0l1.2 1.2c.3.3.2.6 0 .9l-.5.5a6.3 6.3 0 0 0 2.5 2.5l.6-.6c.3-.2.6-.2.9 0l1.2 1.2c.3.3.3.6.1.9-.5.7-1.3 1-2.2.7-2.7-.8-4.5-2.7-5.4-5.3-.3-.8 0-1.5.8-2.2Z"/></svg><span>WhatsApp</span></a>
@@ -352,15 +143,5 @@ body.kmt-home-dark #abonelik .kmt-footer-privacy-link{display:inline-flex;align-
 <!-- KMT deploy sync 2026-09-25 -->
 <!-- KMT image optimization deploy sync 2026-11-22; layout and SEO unchanged -->
 <script src="/assets/kmt-language-20261206.js" defer></script>
+<script defer src="/assets/home/academy26/main.js"></script>
 </body></html>
-
-
-
-
-
-
-
-
-
-
-
