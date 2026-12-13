@@ -37,6 +37,28 @@ jobs:
             npx --yes lighthouse https://kravmaga.com.tr/ $flags --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse/$mode.json" --quiet || continue
             python -c 'import json,sys; d=json.load(open(sys.argv[1])); print(sys.argv[1], {k:round(v["score"]*100) for k,v in d["categories"].items() if v.get("score") is not None}); print({k:d["audits"][k].get("displayValue") for k in ["largest-contentful-paint","cumulative-layout-shift","total-blocking-time","first-contentful-paint","speed-index"]}); print([(k,v.get("displayValue"),v.get("title")) for k,v in d["audits"].items() if isinstance(v.get("score"),(int,float)) and v["score"]<0.9]); print([(k,v.get("details",{}).get("items",[])[:5]) for k,v in d["audits"].items() if k in ["long-tasks","bootup-time","errors-in-console","third-party-cookies","image-delivery-insight","render-blocking-insight"]])' "lighthouse/$mode.json"
           done
+      - name: Controlled mobile bottleneck comparison
+        continue-on-error: true
+        run: |
+          for mode in normal1 normal2 normal3 diagnostic; do
+            extra=()
+            if [ "$mode" = diagnostic ]; then
+              extra+=(--blocked-url-patterns='*/cdn-cgi/challenge-platform/scripts/jsd/*')
+            fi
+            npx --yes lighthouse https://kravmaga.com.tr/ "${extra[@]}" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse/$mode.json" --quiet || continue
+          done
+          python - <<'PY'
+          import json, pathlib, statistics
+          scores=[]
+          for mode in ["normal1","normal2","normal3","diagnostic"]:
+              p=pathlib.Path("lighthouse")/(mode+".json")
+              if not p.exists(): continue
+              d=json.loads(p.read_text())
+              score=round(d["categories"]["performance"]["score"]*100)
+              print(mode,score,"TBT",d["audits"]["total-blocking-time"]["displayValue"])
+              if mode.startswith("normal"): scores.append(score)
+          if scores: print("Normal mobile median:",statistics.median(scores))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
