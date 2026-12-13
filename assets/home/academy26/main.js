@@ -15,7 +15,7 @@
     footer.id='academy-footer'
   }
 
-  // Blog arşivinin yayın sırasını izle. Bağlantı kesilirse sayfadaki üç kartı koru.
+  // Blog arşivinin yayın sırasını izle. Bağlantı kesilirse sayfadaki altı kartı koru.
   async function refresh(){
     const response=await fetch('/blog',{cache:'no-cache'})
     if(!response.ok)return
@@ -34,9 +34,9 @@
       const title=document.createElement('h3'),label=document.createElement('small')
       title.textContent=heading.textContent;label.textContent=date.textContent
       link.append(picture,label,title);items.push(link)
-      if(items.length===3)break
+      if(items.length===6)break
     }
-    if(items.length===3)document.querySelector('#latest26').replaceChildren(...items)
+    if(items.length===6)document.querySelector('#latest26').replaceChildren(...items)
   }
   refresh().catch(()=>{})
 })()
