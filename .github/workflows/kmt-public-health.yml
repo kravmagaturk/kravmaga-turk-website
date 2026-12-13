@@ -17,14 +17,32 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Audit sitemap and public HTML
-        run: python scripts/audit_public_site.py > public-health.json
+        run: |
+          python scripts/audit_public_site.py > public-health.json
+          cat public-health.json
+      - name: Live homepage Lighthouse mobile and desktop
+        continue-on-error: true
+        run: |
+          mkdir -p lighthouse
+          for mode in mobile desktop; do
+            flags=""
+            if [ "$mode" = desktop ]; then flags="--preset=desktop"; fi
+            npx --yes lighthouse https://kravmaga.com.tr/ $flags --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse/$mode.json" --quiet || continue
+            python -c 'import json,sys; d=json.load(open(sys.argv[1])); print(sys.argv[1], {k:round(v["score"]*100) for k,v in d["categories"].items() if v.get("score") is not None}); print({k:d["audits"][k].get("displayValue") for k in ["largest-contentful-paint","cumulative-layout-shift","total-blocking-time","first-contentful-paint","speed-index"]}); print([(k,v.get("displayValue")) for k,v in d["audits"].items() if v.get("details",{}).get("type")=="opportunity" and v.get("score",1) is not None and v.get("score",1)<0.9])' "lighthouse/$mode.json"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-homepage
+          path: lighthouse/
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: public-site-health
