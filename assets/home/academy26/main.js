@@ -33,7 +33,13 @@
       picture.alt='';picture.loading='lazy';picture.src=src.href
       const title=document.createElement('h3'),label=document.createElement('small')
       title.textContent=heading.textContent;label.textContent=date.textContent
-      link.append(picture,label,title);items.push(link)
+      const frame=document.createElement('span')
+      frame.className='post-frame'
+      const backdrop=picture.cloneNode()
+      backdrop.className='post-blur'
+      backdrop.setAttribute('aria-hidden','true')
+      frame.append(backdrop,picture)
+      link.append(frame,label,title);items.push(link)
       if(items.length===6)break
     }
     if(items.length===6)document.querySelector('#latest26').replaceChildren(...items)
