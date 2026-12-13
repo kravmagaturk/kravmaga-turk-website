@@ -73,51 +73,6 @@ jobs:
           im.resize((240,300),Image.Resampling.LANCZOS).save(p/"home-cpo-240w-20261209-r2.webp",quality=82,method=6)
           print("CPO poster and thumbnail updated; original QR preserved")
           PY
-      - name: Optimize homepage responsive images
-        run: |
-          /tmp/kmt-poster-venv/bin/python - <<'PY'
-          from PIL import Image
-          from pathlib import Path
-          import re
-          root=Path("site-dist")
-          page=root/"index.html"
-          html=page.read_text()
-          def optimize(m):
-              tag=m.group(0)
-              src=re.search(r'\bsrc="(/assets/[^"]+\.webp)"',tag)
-              if not src: return tag
-              path=root/src.group(1).lstrip("/")
-              if not path.is_file(): return tag
-              with Image.open(path) as im:
-                  w,h=im.size
-                  if not re.search(r'\bwidth=',tag): tag=tag.replace("<img ","<img width=\"%s\" height=\"%s\" "%(w,h),1)
-                  if 'fetchpriority="high"' in tag: return tag
-                  if 'loading="lazy"' not in tag: return tag
-                  widths=[240,360,480] if "kmt-class26" in str(path) or "kmt-corp26" in str(path) else [160,240,360,480]
-                  variants=[]
-                  for size in widths:
-                      if size>=w: continue
-                      out=path.with_name(path.stem+"-opt"+str(size)+".webp")
-                      resized=im.resize((size,round(h*size/w)),Image.Resampling.LANCZOS)
-                      resized.save(out,quality=76,method=6)
-                      variants.append("/"+str(out.relative_to(root))+" "+str(size)+"w")
-                  if not variants: return tag
-                  existing=re.search(r'\bsrcset="([^"]+)"',tag)
-                  if existing:
-                      tag=tag.replace(existing.group(0),'srcset="'+", ".join(variants+[existing.group(1)])+'"')
-                  else:
-                      variants.append(src.group(1)+" "+str(w)+"w")
-                      sizes="(max-width: 800px) 30vw, 220px"
-                      if "portrait" in str(path): sizes="(max-width: 800px) 76px, 170px"
-                      elif "bc26" in str(path): sizes="(max-width: 800px) 90vw, 45vw"
-                      elif "phone.webp" in str(path): sizes="(max-width: 800px) 55px, 100px"
-                      elif "pc.webp" in str(path): sizes="(max-width: 800px) 65vw, 40vw"
-                      tag=tag[:-1]+' srcset="'+", ".join(variants)+'" sizes="'+sizes+'">'
-                  print(path, w,h, "variants",len(variants))
-                  return tag
-          html=re.sub(r'<img\b[^>]*>',optimize,html)
-          page.write_text(html)
-          PY
       - name: Check patch and prepare Worker configuration
         run: |
           git diff --check
