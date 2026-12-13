@@ -29,17 +29,14 @@
       if(src.origin!==location.origin)continue
       const link=document.createElement('a')
       link.className='post';link.href=url.href
-      const picture=new Image()
-      picture.alt='';picture.loading='lazy';picture.src=src.href
       const title=document.createElement('h3'),label=document.createElement('small')
       title.textContent=heading.textContent;label.textContent=date.textContent
-      const frame=document.createElement('span')
-      frame.className='post-frame'
-      frame.append(picture)
-      link.append(frame,label,title);items.push(link)
+      link.append(label,title);items.push(link)
       if(items.length===6)break
     }
     if(items.length===6)document.querySelector('#latest26').replaceChildren(...items)
   }
-  refresh().catch(()=>{})
+  const fold=document.querySelector('.home-latest-fold')
+  if(fold){fold.addEventListener('toggle',()=>{if(fold.open)refresh().catch(()=>{})},{once:true})}
+  else refresh().catch(()=>{})
 })()
