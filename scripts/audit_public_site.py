@@ -84,5 +84,16 @@ for kind,groups in (("duplicate_title",titles),("duplicate_description",descs)):
         if len(pages)>1:issue(", ".join(pages),kind,value)
 for url,count in Counter(urls).items():
     if count>1:issue(url,"duplicate_sitemap_url",count)
+# Check redirect destinations and sitemap coverage without indexing private pages.
+for source,dest in redirects.items():
+    target=local(dest,"index.html")
+    if target is not None and not exists(target):issue(source,"broken_redirect_target",dest)
+    if source==urlsplit(dest).path:issue(source,"redirect_self_loop",dest)
+    if "https://"+HOST+source in urls:issue(source,"redirect_in_sitemap",dest)
+for p in ROOT.glob("*.html"):
+    q=Page();q.feed(p.read_text(encoding="utf-8-sig"))
+    if any("noindex" in x.lower() for x in q.meta.get("robots",[])):continue
+    if len(q.canon)==1 and q.canon[0] not in urls and q.canon[0]=="https://"+HOST+"/"+p.stem:
+        issue(p.name,"review_public_page_not_in_sitemap",q.canon[0])
 out={"sitemap_urls":len(urls),"issue_counts":dict(Counter(i["kind"] for i in issues)),"issues":issues}
 print(json.dumps(out,ensure_ascii=False,indent=2))
