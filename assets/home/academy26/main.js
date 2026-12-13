@@ -35,10 +35,7 @@
       title.textContent=heading.textContent;label.textContent=date.textContent
       const frame=document.createElement('span')
       frame.className='post-frame'
-      const backdrop=picture.cloneNode()
-      backdrop.className='post-blur'
-      backdrop.setAttribute('aria-hidden','true')
-      frame.append(backdrop,picture)
+      frame.append(picture)
       link.append(frame,label,title);items.push(link)
       if(items.length===6)break
     }

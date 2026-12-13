@@ -1088,6 +1088,16 @@ img{max-width:100%}
 #class26 a,#class26 a:hover{padding:.65em .75em;margin-top:3vw;font-size:clamp(13px,3.2vw,18px)}
 }
 .lead a[href*=seanslar],.kmt-private-intro-section a[href*=icerikler]{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid #ce1324}#konum,#paketler{scroll-margin-top:110px}.grid a.card{display:block;text-decoration:none;color:white}.grid a.card:hover{border-color:#cd1625}</style>
+<style>
+.kmt-price-box .kmt-session-note,.kmt-price-box .kmt-group-fees p{color:#ccc;font:400 clamp(14px,1.3vw,16px)/1.5 Arial,sans-serif;margin:6px 0 0}
+.kmt-price-box .kmt-session-note{margin-top:15px}
+.kmt-group-fees{border-top:1px solid #393939;margin-top:25px;padding-top:24px}
+.kmt-group-fees dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(5px,1.5vw,12px);margin:18px 0 14px}
+.kmt-group-fees dl div{background:#090909;border:1px solid #363030;border-top:3px solid #df1723;border-radius:7px;text-align:center;padding:15px 0}
+.kmt-group-fees dt{font:700 clamp(14px,1.4vw,17px)/1.3 Arial,sans-serif;color:#ddd}
+.kmt-group-fees dd{font:800 clamp(16px,4.6vw,28px)/1.25 Arial,sans-serif;color:white;margin:5px 0 0;white-space:nowrap}
+.kmt-price-box .kmt-group-fees .kmt-payment-note{font-weight:700;color:#eee;text-align:center}
+</style>
 </head>
 
 <body>
@@ -1458,7 +1468,7 @@ Randevu ve paket uygunluğu için ödeme öncesinde iletişime geçiniz.
 
 <span>Ücret Bilgisi</span>
 
-<h2>Krav Maga Özel Ders Ücreti</h2>
+<h2>Krav Maga Özel Ders Ücretleri</h2>
 
 </div>
 
@@ -1512,7 +1522,17 @@ Eğitmen ile bire bir 60 dakikalık Krav Maga seansı.
 
 </div>
 
-<p style="color:#e53945;font-weight:700;font-size:clamp(14px,2.8vw,17px);line-height:1.5;margin:18px 0 0;text-align:center;">Tavsiye edilen Devam Süreci: 10 seans, haftada 2 ders</p>
+<p class="kmt-session-note">Önerilen program haftada 2 ders olmak üzere 10 seanstan oluşur.</p>
+<section class="kmt-group-fees" aria-labelledby="group-fee-title">
+  <h3 class="kmt-price-title" id="group-fee-title">Grup Özel Ders Fiyatları</h3>
+  <p>60 dakikalık tek ders için grup toplamı</p>
+  <dl>
+    <div><dt>2 kişi</dt><dd>6.000 ₺</dd></div>
+    <div><dt>3 kişi</dt><dd>7.000 ₺</dd></div>
+    <div><dt>4 kişi</dt><dd>8.000 ₺</dd></div>
+  </dl>
+  <p class="kmt-payment-note">Her ders ayrı ödenir. Toplu ödeme alınmaz.</p>
+</section>
 
 </div>
 

@@ -127,8 +127,7 @@ body #academy-footer form{gap:4px!important}body #academy-footer .kmt-subscribe-
 #new26 .post{display:block;min-width:0;border:1px solid #383a40;border-radius:10px;padding:8px 8px 15px;background:#1a1c20;transition:border-color .2s}
 #new26 .post:is(:hover,:focus-visible){border-color:#e64a52}
 #latest26 .post-frame{display:block;position:relative;overflow:hidden;isolation:isolate;aspect-ratio:1;width:100%;border-radius:5px}
-#latest26 .post-frame img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-#latest26 .post-frame .post-blur{object-fit:cover;transform:scale(1.24);filter:blur(10px) brightness(.76);pointer-events:none}
+#latest26 .post-frame img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
 #new26 .post small{display:block;color:#c1c3c9;font:700 11px/1.4 Arial,sans-serif;letter-spacing:.03em;margin:12px 5px 6px}
 #new26 .post h3{font:700 clamp(16px,1.12vw,18px)/1.32 Arial,sans-serif;letter-spacing:-.015em;margin:0 5px;overflow-wrap:anywhere}
 @media(max-width:1199px){
