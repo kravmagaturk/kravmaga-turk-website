@@ -69,7 +69,7 @@ for url in urls:
     for href in q.links:
         target=local(href,page)
         if target is not None and not exists(target) and urlsplit(href).path not in redirects:issue(page,"review_missing_local_link",href)
-        if urlsplit(href).path in ("/krav-maga","/krav-maga.html"):issue(page,"retired_link",href)
+        if urlsplit(href).path in ("/krav-maga","/krav-maga.html") and not (ROOT/"krav-maga.html").is_file():issue(page,"retired_link",href)
     for img in q.images:
         src=img.get("src","")
         if "alt" not in img:issue(page,"missing_alt",src)
