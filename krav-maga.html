@@ -1004,7 +1004,7 @@ html,body,.kmt-page{max-width:100%;overflow-x:hidden}
 .kmt-page .kmt-program .kmt-data-item small,.kmt-page .kmt-price-detail small{color:#b5ff70!important;font-weight:700;opacity:1;visibility:visible;text-transform:none;font-size:12px;letter-spacing:.2px}
 .kmt-page .kmt-program .kmt-data-item strong{color:#f4ffe9!important;font-weight:700}
 @media(max-width:750px){
-.kmt-page .kmt-program-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+.kmt-page .kmt-program-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .kmt-page .kmt-program{padding:12px;border-radius:10px}
 .kmt-page .kmt-program h3{font-size:18px;margin:7px 0 10px}
 .kmt-page .kmt-program .kmt-data{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
@@ -1390,5 +1390,21 @@ Akademiyi ve eğitim ortamını görmek için randevu oluşturun.
 
 </main>
 
-<script src="assets/footer.mono-20261125.js" defer></script></body>
+<script src="assets/footer.mono-20261125.js" defer></script><style id="kmt-program-compact-20261213">
+@media(max-width:800px){
+body .kmt-page .kmt-program-grid,body .kmt-page .kmt-training-grid,body .kmt-page .kmt-checks,body .kmt-page .kmt-first-card,body .kmt-page .kmt-principles{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+body .kmt-page .kmt-program,body .kmt-page .kmt-training{padding:9px!important;min-width:0!important;overflow-wrap:anywhere}
+body .kmt-page .kmt-program h3{font-size:14px!important;line-height:1.3!important}
+body .kmt-page .kmt-program .kmt-data{grid-template-columns:minmax(0,1fr)!important;gap:4px!important}
+body .kmt-page .kmt-program .kmt-data-item{padding:5px!important;grid-column:auto!important}
+body .kmt-page .kmt-program .kmt-data-item small{font-size:10px!important}
+body .kmt-page .kmt-program .kmt-data-item strong,body .kmt-page .kmt-program-note{font-size:11px!important;line-height:1.35!important}
+body .kmt-page .kmt-section{padding-block:24px!important}
+body .kmt-page .kmt-training h3{font-size:14px!important}
+body .kmt-page .kmt-training p,body .kmt-page .kmt-first-row,body .kmt-page .kmt-check{font-size:12px!important;line-height:1.4!important}
+body .kmt-page .kmt-first-card h3,body .kmt-page .kmt-principles h3{grid-column:1/-1!important}
+body .kmt-page .kmt-group-price-grid{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)!important;gap:8px!important}
+body .kmt-page .kmt-group-price-grid .kmt-btn{font-size:11px!important;padding:8px!important;min-width:0!important}
+}
+</style></body>
 </html>
