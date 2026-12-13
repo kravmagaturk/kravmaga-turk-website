@@ -1098,19 +1098,7 @@ img{max-width:100%}
 .kmt-group-fees dd{font:800 clamp(16px,4.6vw,28px)/1.25 Arial,sans-serif;color:white;margin:5px 0 0;white-space:nowrap}
 .kmt-price-box .kmt-group-fees .kmt-payment-note{font-weight:700;color:#eee;text-align:center}
 </style>
-<style>#private-three-steps .private-step h3{font-size:clamp(12px,3.4vw,18px);line-height:1.3;margin:6px 0}#private-three-steps .private-step p{font-size:clamp(11px,3vw,14px);line-height:1.4;color:#aaa;margin:0}#private-three-steps .kmt-system-number{color:#ff6868;font-size:20px;margin:0}</style><style id="kmt-mobile-accordion-v1">
-.kmt-mobile-toggle{display:none}
-@media(max-width:800px){
-section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc(100% - 20px)!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #38383b!important;border-radius:7px!important;background:#151619!important;color:#fff!important;overflow:hidden!important;display:block!important}
-.kmt-mobile-fold>.kmt-mobile-toggle{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:14px 12px;background:#151619;color:#fff;border:0;font:700 15px/1.35 Arial,sans-serif;cursor:pointer;box-sizing:border-box}
-.kmt-mobile-toggle:after{content:"+";color:#ff777d;font-size:24px;line-height:1;flex:none}
-.kmt-mobile-toggle[aria-expanded="true"]:after{content:"−"}
-.kmt-mobile-fold:not(.kmt-fold-open)>:not(.kmt-mobile-toggle){display:none!important}
-.kmt-mobile-fold.kmt-fold-open{padding-bottom:12px!important}
-.kmt-mobile-fold.kmt-fold-open>.kmt-mobile-toggle{border-bottom:1px solid #38383b;margin-bottom:10px}
-.kmt-mobile-fold .kmt-mobile-toggle:focus-visible{outline:2px solid #ff777d;outline-offset:-3px}
-}
-</style></head>
+<style>#private-three-steps .private-step h3{font-size:clamp(12px,3.4vw,18px);line-height:1.3;margin:6px 0}#private-three-steps .private-step p{font-size:clamp(11px,3vw,14px);line-height:1.4;color:#aaa;margin:0}#private-three-steps .kmt-system-number{color:#ff6868;font-size:20px;margin:0}</style></head>
 
 <body>
 
@@ -1128,7 +1116,7 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
      ÖZEL DERS
 ========================================= -->
 
-<section class="kmt-section kmt-private-intro-section">
+<section class="kmt-section kmt-private-intro-section"><details class="private-native-fold"><summary>Özel Ders Nasıl Uygulanır?</summary><div class="private-fold-body">
 <div class="kmt-wrap">
 <div class="kmt-intro-grid kmt-intro-grid-aligned">
 
@@ -1147,14 +1135,14 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
 </div>
 </div>
-</section>
+</div></details></section>
 
 
 <!-- ========================================
      DERS SİSTEMİ
 ========================================= -->
 
-<section class="kmt-section kmt-section-dark kmt-system">
+<section class="kmt-section kmt-section-dark kmt-system"><details class="private-native-fold"><summary>Bire Bir Ders Paketi</summary><div class="private-fold-body">
 
 <div class="kmt-wrap">
 
@@ -1221,14 +1209,14 @@ kademeli öğrenme ve gelişim üzerine kuruludur.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 <!-- ========================================
      PAKETLER
 ========================================= -->
 
-<section class="kmt-section" id="paketler">
+<section class="kmt-section" id="paketler"><details class="private-native-fold"><summary>Özel Ders Paketleri</summary><div class="private-fold-body">
 
 <div class="kmt-wrap">
 
@@ -1363,14 +1351,14 @@ Kesici alet tehditlerine yönelik savunma çalışmaları.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 <!-- ========================================
      KOŞULLAR
 ========================================= -->
 
-<section class="kmt-section kmt-section-dark">
+<section class="kmt-section kmt-section-dark"><details class="private-native-fold"><summary>Özel Ders Koşulları</summary><div class="private-fold-body">
 
 <div class="kmt-wrap">
 
@@ -1465,7 +1453,7 @@ Randevu ve paket uygunluğu için ödeme öncesinde iletişime geçiniz.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 <!-- ========================================
@@ -1557,7 +1545,7 @@ Eğitmen ile bire bir 60 dakikalık Krav Maga seansı.
      YERİNDE EĞİTİM
 ========================================= -->
 
-<section class="kmt-section kmt-section-dark">
+<section class="kmt-section kmt-section-dark"><details class="private-native-fold"><summary>Yerinde Eğitim</summary><div class="private-fold-body">
 
 <div class="kmt-wrap">
 
@@ -1597,7 +1585,7 @@ bilgisini iletişim sayfası üzerinden iletebilirsiniz.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 <!-- ========================================
@@ -1667,8 +1655,19 @@ body .kmt-page .kmt-price-box .kmt-session-note,body .kmt-page .kmt-group-fees p
 #class26.ozel-dersler .line26{font-size:13px;margin-top:6px}
 #class26.ozel-dersler .links26 a{font-size:12px;min-height:40px;margin-top:8px}
 }
-</style><script id="kmt-mobile-accordion-init">
-(()=>{const mq=matchMedia('(max-width:800px)');let folds=[];function setup(){if(!mq.matches||folds.length)return;const sections=[...document.querySelectorAll('main section,section.bc-page section,section.kmt-belgeler section,section.kmt-representative-page section,section#kmt-basin section')];for(const s of new Set(sections)){if(s.matches('#class26,.hero,[class*="cta"],.kmt-group-fees')||s.querySelector('section h2'))continue;const h=s.querySelector('h2');if(!h)continue;const title=h.textContent.trim().replace(/\s+/g,' ');if(!title)continue;const b=document.createElement('button');b.type='button';b.className='kmt-mobile-toggle';b.textContent=title;b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=s.classList.toggle('kmt-fold-open');b.setAttribute('aria-expanded',String(open))});s.classList.add('kmt-mobile-fold');s.prepend(b);folds.push([s,b])}reveal()}function reveal(){if(!mq.matches||!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(!t)return;for(const [s,b] of folds)if(s===t||s.contains(t)){s.classList.add('kmt-fold-open');b.setAttribute('aria-expanded','true')}}function sync(){if(mq.matches)setup();else{for(const [s,b] of folds){b.remove();s.classList.remove('kmt-mobile-fold','kmt-fold-open')}folds=[]}}mq.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})();
-</script></body>
+</style><style id="private-native-fold-style">
+.private-native-fold>summary{display:none}
+@media(min-width:801px){.private-native-fold,.private-fold-body{display:contents}}
+@media(max-width:800px){
+body section:has(>.private-native-fold){display:block!important;width:calc(100% - 20px)!important;max-width:none!important;margin:7px auto!important;padding:0!important;min-height:0!important;background:#151619!important;border:1px solid #38383b!important;border-radius:7px!important;overflow:hidden!important}
+body .private-native-fold>summary{display:flex!important;align-items:center;justify-content:space-between;gap:10px;padding:13px!important;color:white!important;font:700 15px/1.4 Arial!important;cursor:pointer;list-style:none}
+.private-native-fold>summary::-webkit-details-marker{display:none}
+.private-native-fold>summary:after{content:"+";color:#ff777d;font-size:23px;flex:none}
+.private-native-fold[open]>summary:after{content:"−"}
+body .private-fold-body{padding:10px!important;min-width:0}
+body .private-native-fold:not([open])>.private-fold-body{display:none!important}
+body .private-fold-body h2{font-size:18px!important}
+}
+</style><script>(()=>{const m=matchMedia('(max-width:800px)'),ds=[...document.querySelectorAll('.private-native-fold')];function sync(){ds.forEach(d=>d.open=!m.matches);reveal()}function reveal(){const t=document.getElementById(location.hash.slice(1));if(t){const d=t.closest('details')||t.querySelector('details');if(d)d.open=true}}m.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})()</script><style id="private-fold-stable">@media(min-width:801px){.private-native-fold::details-content{content-visibility:visible!important;display:contents!important}.private-native-fold>.private-fold-body{display:contents!important}}@media(max-width:800px){body section:has(>.private-native-fold){padding:0!important;width:84%!important;max-width:400px!important;margin:5px auto!important}body .private-native-fold>summary{padding:7px 10px!important;font:700 13px/1.25 Arial,sans-serif!important;min-height:40px!important}body .private-native-fold:not([open])>.private-fold-body{display:none!important}}</style></body>
 </html>
 
