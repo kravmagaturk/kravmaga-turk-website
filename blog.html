@@ -30,7 +30,19 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kravmaga.com.tr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kravmaga.com.tr/blog"}]}</script>
 <link rel="preload" as="image" imagesrcset="/assets/kmt-read26/blog-600.webp 600w, /assets/kmt-read26/blog-960.webp 960w, /assets/kmt-read26/blog-1536.webp 1536w" imagesizes="(max-width:800px) 100vw, 63vw" fetchpriority="high">
-<link rel="stylesheet" href="/assets/kmt-read26/layout.css"><script defer src="/assets/kmt-read26/filter.js"></script></head>
+<link rel="stylesheet" href="/assets/kmt-read26/layout.css"><script defer src="/assets/kmt-read26/filter.js"></script><style id="kmt-mobile-accordion-v1">
+.kmt-mobile-toggle{display:none}
+@media(max-width:800px){
+section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc(100% - 20px)!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #38383b!important;border-radius:7px!important;background:#151619!important;color:#fff!important;overflow:hidden!important;display:block!important}
+.kmt-mobile-fold>.kmt-mobile-toggle{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:14px 12px;background:#151619;color:#fff;border:0;font:700 15px/1.35 Arial,sans-serif;cursor:pointer;box-sizing:border-box}
+.kmt-mobile-toggle:after{content:"+";color:#ff777d;font-size:24px;line-height:1;flex:none}
+.kmt-mobile-toggle[aria-expanded="true"]:after{content:"−"}
+.kmt-mobile-fold:not(.kmt-fold-open)>:not(.kmt-mobile-toggle){display:none!important}
+.kmt-mobile-fold.kmt-fold-open{padding-bottom:12px!important}
+.kmt-mobile-fold.kmt-fold-open>.kmt-mobile-toggle{border-bottom:1px solid #38383b;margin-bottom:10px}
+.kmt-mobile-fold .kmt-mobile-toggle:focus-visible{outline:2px solid #ff777d;outline-offset:-3px}
+}
+</style></head>
 <body>
 <main class="kmt-blog"><section id="class26"><div class="photo26"><img src="/assets/kmt-read26/blog-960.webp" srcset="/assets/kmt-read26/blog-600.webp 600w, /assets/kmt-read26/blog-960.webp 960w, /assets/kmt-read26/blog-1536.webp 1536w" sizes="(max-width:800px) 100vw, 63vw" width="1536" height="1024" alt="Bülent Çetin çalışma masasında not alırken" fetchpriority="high"></div><div class="copy26"><div class="brand26"><img src="/assets/home/kmt-ellik-logo.webp" width="320" height="320" alt="">KRAV MAGA TÜRK AKADEMİ</div><h1>KRAV MAGA<br>BLOG</h1><b>Akademiden yazılar</b><div class="line26">Kişisel güvenlik, eğitim ve akademi haberleri.</div><div class="links26"><a href="#arsiv26">Yazıları İncele</a><a href="/icerikler">İçerikler</a></div></div></section><div class="read26" id="arsiv26"><div class="tools26" hidden role="search"><input type="search" aria-label="Arşivde ara" placeholder="Blog yazılarında ara"><select aria-label="Konu seç"><option value="">Tüm konular</option></select><button type="button">Temizle</button><output aria-live="polite"></output></div><section class="kmt-section" aria-labelledby="all-blog-posts-title">
   <div class="kmt-wrap">
@@ -133,5 +145,7 @@
 
 </div></main>
 <script src="assets/footer.mono-20261125.js" defer></script>
-</body>
+<script id="kmt-mobile-accordion-init">
+(()=>{const mq=matchMedia('(max-width:800px)');let folds=[];function setup(){if(!mq.matches||folds.length)return;const sections=[...document.querySelectorAll('main section,section.bc-page section,section.kmt-belgeler section,section.kmt-representative-page section,section#kmt-basin section')];for(const s of new Set(sections)){if(s.matches('#class26,.hero,[class*="cta"],.kmt-group-fees')||s.querySelector('section h2'))continue;const h=s.querySelector('h2');if(!h)continue;const title=h.textContent.trim().replace(/\s+/g,' ');if(!title)continue;const b=document.createElement('button');b.type='button';b.className='kmt-mobile-toggle';b.textContent=title;b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=s.classList.toggle('kmt-fold-open');b.setAttribute('aria-expanded',String(open))});s.classList.add('kmt-mobile-fold');s.prepend(b);folds.push([s,b])}reveal()}function reveal(){if(!mq.matches||!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(!t)return;for(const [s,b] of folds)if(s===t||s.contains(t)){s.classList.add('kmt-fold-open');b.setAttribute('aria-expanded','true')}}function sync(){if(mq.matches)setup();else{for(const [s,b] of folds){b.remove();s.classList.remove('kmt-mobile-fold','kmt-fold-open')}folds=[]}}mq.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})();
+</script></body>
 </html>
