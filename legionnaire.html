@@ -1149,19 +1149,7 @@ body{
 #class26 .line26{max-width:95%;margin:2vw auto 0}
 #class26 a,#class26 a:hover{padding:.65em .75em;margin-top:3vw;font-size:clamp(13px,3.2vw,18px)}
 }</style>
-<style id="kmt-mobile-accordion-v1">
-.kmt-mobile-toggle{display:none}
-@media(max-width:800px){
-section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc(100% - 20px)!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #38383b!important;border-radius:7px!important;background:#151619!important;color:#fff!important;overflow:hidden!important;display:block!important}
-.kmt-mobile-fold>.kmt-mobile-toggle{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:14px 12px;background:#151619;color:#fff;border:0;font:700 15px/1.35 Arial,sans-serif;cursor:pointer;box-sizing:border-box}
-.kmt-mobile-toggle:after{content:"+";color:#ff777d;font-size:24px;line-height:1;flex:none}
-.kmt-mobile-toggle[aria-expanded="true"]:after{content:"−"}
-.kmt-mobile-fold:not(.kmt-fold-open)>:not(.kmt-mobile-toggle){display:none!important}
-.kmt-mobile-fold.kmt-fold-open{padding-bottom:12px!important}
-.kmt-mobile-fold.kmt-fold-open>.kmt-mobile-toggle{border-bottom:1px solid #38383b;margin-bottom:10px}
-.kmt-mobile-fold .kmt-mobile-toggle:focus-visible{outline:2px solid #ff777d;outline-offset:-3px}
-}
-</style></head>
+</head>
 
 
 <body>
@@ -1177,7 +1165,7 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
 <!-- STORY -->
 
-<section class="leg-section">
+<section class="leg-section"><details class="leg-native-fold" open><summary>Askerî Dönemden Krav Maga'ya</summary><div class="leg-fold-body">
 
 <div class="leg-wrap">
 
@@ -1287,13 +1275,13 @@ geliştirilmesi.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 
 
 <!-- FRANSIZ YABANCI LEJYONU — KISA RESMÎ YAZIŞMA NOTU -->
-<section class="leg-section leg-alt leg-official" id="legionnaire-resmi-kayit" aria-labelledby="leg-official-title">
+<section class="leg-section leg-alt leg-official" id="legionnaire-resmi-kayit" aria-labelledby="leg-official-title"><details class="leg-native-fold" open><summary>Lejyon Hizmet Kaydı Teyidi</summary><div class="leg-fold-body">
   <div class="leg-wrap">
     <div class="leg-title">
       <span>5 KASIM 2025 · RESMÎ YAZIŞMA</span>
@@ -1313,11 +1301,11 @@ geliştirilmesi.
       </details>
     </div>
   </div>
-</section>
+</div></details></section>
 
 <!-- PHOTO ARCHIVE -->
 
-<section class="leg-section leg-alt">
+<section class="leg-section leg-alt"><details class="leg-native-fold" open><summary>Kişisel Arşivden Kareler</summary><div class="leg-fold-body">
 
 <div class="leg-wrap">
 
@@ -1351,7 +1339,7 @@ Legionnaire döneminden kişisel arşiv çizimleri ve fotoğrafları.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 
@@ -1365,7 +1353,7 @@ Legionnaire döneminden kişisel arşiv çizimleri ve fotoğrafları.
 
 <!-- MEMORY -->
 
-<section class="leg-section">
+<section class="leg-section"><details class="leg-native-fold" open><summary>Geçmişten Bugüne</summary><div class="leg-fold-body">
 
 <div class="leg-wrap">
 
@@ -1434,13 +1422,13 @@ yaşamının önemli bir bölümünü oluşturdu.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 
 <!-- ORIGINAL NOTE -->
 
-<section class="leg-section leg-alt">
+<section class="leg-section leg-alt"><details class="leg-native-fold" open><summary>Krav Maga ve 4e Régiment</summary><div class="leg-fold-body">
 
 <div class="leg-wrap">
 
@@ -1475,13 +1463,13 @@ de l’armée israélienne.
 
 </div>
 
-</section>
+</div></details></section>
 
 
 
 <!-- CONNECTION -->
 
-<section class="leg-section">
+<section class="leg-section"><details class="leg-native-fold" open><summary>Deneyimden Eğitime</summary><div class="leg-fold-body">
 
 <div class="leg-wrap">
 
@@ -1560,7 +1548,7 @@ eğitim ve danışmanlık çalışmaları.
 
 </div>
 
-</section>
+</div></details></section>
 
 <!-- CTA -->
 
@@ -1642,8 +1630,19 @@ body .leg-page .leg-gallery>.leg-photo{position:relative!important;display:block
 body .leg-page .leg-gallery>.leg-photo>img{position:absolute!important;inset:5px!important;width:calc(100% - 10px)!important;height:calc(100% - 10px)!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;transform:none!important}
 @media(max-width:800px){body .leg-page .leg-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:420px!important;gap:8px!important}body .leg-page .leg-section{padding-block:26px!important}}
 </style>
-<script id="kmt-mobile-accordion-init">
-(()=>{const mq=matchMedia('(max-width:800px)');let folds=[];function setup(){if(!mq.matches||folds.length)return;const sections=[...document.querySelectorAll('main section,section.bc-page section,section.kmt-belgeler section,section.kmt-representative-page section,section#kmt-basin section')];for(const s of new Set(sections)){if(s.matches('#class26,.hero,[class*="cta"],.kmt-group-fees')||s.querySelector('section h2'))continue;const h=s.querySelector('h2');if(!h)continue;const title=h.textContent.trim().replace(/\s+/g,' ');if(!title)continue;const b=document.createElement('button');b.type='button';b.className='kmt-mobile-toggle';b.textContent=title;b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=s.classList.toggle('kmt-fold-open');b.setAttribute('aria-expanded',String(open))});s.classList.add('kmt-mobile-fold');s.prepend(b);folds.push([s,b])}reveal()}function reveal(){if(!mq.matches||!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(!t)return;for(const [s,b] of folds)if(s===t||s.contains(t)){s.classList.add('kmt-fold-open');b.setAttribute('aria-expanded','true')}}function sync(){if(mq.matches)setup();else{for(const [s,b] of folds){b.remove();s.classList.remove('kmt-mobile-fold','kmt-fold-open')}folds=[]}}mq.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})();
-</script></body>
+<style id="leg-native-fold-style">
+.leg-native-fold>summary{display:none}
+@media(min-width:801px){.leg-native-fold,.leg-fold-body{display:contents}}
+@media(max-width:800px){
+body .leg-page>section:has(>.leg-native-fold){display:block!important;width:calc(100% - 20px)!important;max-width:none!important;margin:7px auto!important;padding:0!important;min-height:0!important;background:#151619!important;border:1px solid #38383b!important;border-radius:7px!important;overflow:hidden!important}
+body .leg-page .leg-native-fold>summary{display:flex!important;align-items:center;justify-content:space-between;gap:10px;padding:13px!important;color:white!important;font:700 15px/1.4 Arial!important;cursor:pointer;list-style:none}
+.leg-native-fold>summary::-webkit-details-marker{display:none}
+.leg-native-fold>summary:after{content:"+";color:#ff777d;font-size:23px;flex:none}
+.leg-native-fold[open]>summary:after{content:"−"}
+body .leg-page .leg-fold-body{padding:10px!important;min-width:0}
+body .leg-page .leg-native-fold:not([open])>.leg-fold-body{display:none!important}
+body .leg-page .leg-fold-body h2{font-size:18px!important}
+}
+</style><script>(()=>{const m=matchMedia('(max-width:800px)'),ds=[...document.querySelectorAll('.leg-native-fold')];function sync(){ds.forEach(d=>d.open=!m.matches);reveal()}function reveal(){const t=document.getElementById(location.hash.slice(1));if(t){const d=t.closest('details')||t.querySelector('details');if(d)d.open=true}}m.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})()</script></body>
 </html>
 
