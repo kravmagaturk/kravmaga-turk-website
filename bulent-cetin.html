@@ -119,7 +119,19 @@
   }
 }
 </style>
-</head><body><section class="bc-page">
+<style id="kmt-mobile-accordion-v1">
+.kmt-mobile-toggle{display:none}
+@media(max-width:800px){
+section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc(100% - 20px)!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #38383b!important;border-radius:7px!important;background:#151619!important;color:#fff!important;overflow:hidden!important;display:block!important}
+.kmt-mobile-fold>.kmt-mobile-toggle{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:14px 12px;background:#151619;color:#fff;border:0;font:700 15px/1.35 Arial,sans-serif;cursor:pointer;box-sizing:border-box}
+.kmt-mobile-toggle:after{content:"+";color:#ff777d;font-size:24px;line-height:1;flex:none}
+.kmt-mobile-toggle[aria-expanded="true"]:after{content:"−"}
+.kmt-mobile-fold:not(.kmt-fold-open)>:not(.kmt-mobile-toggle){display:none!important}
+.kmt-mobile-fold.kmt-fold-open{padding-bottom:12px!important}
+.kmt-mobile-fold.kmt-fold-open>.kmt-mobile-toggle{border-bottom:1px solid #38383b;margin-bottom:10px}
+.kmt-mobile-fold .kmt-mobile-toggle:focus-visible{outline:2px solid #ff777d;outline-offset:-3px}
+}
+</style></head><body><section class="bc-page">
 
   <header id="bc1979">
 <div class="portrait"><img src="/assets/about/bc26-960.webp" srcset="/assets/about/bc26-600.webp 600w, /assets/about/bc26-960.webp 960w, /assets/about/bc26-1536.webp 1536w" sizes="(max-width:800px) 100vw, 63vw" width="1536" height="1024" alt="Bülent Çetin’in portresi ve arka planda lejyon, eğitim ve röportaj sahneleri" fetchpriority="high"><i aria-hidden="true">Bülent Çetin</i></div>
@@ -1505,6 +1517,8 @@
 .bc-page .bc-section h2,.bc-page .bc-dark h2,.bc-page .bc-people h2{font-size:clamp(18px,5vw,23px);margin-bottom:14px;line-height:1.2;overflow-wrap:anywhere}
 }
 </style>
-</body></html>
+<script id="kmt-mobile-accordion-init">
+(()=>{const mq=matchMedia('(max-width:800px)');let folds=[];function setup(){if(!mq.matches||folds.length)return;const sections=[...document.querySelectorAll('main section,section.bc-page section,section.kmt-belgeler section,section.kmt-representative-page section,section#kmt-basin section')];for(const s of new Set(sections)){if(s.matches('#class26,.hero,[class*="cta"],.kmt-group-fees')||s.querySelector('section h2'))continue;const h=s.querySelector('h2');if(!h)continue;const title=h.textContent.trim().replace(/\s+/g,' ');if(!title)continue;const b=document.createElement('button');b.type='button';b.className='kmt-mobile-toggle';b.textContent=title;b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=s.classList.toggle('kmt-fold-open');b.setAttribute('aria-expanded',String(open))});s.classList.add('kmt-mobile-fold');s.prepend(b);folds.push([s,b])}reveal()}function reveal(){if(!mq.matches||!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(!t)return;for(const [s,b] of folds)if(s===t||s.contains(t)){s.classList.add('kmt-fold-open');b.setAttribute('aria-expanded','true')}}function sync(){if(mq.matches)setup();else{for(const [s,b] of folds){b.remove();s.classList.remove('kmt-mobile-fold','kmt-fold-open')}folds=[]}}mq.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})();
+</script></body></html>
 
 
