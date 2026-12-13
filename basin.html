@@ -32,19 +32,7 @@ body{font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
 #kmt-basin{min-height:100vh}
 </style>
 <link rel="preload" as="image" imagesrcset="/assets/press/basin26-badge-600.webp 600w, /assets/press/basin26-badge-960.webp 960w, /assets/press/basin26-badge-1536.webp 1536w" imagesizes="(max-width:800px) 100vw, 63vw" fetchpriority="high">
-<style id="kmt-mobile-accordion-v1">
-.kmt-mobile-toggle{display:none}
-@media(max-width:800px){
-section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc(100% - 20px)!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #38383b!important;border-radius:7px!important;background:#151619!important;color:#fff!important;overflow:hidden!important;display:block!important}
-.kmt-mobile-fold>.kmt-mobile-toggle{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:14px 12px;background:#151619;color:#fff;border:0;font:700 15px/1.35 Arial,sans-serif;cursor:pointer;box-sizing:border-box}
-.kmt-mobile-toggle:after{content:"+";color:#ff777d;font-size:24px;line-height:1;flex:none}
-.kmt-mobile-toggle[aria-expanded="true"]:after{content:"−"}
-.kmt-mobile-fold:not(.kmt-fold-open)>:not(.kmt-mobile-toggle){display:none!important}
-.kmt-mobile-fold.kmt-fold-open{padding-bottom:12px!important}
-.kmt-mobile-fold.kmt-fold-open>.kmt-mobile-toggle{border-bottom:1px solid #38383b;margin-bottom:10px}
-.kmt-mobile-fold .kmt-mobile-toggle:focus-visible{outline:2px solid #ff777d;outline-offset:-3px}
-}
-</style></head>
+</head>
 <body>
 <section id="kmt-basin">
 
@@ -1004,7 +992,7 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
      BASIN ÖYKÜSÜ
 ========================= -->
 
-<section class="basin-intro">
+<section class="basin-intro"><details class="press-native-fold" open><summary>BASIN ÖYKÜMÜZ</summary><div class="press-fold-body">
 
   <div class="basin-wrap basin-intro-grid">
 
@@ -1031,14 +1019,14 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
   </div>
 
-</section>
+</div></details></section>
 
 
 <!-- =========================
      VİDEOLAR
 ========================= -->
 
-<section class="basin-media">
+<section class="basin-media"><details class="press-native-fold" open><summary>TELEVİZYON • HABER • RÖPORTAJ</summary><div class="press-fold-body">
 
   <div class="basin-wrap">
 
@@ -1584,14 +1572,14 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
   </div>
 
-</section>
+</div></details></section>
 
 
 <!-- =========================
      HÜRRİYET / KELEBEK
 ========================= -->
 
-<section class="basin-news">
+<section class="basin-news"><details class="press-native-fold" open><summary>HABER ARŞİVİ</summary><div class="press-fold-body">
 
   <div class="basin-wrap">
 
@@ -1628,14 +1616,14 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
   </div>
 
-</section>
+</div></details></section>
 
 
 <!-- =========================
      KURUMSAL / MEDYA ÇALIŞMALARI
 ========================= -->
 
-<section class="basin-organizations">
+<section class="basin-organizations"><details class="press-native-fold" open><summary>KURUMSAL VE MEDYA ÇALIŞMALARI</summary><div class="press-fold-body">
 
   <div class="basin-wrap">
 
@@ -1680,14 +1668,14 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
   </div>
 
-</section>
+</div></details></section>
 
 
 <!-- =========================
      BELEDİYELER
 ========================= -->
 
-<section class="basin-municipality">
+<section class="basin-municipality"><details class="press-native-fold" open><summary>BELEDİYELER</summary><div class="press-fold-body">
 
   <div class="basin-wrap">
 
@@ -1717,7 +1705,7 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
   </div>
 
-</section>
+</div></details></section>
 
 
 <!-- =========================
@@ -1816,7 +1804,18 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 #kmt-basin .basin-news-arrow{display:none!important}
 }
 </style>
-<script id="kmt-mobile-accordion-init">
-(()=>{const mq=matchMedia('(max-width:800px)');let folds=[];function setup(){if(!mq.matches||folds.length)return;const sections=[...document.querySelectorAll('main section,section.bc-page section,section.kmt-belgeler section,section.kmt-representative-page section,section#kmt-basin section')];for(const s of new Set(sections)){if(s.matches('#class26,.hero,[class*="cta"],.kmt-group-fees')||s.querySelector('section h2'))continue;const h=s.querySelector('h2');if(!h)continue;const title=h.textContent.trim().replace(/\s+/g,' ');if(!title)continue;const b=document.createElement('button');b.type='button';b.className='kmt-mobile-toggle';b.textContent=title;b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=s.classList.toggle('kmt-fold-open');b.setAttribute('aria-expanded',String(open))});s.classList.add('kmt-mobile-fold');s.prepend(b);folds.push([s,b])}reveal()}function reveal(){if(!mq.matches||!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(!t)return;for(const [s,b] of folds)if(s===t||s.contains(t)){s.classList.add('kmt-fold-open');b.setAttribute('aria-expanded','true')}}function sync(){if(mq.matches)setup();else{for(const [s,b] of folds){b.remove();s.classList.remove('kmt-mobile-fold','kmt-fold-open')}folds=[]}}mq.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})();
-</script></body>
+<style id="press-native-fold-style">
+.press-native-fold>summary{display:none}
+@media(min-width:801px){.press-native-fold,.press-fold-body{display:contents}}
+@media(max-width:800px){
+body #kmt-basin>section:has(>.press-native-fold){display:block!important;width:calc(100% - 20px)!important;max-width:none!important;margin:7px auto!important;padding:0!important;min-height:0!important;background:#151619!important;border:1px solid #38383b!important;border-radius:7px!important;overflow:hidden!important}
+body #kmt-basin .press-native-fold>summary{display:flex!important;align-items:center;justify-content:space-between;gap:10px;padding:13px!important;color:white!important;font:700 15px/1.4 Arial!important;cursor:pointer;list-style:none}
+.press-native-fold>summary::-webkit-details-marker{display:none}
+.press-native-fold>summary:after{content:"+";color:#ff777d;font-size:23px;flex:none}
+.press-native-fold[open]>summary:after{content:"−"}
+body #kmt-basin .press-fold-body{padding:10px!important;min-width:0}
+body #kmt-basin .press-native-fold:not([open])>.press-fold-body{display:none!important}
+body #kmt-basin .press-fold-body h2{font-size:18px!important}
+}
+</style><script>(()=>{const m=matchMedia('(max-width:800px)'),ds=[...document.querySelectorAll('.press-native-fold')];function sync(){ds.forEach(d=>d.open=!m.matches);reveal()}function reveal(){const t=document.getElementById(location.hash.slice(1));if(t){const d=t.closest('details')||t.querySelector('details');if(d)d.open=true}}m.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})()</script></body>
 </html>
