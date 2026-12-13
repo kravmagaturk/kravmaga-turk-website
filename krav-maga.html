@@ -1053,19 +1053,7 @@ html,body,.kmt-page{max-width:100%;overflow-x:hidden}
 #class26 .line26{max-width:95%;margin:2vw auto 0}
 #class26 a,#class26 a:hover{padding:.65em .75em;margin-top:3vw;font-size:clamp(13px,3.2vw,18px)}
 }</style>
-<style id="kmt-mobile-accordion-v1">
-.kmt-mobile-toggle{display:none}
-@media(max-width:800px){
-section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc(100% - 20px)!important;max-width:100%!important;min-height:0!important;box-sizing:border-box!important;border:1px solid #38383b!important;border-radius:7px!important;background:#151619!important;color:#fff!important;overflow:hidden!important;display:block!important}
-.kmt-mobile-fold>.kmt-mobile-toggle{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:14px 12px;background:#151619;color:#fff;border:0;font:700 15px/1.35 Arial,sans-serif;cursor:pointer;box-sizing:border-box}
-.kmt-mobile-toggle:after{content:"+";color:#ff777d;font-size:24px;line-height:1;flex:none}
-.kmt-mobile-toggle[aria-expanded="true"]:after{content:"−"}
-.kmt-mobile-fold:not(.kmt-fold-open)>:not(.kmt-mobile-toggle){display:none!important}
-.kmt-mobile-fold.kmt-fold-open{padding-bottom:12px!important}
-.kmt-mobile-fold.kmt-fold-open>.kmt-mobile-toggle{border-bottom:1px solid #38383b;margin-bottom:10px}
-.kmt-mobile-fold .kmt-mobile-toggle:focus-visible{outline:2px solid #ff777d;outline-offset:-3px}
-}
-</style></head>
+</head>
 
 <body>
 
@@ -1078,7 +1066,7 @@ section.kmt-mobile-fold{padding:0!important;margin:8px auto!important;width:calc
 
 <!-- KRAV MAGA NEDİR -->
 
-<section class="kmt-section kmt-about-section">
+<section class="kmt-section kmt-about-section"><details class="group-native-fold" open><summary>Krav Maga Nedir?</summary><div class="group-fold-body">
 <div class="kmt-wrap">
 
 <div class="kmt-section-title">
@@ -1139,11 +1127,11 @@ Değişen koşulları değerlendirerek hareket edebilme alışkanlığı kazan.
 
 </div>
 </div>
-</section>
+</div></details></section>
 
 
 <!-- SEANSLAR -->
-<section class="kmt-section kmt-section-dark kmt-program-section" id="seanslar">
+<section class="kmt-section kmt-section-dark kmt-program-section" id="seanslar"><details class="group-native-fold" open><summary>Grup Eğitimleri Programı</summary><div class="group-fold-body">
 <div class="kmt-wrap">
 <div class="kmt-section-title">
     <span>Ders Programı</span>
@@ -1174,10 +1162,10 @@ Değişen koşulları değerlendirerek hareket edebilme alışkanlığı kazan.
 </article>
 </div>
 </div>
-</section>
+</div></details></section>
 
 <!-- FİYAT -->
-<section class="kmt-section" id="fiyatlar">
+<section class="kmt-section" id="fiyatlar"><details class="group-native-fold" open><summary>Grup Eğitimleri Fiyatları</summary><div class="group-fold-body">
 <div class="kmt-wrap">
 <div class="kmt-section-title">
 <span>Ücret Bilgisi</span>
@@ -1193,11 +1181,11 @@ Değişen koşulları değerlendirerek hareket edebilme alışkanlığı kazan.
 </div>
 </div>
 </div>
-</section>
+</div></details></section>
 
 <!-- İLK DERS -->
 
-<section class="kmt-section kmt-section-dark">
+<section class="kmt-section kmt-section-dark"><details class="group-native-fold" open><summary>İlk Dersinizi Deneyin</summary><div class="group-fold-body">
 <div class="kmt-wrap">
 
 <div class="kmt-first">
@@ -1266,12 +1254,12 @@ Devam zorunluluğu bulunmamaktadır.
 
 </div>
 </div>
-</section>
+</div></details></section>
 
 
 <!-- EĞİTİM İÇERİĞİ -->
 
-<section class="kmt-section">
+<section class="kmt-section"><details class="group-native-fold" open><summary>Krav Maga Eğitiminde Neler Çalışılır?</summary><div class="group-fold-body">
 <div class="kmt-wrap">
 
 <div class="kmt-section-title">
@@ -1342,12 +1330,12 @@ koşullara göre hareket edebilme.
 
 </div>
 </div>
-</section>
+</div></details></section>
 
 
 <!-- TARİHÇE -->
 
-<section class="kmt-section kmt-section-dark">
+<section class="kmt-section kmt-section-dark"><details class="group-native-fold" open><summary>Krav Maga'nın Kökeni</summary><div class="group-fold-body">
 <div class="kmt-wrap">
 
 <div class="kmt-section-title">
@@ -1372,7 +1360,7 @@ farklı programlarla uygulanmaktadır.
 
 </div>
 </div>
-</section>
+</div></details></section>
 
 
 <!-- CTA -->
@@ -1418,7 +1406,18 @@ body .kmt-page .kmt-first-card h3,body .kmt-page .kmt-principles h3{grid-column:
 body .kmt-page .kmt-group-price-grid{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)!important;gap:8px!important}
 body .kmt-page .kmt-group-price-grid .kmt-btn{font-size:11px!important;padding:8px!important;min-width:0!important}
 }
-</style><script id="kmt-mobile-accordion-init">
-(()=>{const mq=matchMedia('(max-width:800px)');let folds=[];function setup(){if(!mq.matches||folds.length)return;const sections=[...document.querySelectorAll('main section,section.bc-page section,section.kmt-belgeler section,section.kmt-representative-page section,section#kmt-basin section')];for(const s of new Set(sections)){if(s.matches('#class26,.hero,[class*="cta"],.kmt-group-fees')||s.querySelector('section h2'))continue;const h=s.querySelector('h2');if(!h)continue;const title=h.textContent.trim().replace(/\s+/g,' ');if(!title)continue;const b=document.createElement('button');b.type='button';b.className='kmt-mobile-toggle';b.textContent=title;b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=s.classList.toggle('kmt-fold-open');b.setAttribute('aria-expanded',String(open))});s.classList.add('kmt-mobile-fold');s.prepend(b);folds.push([s,b])}reveal()}function reveal(){if(!mq.matches||!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(!t)return;for(const [s,b] of folds)if(s===t||s.contains(t)){s.classList.add('kmt-fold-open');b.setAttribute('aria-expanded','true')}}function sync(){if(mq.matches)setup();else{for(const [s,b] of folds){b.remove();s.classList.remove('kmt-mobile-fold','kmt-fold-open')}folds=[]}}mq.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})();
-</script></body>
+</style><style id="group-native-fold-style">
+.group-native-fold>summary{display:none}
+@media(min-width:801px){.group-native-fold,.group-fold-body{display:contents}}
+@media(max-width:800px){
+body section:has(>.group-native-fold){display:block!important;width:calc(100% - 20px)!important;max-width:none!important;margin:7px auto!important;padding:0!important;min-height:0!important;background:#151619!important;border:1px solid #38383b!important;border-radius:7px!important;overflow:hidden!important}
+body .group-native-fold>summary{display:flex!important;align-items:center;justify-content:space-between;gap:10px;padding:13px!important;color:white!important;font:700 15px/1.4 Arial!important;cursor:pointer;list-style:none}
+.group-native-fold>summary::-webkit-details-marker{display:none}
+.group-native-fold>summary:after{content:"+";color:#ff777d;font-size:23px;flex:none}
+.group-native-fold[open]>summary:after{content:"−"}
+body .group-fold-body{padding:10px!important;min-width:0}
+body .group-native-fold:not([open])>.group-fold-body{display:none!important}
+body .group-fold-body h2{font-size:18px!important}
+}
+</style><script>(()=>{const m=matchMedia('(max-width:800px)'),ds=[...document.querySelectorAll('.group-native-fold')];function sync(){ds.forEach(d=>d.open=!m.matches);reveal()}function reveal(){const t=document.getElementById(location.hash.slice(1));if(t){const d=t.closest('details')||t.querySelector('details');if(d)d.open=true}}m.addEventListener('change',sync);window.addEventListener('hashchange',reveal);sync()})()</script><style>@media(max-width:800px){body section:has(>.group-native-fold){width:calc(100% - 32px)!important;max-width:520px!important;margin:5px auto!important}body .group-native-fold>summary{padding:9px 11px!important;font-size:14px!important;min-height:44px!important}}</style></body>
 </html>
