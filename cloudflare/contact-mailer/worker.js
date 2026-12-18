@@ -35,7 +35,7 @@ function limited(ip) {
   return false;
 }
 
-async function send(env, values) {
+async function sendGoogle(env, values) {
   const secret = String(env.GOOGLE_APPS_SCRIPT_SECRET_V2 || env.GOOGLE_APPS_SCRIPT_SECRET || "").trim();
   if (!secret) throw new Error("Google Apps Script secret missing");
 
@@ -60,6 +60,26 @@ async function send(env, values) {
   if (!response.ok || !result?.ok) {
     // Do not log response bodies: they may contain submitted visitor information.
     throw new Error(`Google Apps Script mail relay failed (${response.status}: ${String(result?.error || "unknown").slice(0, 40)})`);
+  }
+}
+
+async function sendHostinger(env, values) {
+  const token = String(env.HOSTINGER_MAIL_API_TOKEN || "").trim();
+  const mailbox = String(env.HOSTINGER_MAILBOX_ID || "").trim();
+  if (!token || !mailbox) throw new Error("Backup credentials missing");
+  const response = await fetch("https://api.mail.hostinger.com/api/v1/mailboxes/" + encodeURIComponent(mailbox) + "/send", {
+    method: "POST",
+    headers: { authorization: "Bearer " + token, "content-type": "application/json" },
+    body: JSON.stringify({to:["info@kravmaga.com.tr"], displayName:"Krav Maga Turk", subject:"Web sitesi iletisim formu", text:["Ad Soyad: "+values.name,"E-posta: "+values.email,"",values.message].join("\n")})
+  });
+  if (response.status !== 204) throw new Error("Backup HTTP " + response.status);
+}
+async function send(env, values) {
+  try { await sendGoogle(env, values); }
+  catch (error) {
+    console.error("Primary relay failed:", error?.message || "unknown");
+    await sendHostinger(env, values);
+    console.info("Backup relay accepted message");
   }
 }
 
