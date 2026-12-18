@@ -8,3 +8,5 @@
 
 
 .kmt-film-reel img{width:auto!important;height:100%!important;aspect-ratio:4/3!important;object-fit:contain!important;cursor:default!important}.kmt-film-track:before,.kmt-film-track:after{content:none!important}.kmt-film-shell:before,.kmt-film-shell:after{content:"";position:absolute;left:0;right:0;height:8px;z-index:4;pointer-events:none;background:repeating-linear-gradient(90deg,#101010 0 5px,#b7b7b7 5px 15px,#101010 15px 21px)}.kmt-film-shell:before{top:3px}.kmt-film-shell:after{bottom:3px}
+
+.kmt-film-pause{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);z-index:6;width:36px;height:32px;background:#101010dd;color:white;border:1px solid #aaa;border-radius:4px;cursor:pointer;font-size:18px;line-height:1;padding:0}
