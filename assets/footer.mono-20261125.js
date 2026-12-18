@@ -344,10 +344,10 @@
         <div class="kmt-footer-inner">
           <div class="kmt-footer-brand">
             <strong>KRAV MAGA <span>TÜRK</span></strong>
-            <small>SELF DEFENSE ACADEMY</small>
+            <small>SELF DEFENSE ACADEMY</small><small>KADIKÖY · ANADOLU YAKASI</small>
           </div>
           <div class="kmt-footer-info">
-            <a href="/iletisim">İLETİŞİM</a>
+            <a href="/ozel-dersler">ÖZEL DERS</a><a href="/iletisim">RANDEVU / İLETİŞİM</a>
             <a href="https://www.instagram.com/kravmagaturk" target="_blank" rel="noopener">INSTAGRAM</a>
             <a href="https://www.youtube.com/@KravMagaTurk" target="_blank" rel="noopener">YOUTUBE</a>
           </div>
