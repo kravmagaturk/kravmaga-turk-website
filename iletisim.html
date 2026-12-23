@@ -33,7 +33,7 @@
   "name": "Krav Maga Türk İletişim",
   "url": "https://kravmaga.com.tr/iletisim",
   "about": {
-    "@type": "Organization",
+    "@type": "LocalBusiness",
     "@id": "https://kravmaga.com.tr/#academy",
     "name": "Krav Maga Türk",
     "url": "https://kravmaga.com.tr/",
@@ -48,15 +48,20 @@
     },
     "areaServed": [
       {
-        "@type": "Place",
+        "@type": "AdministrativeArea",
         "name": "Kadıköy, İstanbul, Türkiye"
       },
       {
         "@type": "Place",
-        "name": "Anadolu Yakası, İstanbul, Türkiye"
+        "name": "Göztepe, Kadıköy, İstanbul, Türkiye"
+      },
+      {
+        "@type": "Place",
+        "name": "Feneryolu, Kadıköy, İstanbul, Türkiye"
       }
     ],
-    "description": "Krav Maga Türk, 1 Ocak 2027 itibarıyla Kadıköy ve Anadolu Yakası’nda randevulu kişisel savunma eğitimi ve güvenlik danışmanlığı sunar. Feneryolu merkez ofisinde pazartesi günleri randevulu görüşmeler yapılır; uygulamalı dersler eğitim noktalarında gerçekleştirilir."
+    "description": "Krav Maga Türk, 1 Ocak 2027 itibarıyla İstanbul Kadıköy’de randevulu Krav Maga ve kişisel savunma eğitimi ile güvenlik danışmanlığı sunar. Göztepe’de uygulamalı eğitimler, Feneryolu merkez ofisinde pazartesi günleri randevulu danışmanlık görüşmeleri yapılır.",
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Feneryolu%20Mahallesi%2C%20%C5%9Eehir%20Kahya%20Sokak%2C%20Safa%20Apt.%20No%3A%2008%2C%20Kad%C4%B1k%C3%B6y%20%2F%20%C4%B0stanbul%2C%20T%C3%BCrkiye"
   }
 }
 </script>
@@ -305,6 +310,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .kmt-training-card{padding:14px;border:1px solid var(--border);border-left:3px solid var(--red);border-radius:8px;background:#151515;min-width:0}
 .kmt-training-card h3{margin:0 0 6px;font-size:16px;line-height:1.35;color:#fff}
 .kmt-training-note{margin:10px 0 0}
+.kmt-studio-link{color:#f5f5f5;text-underline-offset:3px;text-decoration-color:var(--red)}
 @media(max-width:750px){.kmt-location-address,.kmt-location-detail{font-size:13px}.kmt-training-card{padding:10px}.kmt-location-actions .kmt-btn{flex:1 1 auto;min-width:0}}
 @media(max-width:750px){.kmt-location-map{padding:14px}.kmt-location-map iframe{height:300px}}
 </style>
@@ -393,11 +399,12 @@ html,body{max-width:100%;overflow-x:hidden}
     </section>
     <section class="kmt-location-map kmt-training-locations" id="ders-noktalari" aria-labelledby="kmt-training-title">
       <h2 id="kmt-training-title">Ders Verdiğimiz Noktalar</h2>
-      <p class="kmt-location-detail">Özel dersler ve seanslar Kadıköy ve Anadolu Yakası'ndaki farklı eğitim noktalarında randevu ile planlanır. Seans günleri, saatleri ve uygun ders noktası hakkında bilgi alın.</p>
+      <p class="kmt-location-detail">Krav Maga özel dersleri ve seanslar İstanbul'un Anadolu Yakası'nda, şimdilik Kadıköy'deki eğitim noktalarımızda randevu ile planlanır. Seans günleri, saatleri ve uygun ders noktası hakkında bilgi alın.</p>
       <div class="kmt-training-grid">
         <article class="kmt-training-card">
-          <h3>Göztepe • Bağdat Caddesi</h3>
+          <h3>Göztepe • Bağdat Caddesi – VE Sports Training Studio</h3>
           <address class="kmt-location-address">Göztepe Mahallesi, Bağdat Caddesi No: 167 D: 2, 34730 Kadıköy / İstanbul</address>
+          <p class="kmt-location-detail">Krav Maga Türk dersleri ve rezervasyonları kendi eğitmenimizle planlanır. <a class="kmt-studio-link" href="https://vespor.com.tr/" target="_blank" rel="noopener noreferrer">Eğitim stüdyosunu inceleyin</a>.</p>
           <div class="kmt-location-actions"><a class="kmt-btn kmt-btn-red" href="https://wa.me/905321621821?text=Merhaba%2C%20G%C3%B6ztepe%20e%C4%9Fitim%20noktas%C4%B1nda%20%C3%B6zel%20ders%20ve%20seans%20g%C3%BCnleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">Seans ve Gün Bilgisi Al</a><a class="kmt-btn kmt-btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=G%C3%B6ztepe%20Mahallesi%2C%20Ba%C4%9Fdat%20Caddesi%20No%3A%20167%20D%3A%202%2C%2034730%20Kad%C4%B1k%C3%B6y%20%2F%20%C4%B0stanbul%2C%20T%C3%BCrkiye" target="_blank" rel="noopener noreferrer">Yol Tarifi</a></div>
         </article>
       </div>
