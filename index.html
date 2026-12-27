@@ -265,4 +265,34 @@ body.kmt-home-dark,body.kmt-home-dark main#top,#new26{background:#0a0a0b}
 <!-- KMT image optimization deploy sync 2026-11-22; layout and SEO unchanged -->
 <script src="/assets/kmt-language-20261206.js" defer></script>
 <script defer src="/assets/home/academy26/main.js?v=homecompact14"></script>
+<script>
+window.addEventListener('load', () => {
+  const end = Date.parse('2027-01-01T00:00:00+03:00');
+  const header = document.querySelector('header.kmt-nav');
+  if (!header || Date.now() >= end || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const snow = document.createElement('div');
+  snow.id = 'kmt-menu-snow';
+  snow.setAttribute('aria-hidden','true');
+  snow.style.cssText = 'position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1;contain:strict';
+  const count = Math.min(42, Math.ceil(header.offsetWidth / 36));
+  for (let i = 0; i < count; i++) {
+    const flake = document.createElement('span');
+    const size = i % 7 === 2 ? 14 : 2 + i % 3;
+    if (size === 14) flake.textContent = '❄︎';
+    flake.style.cssText = 'position:absolute;top:-16px;left:' + (i+.5)*100/count + '%;width:'+size+'px;height:'+size+'px;border-radius:50%;color:white;font:14px/1 Arial;opacity:'+(.28+i%5*.09)+';background:'+(size===14?'transparent':'white');
+    snow.append(flake);
+  }
+  header.prepend(snow);
+  const height = snow.offsetHeight + 18;
+  Array.from(snow.children).forEach((flake,i) => {
+    const duration = 4500 + i*791 % 5000;
+    flake.animate([{transform:'translateX(-6px)'},{transform:'translate(9px,'+height+'px) rotate(85deg)'}],
+      {duration,delay:-duration*((i*.618)%1),iterations:Infinity});
+  });
+  const stop = () => snow.remove();
+  setTimeout(stop, Math.min(2147483647,end-Date.now()));
+  matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',stop,{once:true});
+  window.addEventListener('pageshow',()=>{if(Date.now()>=end) stop()});
+}, {once:true});
+</script>
 </body></html>
