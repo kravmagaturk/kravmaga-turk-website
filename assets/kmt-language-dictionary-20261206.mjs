@@ -618,5 +618,120 @@ export default {
     "Show the 6 latest articles",
     "Afficher les 6 derniers articles",
     "Die 6 neuesten Beiträge anzeigen"
+  ],
+  "KRAV MAGA TÜRK • BELGE ARŞİVİ": [
+    "KRAV MAGA TÜRK • DOCUMENT ARCHIVE",
+    "KRAV MAGA TÜRK • ARCHIVES DOCUMENTAIRES",
+    "KRAV MAGA TÜRK • DOKUMENTENARCHIV"
+  ],
+  "Belgeleri": [
+    "Documents",
+    "Documents",
+    "Dokumente"
+  ],
+  "Eğitim, uzmanlık ve mesleki gelişim sürecine ait diploma, sertifika ve belgeler.": [
+    "Diplomas, certificates and documents relating to training, expertise and professional development.",
+    "Diplômes, certificats et documents relatifs à la formation, à l’expertise et au développement professionnel.",
+    "Diplome, Zertifikate und Dokumente zu Ausbildung, Fachwissen und beruflicher Entwicklung."
+  ],
+  "EĞİTİM VE MESLEKİ GELİŞİM": [
+    "EDUCATION AND PROFESSIONAL DEVELOPMENT",
+    "FORMATION ET DÉVELOPPEMENT PROFESSIONNEL",
+    "AUSBILDUNG UND BERUFLICHE ENTWICKLUNG"
+  ],
+  "Eğitim Geçmişi ve Mesleki Belgeler": [
+    "Education and Professional Documents",
+    "Parcours de formation et documents professionnels",
+    "Ausbildung und berufliche Dokumente"
+  ],
+  "Krav Maga Türk bünyesinde yürütülen eğitim çalışmalarının temelinde uzun yıllara dayanan eğitim, uygulama ve mesleki gelişim süreci bulunmaktadır.": [
+    "Krav Maga Türk’s training is founded on years of education, practice and professional development.",
+    "Les formations de Krav Maga Türk reposent sur des années d’apprentissage, de pratique et de développement professionnel.",
+    "Das Training von Krav Maga Türk beruht auf langjähriger Ausbildung, Praxis und beruflicher Entwicklung."
+  ],
+  "Bu bölümde Bülent Çetin'in eğitim geçmişi, Krav Maga çalışmaları ve mesleki faaliyetleri kapsamında edinilmiş diploma, sertifika ve belgelere ait görseller yer almaktadır.": [
+    "This section presents images of diplomas, certificates and documents from Bülent Çetin’s education, Krav Maga training and professional activities.",
+    "Cette section présente des images de diplômes, certificats et documents liés au parcours de formation, au Krav Maga et aux activités professionnelles de Bülent Çetin.",
+    "Dieser Bereich zeigt Diplome, Zertifikate und Dokumente aus Bülent Çetins Ausbildung, Krav-Maga-Training und beruflichen Tätigkeiten."
+  ],
+  "Belgelerin paylaşılması; eğitim geçmişinin şeffaf biçimde sunulması ve doğru bilgiye doğrudan kaynağından ulaşılabilmesi amacıyla hazırlanmıştır.": [
+    "These documents are shared to present the training history transparently and provide direct access to the source information.",
+    "Ces documents sont partagés pour présenter le parcours de formation en toute transparence et donner accès aux sources.",
+    "Diese Dokumente werden geteilt, um den Ausbildungsweg transparent darzustellen und direkten Zugang zu den Quellen zu ermöglichen."
+  ],
+  "Belgelerimiz": [
+    "Our documents",
+    "Nos documents",
+    "Unsere Dokumente"
+  ],
+  "Altı belgeyi incelemek için görsellere tıklayabilirsiniz.": [
+    "Click the images to view the documents.",
+    "Cliquez sur les images pour consulter les documents.",
+    "Klicken Sie auf die Bilder, um die Dokumente anzusehen."
+  ],
+  "Belgeler arşivdeki görsellerden aktarılmıştır. Bazı belgelerde düşük çözünürlük veya “ÖRNEK” ibaresi bulunabilir; belgenin kendi üzerindeki bilgiler esas alınmıştır.": [
+    "The documents come from archived images. Some may have low resolution or bear the word “SAMPLE”; the information on each document is authoritative.",
+    "Les documents proviennent d’images d’archives. Certains peuvent être de faible résolution ou porter la mention « EXEMPLE » ; les informations figurant sur le document font foi.",
+    "Die Dokumente stammen aus Archivbildern. Einige können eine geringe Auflösung oder den Hinweis „MUSTER“ aufweisen; maßgeblich sind die Angaben auf dem Dokument."
+  ],
+  "MARKA TESCİLİ": [
+    "TRADEMARK REGISTRATION",
+    "ENREGISTREMENT DE MARQUE",
+    "MARKENEINTRAGUNG"
+  ],
+  "MARKA YENİLEME": [
+    "TRADEMARK RENEWAL",
+    "RENOUVELLEMENT DE MARQUE",
+    "MARKENVERLÄNGERUNG"
+  ],
+  "MARKA TESCİLİ — KRAV MAGA Self Defense Academy marka tescili": [
+    "TRADEMARK REGISTRATION — KRAV MAGA Self Defense Academy",
+    "ENREGISTREMENT DE MARQUE — KRAV MAGA Self Defense Academy",
+    "MARKENEINTRAGUNG — KRAV MAGA Self Defense Academy"
+  ],
+  "KRAV MAGA Self Defense Academy marka tescili": [
+    "KRAV MAGA Self Defense Academy trademark registration",
+    "Enregistrement de la marque KRAV MAGA Self Defense Academy",
+    "Markeneintragung KRAV MAGA Self Defense Academy"
+  ],
+  "MARKA YENİLEME — KRAV MAGA marka yenileme belgesi": [
+    "TRADEMARK RENEWAL — KRAV MAGA renewal certificate",
+    "RENOUVELLEMENT DE MARQUE — certificat KRAV MAGA",
+    "MARKENVERLÄNGERUNG — KRAV MAGA Urkunde"
+  ],
+  "KRAV MAGA marka yenileme belgesi": [
+    "KRAV MAGA trademark renewal certificate",
+    "Certificat de renouvellement de la marque KRAV MAGA",
+    "Urkunde zur Verlängerung der Marke KRAV MAGA"
+  ],
+  "KRAV MAGA GLOBAL — EĞİTMEN DİPLOMASI": [
+    "KRAV MAGA GLOBAL — INSTRUCTOR DIPLOMA",
+    "KRAV MAGA GLOBAL — DIPLÔME D’INSTRUCTEUR",
+    "KRAV MAGA GLOBAL — TRAINERDIPLOM"
+  ],
+  "EĞİTMEN DİPLOMASI": [
+    "INSTRUCTOR DIPLOMA",
+    "DIPLÔME D’INSTRUCTEUR",
+    "TRAINERDIPLOM"
+  ],
+  "TAEKWONDO — DİPLOMA": [
+    "TAEKWONDO — DIPLOMA",
+    "TAEKWONDO — DIPLÔME",
+    "TAEKWONDO — DIPLOM"
+  ],
+  "DİPLOMA": [
+    "DIPLOMA",
+    "DIPLÔME",
+    "DIPLOM"
+  ],
+  "Eğitim • Deneyim • Sürekli Gelişim": [
+    "Training • Experience • Continuous Development",
+    "Formation • Expérience • Développement continu",
+    "Ausbildung • Erfahrung • Kontinuierliche Entwicklung"
+  ],
+  "Krav Maga Türk, eğitim çalışmalarında teknik gelişim, mesleki deneyim ve şeffaflığı temel prensipler arasında görmektedir.": [
+    "Krav Maga Türk considers technical development, professional experience and transparency to be core principles of its training.",
+    "Krav Maga Türk considère le développement technique, l’expérience professionnelle et la transparence comme des principes fondamentaux de sa formation.",
+    "Krav Maga Türk betrachtet technische Entwicklung, Berufserfahrung und Transparenz als grundlegende Prinzipien seiner Ausbildung."
   ]
 };
