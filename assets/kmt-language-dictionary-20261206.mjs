@@ -1528,5 +1528,220 @@ export default {
     "Krav Maga Türk: past to present",
     "Krav Maga Türk : du passé à aujourd’hui",
     "Krav Maga Türk: von damals bis heute"
+  ],
+  "Eğitmen ve": [
+    "Instructor and",
+    "Instructeur et",
+    "Trainer- und"
+  ],
+  "Seviye Sorgulama": [
+    "Level lookup",
+    "recherche de niveau",
+    "Niveauabfrage"
+  ],
+  "Krav Maga Türk Akademi kayıtlarında eğitmen, asistan, temsilci ve uzman bilgilerini sorgulayabilirsiniz.": [
+    "Search Krav Maga Türk Academy records for instructors, assistants, representatives and experts.",
+    "Consultez les registres de l’académie Krav Maga Türk pour rechercher des instructeurs, assistants, représentants et experts.",
+    "Suchen Sie im Register der Krav Maga Türk Akademie nach Trainern, Assistenten, Vertretern und Experten."
+  ],
+  "Kategori": [
+    "Category",
+    "Catégorie",
+    "Kategorie"
+  ],
+  "Tüm Kategoriler": [
+    "All categories",
+    "Toutes les catégories",
+    "Alle Kategorien"
+  ],
+  "Asistan": [
+    "Assistant",
+    "Assistant",
+    "Assistent"
+  ],
+  "Temsilci": [
+    "Representative",
+    "Représentant",
+    "Vertreter"
+  ],
+  "Durum": [
+    "Status",
+    "Statut",
+    "Status"
+  ],
+  "Tüm Durumlar": [
+    "All statuses",
+    "Tous les statuts",
+    "Alle Status"
+  ],
+  "Faal": [
+    "Active",
+    "Actif",
+    "Aktiv"
+  ],
+  "Faal Olmayan": [
+    "Inactive",
+    "Inactif",
+    "Inaktiv"
+  ],
+  "● Faal": [
+    "● Active",
+    "● Actif",
+    "● Aktiv"
+  ],
+  "● Faal Olmayan": [
+    "● Inactive",
+    "● Inactif",
+    "● Inaktiv"
+  ],
+  "Ad Soyad": [
+    "Full name",
+    "Nom complet",
+    "Vor- und Nachname"
+  ],
+  "Ad soyad ile arayın": [
+    "Search by full name",
+    "Rechercher par nom complet",
+    "Nach Vor- und Nachnamen suchen"
+  ],
+  "Kategori veya durum seçerek eğitmenleri listeleyebilir ya da ad soyad ile arama yapabilirsiniz.": [
+    "Select a category or status to list instructors, or search by name.",
+    "Sélectionnez une catégorie ou un statut pour afficher les instructeurs, ou recherchez par nom.",
+    "Wählen Sie eine Kategorie oder einen Status, um Trainer aufzulisten, oder suchen Sie nach Namen."
+  ],
+  "SORGULA": [
+    "SEARCH",
+    "RECHERCHER",
+    "SUCHEN"
+  ],
+  "KVKK / Aydınlatma Metni": [
+    "Privacy notice",
+    "Notice de confidentialité",
+    "Datenschutzhinweis"
+  ],
+  "Bu sorgulama ekranında yer alan ad, soyad, kayıt bilgisi ve seviye bilgileri; doğrulama, şeffaflık ve belge teyidi amacıyla işlenmekte ve gösterilmektedir. Kayıt numarası bu ekranda yayınlanmaz. Kategori ve durum listelerinde mevcut kamuya açık eğitmen doğrulama kartları; varsa web profil görseli, seviye, lokasyon, akademiye giriş ve çıkış tarihleri ile eğitim süresi gösterilir. Veriler yalnızca ilgili doğrulama süreci kapsamında kullanılmaktadır. Bilgilerin güncellenmesi, düzeltilmesi veya silinmesi taleplerinizi": [
+    "Names, registration information and levels shown here are processed and displayed for verification, transparency and document confirmation. Registration numbers are not published here. Public instructor cards in category and status lists show, where available, a web profile image, level, location, academy entry and exit dates, and training duration. Data is used only for the relevant verification process. Requests to update, correct or delete information may be sent through",
+    "Les noms, informations d’inscription et niveaux affichés ici sont traités à des fins de vérification, de transparence et de confirmation des documents. Les numéros d’inscription ne sont pas publiés sur cet écran. Les fiches publiques des instructeurs affichent, le cas échéant, une photo de profil, le niveau, le lieu, les dates d’entrée et de sortie de l’académie ainsi que la durée de formation. Les données sont utilisées uniquement pour la vérification concernée. Les demandes de mise à jour, de rectification ou de suppression peuvent être envoyées via",
+    "Namen, Registrierungs- und Niveauangaben werden hier zur Überprüfung, Transparenz und Dokumentenbestätigung verarbeitet und angezeigt. Registrierungsnummern werden hier nicht veröffentlicht. Öffentliche Trainerkarten zeigen gegebenenfalls Profilbild, Niveau, Standort, Ein- und Austrittsdaten sowie Ausbildungsdauer. Die Daten werden nur für die jeweilige Überprüfung verwendet. Anträge auf Aktualisierung, Berichtigung oder Löschung können über"
+  ],
+  "Krav Maga Türk iletişim kanalları": [
+    "Krav Maga Türk’s contact channels",
+    "les canaux de contact de Krav Maga Türk",
+    "die Kontaktkanäle von Krav Maga Türk"
+  ],
+  "üzerinden iletebilirsiniz.": [
+    ".",
+    " .",
+    "gestellt werden."
+  ],
+  "Listelemek için kategori veya durum seçin ya da ad soyad girin.": [
+    "Select a category or status, or enter a name.",
+    "Sélectionnez une catégorie ou un statut, ou saisissez un nom.",
+    "Wählen Sie eine Kategorie oder einen Status oder geben Sie einen Namen ein."
+  ],
+  "Eğitmen listesi hazırlanıyor...": [
+    "Preparing the instructor list...",
+    "Préparation de la liste des instructeurs...",
+    "Trainerliste wird erstellt..."
+  ],
+  "Kayıtlar aranıyor...": [
+    "Searching records...",
+    "Recherche des dossiers...",
+    "Datensätze werden gesucht..."
+  ],
+  "Seçtiğiniz kriterlere uygun kayıt bulunamadı.": [
+    "No records match the selected criteria.",
+    "Aucun résultat ne correspond aux critères sélectionnés.",
+    "Keine Einträge entsprechen den ausgewählten Kriterien."
+  ],
+  "Kayıt sistemine şu anda ulaşılamıyor. Lütfen tekrar deneyin.": [
+    "The records system is currently unavailable. Please try again.",
+    "Le système de dossiers est actuellement indisponible. Veuillez réessayer.",
+    "Das Register ist derzeit nicht erreichbar. Bitte versuchen Sie es erneut."
+  ],
+  "Bilgiler": [
+    "Details",
+    "Détails",
+    "Details"
+  ],
+  "Kapat": [
+    "Close",
+    "Fermer",
+    "Schließen"
+  ],
+  "Kayıt Bilgisi: Doğrulandı": [
+    "Registration: verified",
+    "Inscription : vérifiée",
+    "Registrierung: verifiziert"
+  ],
+  "Seviye": [
+    "Level",
+    "Niveau",
+    "Niveau"
+  ],
+  "Lokasyon": [
+    "Location",
+    "Lieu",
+    "Standort"
+  ],
+  "Akademiye Giriş Tarihi": [
+    "Academy entry date",
+    "Date d’entrée à l’académie",
+    "Eintrittsdatum in die Akademie"
+  ],
+  "Akademiden Çıkış Tarihi": [
+    "Academy exit date",
+    "Date de sortie de l’académie",
+    "Austrittsdatum aus der Akademie"
+  ],
+  "Eğitim Süresi": [
+    "Training duration",
+    "Durée de formation",
+    "Ausbildungsdauer"
+  ],
+  "Devam ediyor": [
+    "Ongoing",
+    "En cours",
+    "Laufend"
+  ],
+  "Kayıtlı değil": [
+    "Not recorded",
+    "Non renseigné",
+    "Nicht erfasst"
+  ],
+  "Başlangıç tarihi kayıtlı değil": [
+    "Start date not recorded",
+    "Date de début non renseignée",
+    "Anfangsdatum nicht erfasst"
+  ],
+  "Çıkış tarihi kayıtlı değil": [
+    "Exit date not recorded",
+    "Date de sortie non renseignée",
+    "Austrittsdatum nicht erfasst"
+  ],
+  "Hesaplanamadı": [
+    "Could not be calculated",
+    "Calcul impossible",
+    "Berechnung nicht möglich"
+  ],
+  "Önceki": [
+    "Previous",
+    "Précédent",
+    "Zurück"
+  ],
+  "Sonraki": [
+    "Next",
+    "Suivant",
+    "Weiter"
+  ],
+  "Web profil görseli": [
+    "Profile image",
+    "Photo de profil",
+    "Profilbild"
+  ],
+  "bulunmuyor": [
+    "not available",
+    "indisponible",
+    "nicht verfügbar"
   ]
 };
