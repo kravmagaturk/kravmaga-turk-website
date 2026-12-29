@@ -4955,9 +4955,9 @@ export default {
     "Telefonisch Termin vereinbaren"
   ],
   "6 Aralık 2026 tarihinde görülen genel işletme puanı. Aşağıdaki kartlar, yorumlarda öne çıkan konuları Türkçe özetler. Kartlarda doğrudan alıntılara veya tek tek yorumların yıldız puanlarına yer verilmez.": [
-    "Overall business rating observed on 6 December 2026. The cards below summarise recurring review themes in Turkish; they do not reproduce direct quotations or individual star ratings.",
-    "Note globale de l’établissement constatée le 6 décembre 2026. Les cartes ci-dessous résument en turc les thèmes récurrents des avis, sans citations directes ni notes individuelles.",
-    "Am 6. Dezember 2026 beobachtete Gesamtbewertung. Die folgenden Karten fassen wiederkehrende Themen der Rezensionen auf Türkisch zusammen; sie enthalten keine direkten Zitate oder individuellen Sternebewertungen."
+    "Overall business rating observed on 6 December 2026. The cards below summarise recurring review themes; they do not reproduce direct quotations or individual star ratings.",
+    "Note globale de l’établissement constatée le 6 décembre 2026. Les cartes ci-dessous résument les thèmes récurrents des avis, sans citations directes ni notes individuelles.",
+    "Am 6. Dezember 2026 beobachtete Gesamtbewertung. Die folgenden Karten fassen wiederkehrende Themen der Rezensionen zusammen; sie enthalten keine direkten Zitate oder individuellen Sternebewertungen."
   ],
   "Akademiden yazılar": [
     "Articles from the academy",
@@ -5405,8 +5405,8 @@ export default {
     "TECHNIKTRAINING • 27 NOVEMBER 2026"
   ],
   "1 yazı": [
-    "1 articles",
-    "1 articles",
+    "1 article",
+    "1 article",
     "1 Artikel"
   ],
   "KOLLUK VE ÖZEL GÜVENLİK • 21 KASIM 2026": [
@@ -5443,5 +5443,10 @@ export default {
     "WORLD NEWS • 4 OCTOBER 2026",
     "ACTUALITÉS DU MONDE • 4 OCTOBRE 2026",
     "WELTWEIT • 4 OKTOBER 2026"
+  ],
+  "Grup eğitimleri • Özel ders • Kids (6–8) • Junior (9–12)": [
+    "Group classes • Private lessons • Kids (6–8) • Junior (9–12)",
+    "Cours collectifs • Cours privés • Kids (6–8 ans) • Junior (9–12 ans)",
+    "Gruppenkurse • Einzelunterricht • Kids (6–8) • Junior (9–12)"
   ]
 };
