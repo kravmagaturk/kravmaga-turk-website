@@ -5593,5 +5593,40 @@ export default {
     "Ask about training",
     "Renseignements sur la formation",
     "Trainingsinformationen anfragen"
+  ],
+  "2027 Seminer Takvimi": [
+    "2027 Seminar Calendar",
+    "Calendrier des séminaires 2027",
+    "Seminarkalender 2027"
+  ],
+  "Krav Maga Türk seminer tarihleri ve programları kesinleştikçe burada yayınlanacaktır.": [
+    "Krav Maga Türk seminar dates and programmes will be published here once confirmed.",
+    "Les dates et programmes des séminaires de Krav Maga Türk seront publiés ici après confirmation.",
+    "Die Termine und Programme der Krav Maga Türk Seminare werden hier nach ihrer Bestätigung veröffentlicht."
+  ],
+  "İstanbul": [
+    "Istanbul",
+    "Istanbul",
+    "Istanbul"
+  ],
+  "İzmir": [
+    "Izmir",
+    "Izmir",
+    "Izmir"
+  ],
+  "Ankara": [
+    "Ankara",
+    "Ankara",
+    "Ankara"
+  ],
+  "Tarih ve yer bilgileri daha sonra açıklanacaktır.": [
+    "Dates and venue details will be announced later.",
+    "Les dates et lieux seront communiqués ultérieurement.",
+    "Termine und Veranstaltungsorte werden später bekannt gegeben."
+  ],
+  "Planlama aşamasında": [
+    "In planning",
+    "En préparation",
+    "In Planung"
   ]
 };
