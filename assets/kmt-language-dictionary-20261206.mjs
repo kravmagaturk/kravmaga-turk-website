@@ -1968,5 +1968,285 @@ export default {
     "Krav Maga Türk media archive",
     "Archives médias Krav Maga Türk",
     "Krav Maga Türk Medienarchiv"
+  ],
+  "KURUMSAL": [
+    "CORPORATE",
+    "ENTREPRISES",
+    "UNTERNEHMEN"
+  ],
+  "REFERANSLAR": [
+    "REFERENCES",
+    "RÉFÉRENCES",
+    "REFERENZEN"
+  ],
+  "Kurumsal deneyim": [
+    "Corporate experience",
+    "Expérience auprès des organisations",
+    "Erfahrung mit Organisationen"
+  ],
+  "Kurumsal Deneyim": [
+    "Corporate experience",
+    "Expérience auprès des organisations",
+    "Erfahrung mit Organisationen"
+  ],
+  "Eğitim ve güvenlik danışmanlığı çalışmalarımızdan seçmeler.": [
+    "Selected training and security consulting work.",
+    "Sélection de nos activités de formation et de conseil en sécurité.",
+    "Ausgewählte Arbeiten in Ausbildung und Sicherheitsberatung."
+  ],
+  "Kurumları İncele": [
+    "Explore organisations",
+    "Découvrir les organisations",
+    "Organisationen ansehen"
+  ],
+  "ÇALIŞMA ALANLARI": [
+    "AREAS OF WORK",
+    "DOMAINES D’ACTIVITÉ",
+    "TÄTIGKEITSBEREICHE"
+  ],
+  "Farklı sektör ve kurumlarla gerçekleştirilen eğitim, danışmanlık ve güvenlik çalışmaları.": [
+    "Training, consulting and security work with organisations across different sectors.",
+    "Activités de formation, de conseil et de sécurité réalisées avec des organisations de différents secteurs.",
+    "Ausbildungs-, Beratungs- und Sicherheitsarbeit mit Organisationen aus verschiedenen Branchen."
+  ],
+  "Kurumsal Eğitim": [
+    "Corporate training",
+    "Formation en entreprise",
+    "Unternehmensschulungen"
+  ],
+  "Şirket çalışanlarına yönelik Krav Maga ve kişisel güvenlik eğitimleri.": [
+    "Krav Maga and personal safety training for company employees.",
+    "Formations en Krav Maga et sécurité personnelle pour les salariés.",
+    "Krav-Maga- und persönliche Sicherheitstrainings für Mitarbeitende."
+  ],
+  "Kurumsal güvenlik alanındaki danışmanlık ve saha çalışmaları.": [
+    "Consulting and field work in corporate security.",
+    "Conseil et travail de terrain en sécurité des organisations.",
+    "Beratung und praktische Arbeit im Bereich Unternehmenssicherheit."
+  ],
+  "Yakın koruma alanındaki eğitim ve güvenlik çalışmaları.": [
+    "Training and security work in close protection.",
+    "Formation et activités de sécurité en protection rapprochée.",
+    "Ausbildung und Sicherheitsarbeit im Personenschutz."
+  ],
+  "Kişisel Savunma": [
+    "Self-defence",
+    "Autodéfense",
+    "Selbstverteidigung"
+  ],
+  "Kurum ve çalışan gruplarına yönelik uygulamalı eğitimler.": [
+    "Practical training for organisations and employee groups.",
+    "Formations pratiques pour les organisations et les groupes de salariés.",
+    "Praktische Schulungen für Organisationen und Beschäftigtengruppen."
+  ],
+  "Kurumlar ve Organizasyonlar": [
+    "Organisations",
+    "Organisations",
+    "Organisationen"
+  ],
+  "SEÇİLMİŞ ÇALIŞMALAR": [
+    "SELECTED WORK",
+    "SÉLECTION DE TRAVAUX",
+    "AUSGEWÄHLTE ARBEITEN"
+  ],
+  "Arşivimizde yer alan çalışmalar, okunabilirliği artırmak amacıyla alanlarına göre gruplandırılmıştır.": [
+    "Work in our archive is grouped by field for easier reading.",
+    "Les travaux de nos archives sont regroupés par domaine pour faciliter la lecture.",
+    "Die Arbeiten in unserem Archiv sind zur besseren Übersicht nach Bereichen gruppiert."
+  ],
+  "Kamu & Diplomatik": [
+    "Public sector & diplomacy",
+    "Secteur public et diplomatie",
+    "Öffentlicher Sektor und Diplomatie"
+  ],
+  "KAMU & DİPLOMATİK": [
+    "PUBLIC SECTOR & DIPLOMACY",
+    "SECTEUR PUBLIC ET DIPLOMATIE",
+    "ÖFFENTLICHER SEKTOR UND DIPLOMATIE"
+  ],
+  "Emniyet Genel Müdürlüğü": [
+    "Directorate General of Security",
+    "Direction générale de la sécurité",
+    "Generaldirektion für Sicherheit"
+  ],
+  "Dışişleri / NATO Zirvesi": [
+    "Foreign Affairs / NATO Summit",
+    "Affaires étrangères / Sommet de l’OTAN",
+    "Außenministerium / NATO-Gipfel"
+  ],
+  "Kurumsal": [
+    "Corporate",
+    "Entreprises",
+    "Unternehmen"
+  ],
+  "▶ İzle": [
+    "▶ Watch",
+    "▶ Voir",
+    "▶ Ansehen"
+  ],
+  "Türkiye Bankalar Birliği": [
+    "Banks Association of Türkiye",
+    "Association des banques de Turquie",
+    "Bankenverband der Türkei"
+  ],
+  "Basın & Güvenlik": [
+    "Press & security",
+    "Presse et sécurité",
+    "Presse und Sicherheit"
+  ],
+  "BASIN & GÜVENLİK": [
+    "PRESS & SECURITY",
+    "PRESSE ET SÉCURITÉ",
+    "PRESSE UND SICHERHEIT"
+  ],
+  "European Security Academy • Polonya / Türkiye Temsilciliği": [
+    "European Security Academy • Poland / Türkiye representation",
+    "European Security Academy • représentation Pologne / Turquie",
+    "European Security Academy • Vertretung Polen / Türkei"
+  ],
+  "Eğitim, Sağlık & Spor": [
+    "Education, health & sport",
+    "Formation, santé et sport",
+    "Bildung, Gesundheit und Sport"
+  ],
+  "EĞİTİM · SAĞLIK · SPOR": [
+    "EDUCATION · HEALTH · SPORT",
+    "FORMATION · SANTÉ · SPORT",
+    "BILDUNG · GESUNDHEIT · SPORT"
+  ],
+  "Çapa Tıp Fakültesi": [
+    "Çapa Faculty of Medicine",
+    "Faculté de médecine de Çapa",
+    "Medizinische Fakultät Çapa"
+  ],
+  "MEF Okulları": [
+    "MEF Schools",
+    "Écoles MEF",
+    "MEF-Schulen"
+  ],
+  "Demirören • Krav Maga Combat Eğitimi": [
+    "Demirören • Krav Maga combat training",
+    "Demirören • Formation Krav Maga combat",
+    "Demirören • Krav-Maga-Kampftraining"
+  ],
+  "Başkent Üniversitesi İstanbul Hastanesi": [
+    "Başkent University Istanbul Hospital",
+    "Hôpital universitaire Başkent d’Istanbul",
+    "Başkent-Universitätskrankenhaus Istanbul"
+  ],
+  "Güven Hastanesi • Ankara": [
+    "Güven Hospital • Ankara",
+    "Hôpital Güven • Ankara",
+    "Güven-Krankenhaus • Ankara"
+  ],
+  "Zatay Sağlık": [
+    "Zatay Health",
+    "Zatay Santé",
+    "Zatay Gesundheit"
+  ],
+  "Güvenlik Projelendirme ve Kurumsal Çalışmalar": [
+    "Security planning and corporate work",
+    "Projets de sécurité et activités institutionnelles",
+    "Sicherheitsplanung und Arbeit mit Organisationen"
+  ],
+  "KURUMSAL GÜVENLİK": [
+    "CORPORATE SECURITY",
+    "SÉCURITÉ DES ORGANISATIONS",
+    "UNTERNEHMENSSICHERHEIT"
+  ],
+  "Kayıtlı referans arşivimizde yer alan güvenlik, yakın koruma ve kurumsal saha çalışmalarından seçmeler.": [
+    "Selected security, close-protection and corporate field work from our reference archive.",
+    "Sélection d’activités de sécurité, de protection rapprochée et de terrain issues de nos archives de références.",
+    "Ausgewählte Sicherheits-, Personenschutz- und Feldeinsätze aus unserem Referenzarchiv."
+  ],
+  "Zorlu Holding • Güvenlik Projelendirme": [
+    "Zorlu Holding • Security planning",
+    "Zorlu Holding • Projet de sécurité",
+    "Zorlu Holding • Sicherheitsplanung"
+  ],
+  "Geçmiş Çalışmalardan Seçmeler": [
+    "Selected past work",
+    "Sélection de travaux antérieurs",
+    "Ausgewählte frühere Arbeiten"
+  ],
+  "Kurumsal çalışma geçmişinden tarih bilgisi bulunan bazı kayıtlar.": [
+    "Dated records selected from our history of corporate work.",
+    "Quelques archives datées de nos activités auprès des organisations.",
+    "Ausgewählte datierte Einträge aus unserer Arbeit mit Organisationen."
+  ],
+  "Saha müdürlüğü.": [
+    "Field management.",
+    "Direction de terrain.",
+    "Einsatzleitung."
+  ],
+  "Güvenlik danışmanlığı.": [
+    "Security consulting.",
+    "Conseil en sécurité.",
+    "Sicherheitsberatung."
+  ],
+  "Denetim müdürlüğü.": [
+    "Inspection management.",
+    "Direction du contrôle.",
+    "Kontrollleitung."
+  ],
+  "Operasyon yönetimi.": [
+    "Operations management.",
+    "Gestion des opérations.",
+    "Einsatzmanagement."
+  ],
+  "Koruma hizmetleri.": [
+    "Protection services.",
+    "Services de protection.",
+    "Schutzdienste."
+  ],
+  "Altın Fuarı.": [
+    "Gold fair.",
+    "Salon de l’or.",
+    "Goldmesse."
+  ],
+  "Güvenlik ve eğitim.": [
+    "Security and training.",
+    "Sécurité et formation.",
+    "Sicherheit und Ausbildung."
+  ],
+  "Deneyim ve Kurumsal Çalışmalar": [
+    "Experience and corporate work",
+    "Expérience et activités institutionnelles",
+    "Erfahrung und Arbeit mit Organisationen"
+  ],
+  "Krav Maga Türk; bireysel eğitimlerin yanında, farklı sektörlerdeki kurum ve çalışan gruplarıyla kişisel güvenlik, Krav Maga ve güvenlik alanlarında çalışmalar gerçekleştirmiştir.": [
+    "Alongside individual training, Krav Maga Türk has worked with organisations and employee groups in different sectors on personal safety, Krav Maga and security.",
+    "Outre les formations individuelles, Krav Maga Türk a travaillé avec des organisations et des groupes de salariés de différents secteurs dans les domaines de la sécurité personnelle, du Krav Maga et de la sécurité.",
+    "Neben Einzeltraining hat Krav Maga Türk mit Organisationen und Beschäftigtengruppen verschiedener Branchen in den Bereichen persönliche Sicherheit, Krav Maga und Sicherheit gearbeitet."
+  ],
+  "Bu sayfa geçmiş dönemlerde gerçekleştirilen çalışmaların kurumsal arşivini sunmaktadır.": [
+    "This page presents an organisational archive of work carried out in past periods.",
+    "Cette page présente les archives institutionnelles des activités réalisées par le passé.",
+    "Diese Seite zeigt ein Archiv früherer Arbeiten mit Organisationen."
+  ],
+  "Uluslararası eğitim arşivi": [
+    "International training archive",
+    "Archives de formation internationale",
+    "Internationales Ausbildungsarchiv"
+  ],
+  "ESA Polonya · 2020–2022": [
+    "ESA Poland · 2020–2022",
+    "ESA Pologne · 2020–2022",
+    "ESA Polen · 2020–2022"
+  ],
+  "1996–1998 · Kişisel deneyim": [
+    "1996–1998 · Personal experience",
+    "1996–1998 · Expérience personnelle",
+    "1996–1998 · Persönliche Erfahrung"
+  ],
+  "Bülent Çetin, 1996–1998 yılları arasında Sabancı ailesinin yakın koruma görevlisi olarak çalıştı.": [
+    "Bülent Çetin worked in close protection for the Sabancı family from 1996 to 1998.",
+    "Bülent Çetin a assuré la protection rapprochée de la famille Sabancı de 1996 à 1998.",
+    "Bülent Çetin war von 1996 bis 1998 im Personenschutz der Familie Sabancı tätig."
+  ],
+  "Özgeçmiş": [
+    "Biography",
+    "Biographie",
+    "Werdegang"
   ]
 };
