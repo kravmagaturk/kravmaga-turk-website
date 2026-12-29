@@ -461,7 +461,7 @@ export default {
   ],
   "Ders Verdiğimiz Noktalar": [
     "Training locations",
-    "Lieux de formation",
+    "Lieux de cours",
     "Trainingsorte"
   ],
   "Dünden Bugüne Krav Maga Türk Ailesinin Hikâyesi": [
@@ -2448,5 +2448,410 @@ export default {
     "New-term private training",
     "Formation privée de la nouvelle période",
     "Privattraining im neuen Zeitraum"
+  ],
+  "GRUP EĞİTİMLERİ": [
+    "GROUP TRAINING",
+    "COURS COLLECTIFS",
+    "GRUPPENTRAINING"
+  ],
+  "Genel dersler": [
+    "General classes",
+    "Cours généraux",
+    "Allgemeine Kurse"
+  ],
+  "Eşli çalışmalar, koordinasyon ve kontrollü uygulamalar.": [
+    "Partner exercises, coordination and controlled practice.",
+    "Exercices en binôme, coordination et pratique contrôlée.",
+    "Partnerübungen, Koordination und kontrolliertes Training."
+  ],
+  "Seanslar": [
+    "Sessions",
+    "Séances",
+    "Trainingseinheiten"
+  ],
+  "Ücretler": [
+    "Prices",
+    "Tarifs",
+    "Preise"
+  ],
+  "Yeni Dönem Eğitim Bilgilendirmesi": [
+    "New-term training information",
+    "Informations sur les cours de la nouvelle période",
+    "Informationen zum Training im neuen Zeitraum"
+  ],
+  "1 Ocak 2027 itibarıyla öncelikli eğitim modelimiz bire bir özel derslerdir. Kadıköy Göztepe’deki grup seanslarının gün ve saat bilgileri için iletişime geçebilirsiniz.": [
+    "From 1 January 2027, our primary training format is one-to-one private lessons. Contact us for the days and times of group sessions in Göztepe, Kadıköy.",
+    "À partir du 1er janvier 2027, notre formule principale est le cours particulier individuel. Contactez-nous pour connaître les jours et horaires des séances collectives à Göztepe, Kadıköy.",
+    "Ab dem 1. Januar 2027 liegt unser Schwerpunkt auf individuellem Einzelunterricht. Für Tage und Zeiten der Gruppeneinheiten in Göztepe, Kadıköy, kontaktieren Sie uns bitte."
+  ],
+  "Krav Maga Nedir?": [
+    "What is Krav Maga?",
+    "Qu’est-ce que le Krav Maga ?",
+    "Was ist Krav Maga?"
+  ],
+  "Krav Maga, gerçek yaşamda karşılaşılabilecek tehditlere karşı kişisel güvenlik ve savunma becerileri geliştirmeyi amaçlayan pratik bir sistemdir.": [
+    "Krav Maga is a practical system designed to develop personal safety and self-defence skills for threats that may arise in real life.",
+    "Le Krav Maga est un système pratique destiné à développer les compétences de sécurité personnelle et d’autodéfense face aux menaces susceptibles de survenir dans la vie réelle.",
+    "Krav Maga ist ein praxisorientiertes System zur Entwicklung persönlicher Sicherheits- und Selbstverteidigungsfähigkeiten für mögliche Bedrohungen im Alltag."
+  ],
+  "Eğitim yalnızca teknik çalışmaya değil; çevresel farkındalık, tehlikeyi erken fark etme, mümkün olduğunda çatışmadan kaçınma ve gerektiğinde baskı altında doğru tepki verebilme becerilerine de odaklanır.": [
+    "Training covers more than technique: it also develops environmental awareness, early recognition of danger, avoiding conflict when possible and responding appropriately under pressure when necessary.",
+    "La formation ne se limite pas aux techniques : elle développe aussi la vigilance, la détection précoce du danger, l’évitement du conflit lorsque c’est possible et une réaction adaptée sous pression si nécessaire.",
+    "Das Training umfasst neben Techniken auch Umfeldwahrnehmung, frühzeitiges Erkennen von Gefahren, Konfliktvermeidung, wo möglich, und angemessene Reaktionen unter Druck."
+  ],
+  "Sabit hareket kalıplarını ezberlemek yerine doğal reflekslerin geliştirilmesi ve farklı koşullara uyum sağlayabilmek eğitimin önemli parçalarındandır.": [
+    "Developing natural reflexes and adapting to different conditions are important parts of training, rather than memorising fixed movement patterns.",
+    "Le développement des réflexes naturels et l’adaptation à différentes situations sont essentiels, plutôt que la mémorisation de mouvements figés.",
+    "Die Entwicklung natürlicher Reflexe und die Anpassung an unterschiedliche Bedingungen sind wichtige Trainingsbestandteile, statt feste Bewegungsmuster auswendig zu lernen."
+  ],
+  "Temel Yaklaşım": [
+    "Core approach",
+    "Approche fondamentale",
+    "Grundansatz"
+  ],
+  "Fark et": [
+    "Notice",
+    "Observer",
+    "Wahrnehmen"
+  ],
+  "Çevreni ve olası riski erken değerlendir.": [
+    "Assess your surroundings and potential risks early.",
+    "Évaluez rapidement votre environnement et les risques possibles.",
+    "Beurteilen Sie Ihre Umgebung und mögliche Risiken frühzeitig."
+  ],
+  "Kaçın": [
+    "Avoid",
+    "Éviter",
+    "Vermeiden"
+  ],
+  "Mümkün olduğunda çatışmaya girmeden uzaklaş.": [
+    "When possible, leave without entering a confrontation.",
+    "Lorsque c’est possible, éloignez-vous sans entrer en confrontation.",
+    "Entfernen Sie sich nach Möglichkeit, ohne in eine Konfrontation zu geraten."
+  ],
+  "Koru": [
+    "Protect",
+    "Protéger",
+    "Schützen"
+  ],
+  "Kaçınmanın mümkün olmadığı durumda kendini koruyacak doğru tepkiyi geliştir.": [
+    "Develop an appropriate protective response when avoidance is not possible.",
+    "Développez une réaction adaptée pour vous protéger lorsque l’évitement est impossible.",
+    "Entwickeln Sie eine angemessene Schutzreaktion, wenn Ausweichen nicht möglich ist."
+  ],
+  "Uyum sağla": [
+    "Adapt",
+    "S’adapter",
+    "Anpassen"
+  ],
+  "Değişen koşulları değerlendirerek hareket edebilme alışkanlığı kazan.": [
+    "Practise assessing and responding to changing conditions.",
+    "Apprenez à évaluer les changements de situation et à y réagir.",
+    "Üben Sie, veränderte Bedingungen zu beurteilen und darauf zu reagieren."
+  ],
+  "Grup Eğitimleri Programı": [
+    "Group training programme",
+    "Programme des cours collectifs",
+    "Gruppentrainingsprogramm"
+  ],
+  "Ders Programı": [
+    "Class programme",
+    "Programme des cours",
+    "Kursprogramm"
+  ],
+  "Yeni Başlayanlar": [
+    "Beginners",
+    "Débutants",
+    "Anfänger"
+  ],
+  "Grup": [
+    "Group",
+    "Groupe",
+    "Gruppe"
+  ],
+  "Yeni başlayan grup": [
+    "Beginner group",
+    "Groupe débutant",
+    "Anfängergruppe"
+  ],
+  "Kontenjan": [
+    "Capacity",
+    "Places",
+    "Plätze"
+  ],
+  "6 kişi": [
+    "6 people",
+    "6 personnes",
+    "6 Personen"
+  ],
+  "Gün / Saat": [
+    "Day / time",
+    "Jour / heure",
+    "Tag / Uhrzeit"
+  ],
+  "Randevu ile bilgi alın": [
+    "Ask by appointment",
+    "Renseignez-vous sur rendez-vous",
+    "Informationen nach Vereinbarung"
+  ],
+  "Başlangıç Tarihi": [
+    "Start date",
+    "Date de début",
+    "Startdatum"
+  ],
+  "İletişim ile teyit edilir": [
+    "Confirmed upon enquiry",
+    "Confirmée après prise de contact",
+    "Wird bei Kontaktaufnahme bestätigt"
+  ],
+  "İlk kez katılacak öğrenciler için başlangıç eğitimi.": [
+    "Introductory training for first-time participants.",
+    "Formation d’initiation pour les nouveaux participants.",
+    "Einführungstraining für erstmalige Teilnehmende."
+  ],
+  "Seviye Eğitimleri": [
+    "Level training",
+    "Formation par niveau",
+    "Stufentraining"
+  ],
+  "Seviyeler": [
+    "Levels",
+    "Niveaux",
+    "Stufen"
+  ],
+  "Devam eden süreç": [
+    "Ongoing",
+    "En cours",
+    "Laufend"
+  ],
+  "Practitioner seviye eğitimlerine devam eden öğrenciler için grup programı.": [
+    "A group programme for students continuing Practitioner-level training.",
+    "Un programme collectif pour les élèves poursuivant leur formation de niveau Practitioner.",
+    "Ein Gruppenprogramm für Teilnehmende, die das Practitioner-Stufentraining fortsetzen."
+  ],
+  "Grup Eğitimleri Fiyatları": [
+    "Group training prices",
+    "Tarifs des cours collectifs",
+    "Preise für Gruppentraining"
+  ],
+  "Ücret Bilgisi": [
+    "Price information",
+    "Informations tarifaires",
+    "Preisinformationen"
+  ],
+  "Fiyatlar için bilgi alın": [
+    "Enquire about prices",
+    "Renseignez-vous sur les tarifs",
+    "Preise auf Anfrage"
+  ],
+  "Eğitim ücretleri, ders günleri ve kayıt bilgileri için bizimle iletişime geçin.": [
+    "Contact us for training fees, class days and registration information.",
+    "Contactez-nous pour connaître les tarifs, les jours de cours et les modalités d’inscription.",
+    "Kontaktieren Sie uns für Trainingsgebühren, Kurstage und Anmeldeinformationen."
+  ],
+  "WhatsApp ile Bilgi Alın": [
+    "Enquire via WhatsApp",
+    "Se renseigner par WhatsApp",
+    "Informationen über WhatsApp"
+  ],
+  "Ders Bilgisi Alın": [
+    "Ask about lessons",
+    "Renseignements sur les cours",
+    "Unterrichtsinformationen anfragen"
+  ],
+  "AKADEMİYİ TANIYIN": [
+    "GET TO KNOW THE ACADEMY",
+    "DÉCOUVRIR L’ACADÉMIE",
+    "DIE AKADEMIE KENNENLERNEN"
+  ],
+  "Ders programı, katılım koşulları ve ücretler hakkında bilgi almak için bizimle iletişime geçebilirsiniz.": [
+    "Contact us for information about the schedule, participation requirements and fees.",
+    "Contactez-nous pour obtenir des informations sur le programme, les conditions de participation et les tarifs.",
+    "Kontaktieren Sie uns für Informationen zu Kursplan, Teilnahmebedingungen und Gebühren."
+  ],
+  "Dersler ücretlidir; güncel ücret bilgisi için iletişime geçin.": [
+    "Lessons are paid; contact us for current prices.",
+    "Les cours sont payants ; contactez-nous pour connaître les tarifs actuels.",
+    "Der Unterricht ist kostenpflichtig; aktuelle Preise erhalten Sie auf Anfrage."
+  ],
+  "Önceden spor deneyimi gerekli değildir.": [
+    "No previous sports experience is required.",
+    "Aucune expérience sportive préalable n’est requise.",
+    "Sportliche Vorerfahrung ist nicht erforderlich."
+  ],
+  "Rahat spor kıyafeti yeterlidir.": [
+    "Comfortable sportswear is sufficient.",
+    "Une tenue de sport confortable suffit.",
+    "Bequeme Sportkleidung genügt."
+  ],
+  "Temiz spor ayakkabısı getiriniz.": [
+    "Please bring clean sports shoes.",
+    "Veuillez apporter des chaussures de sport propres.",
+    "Bitte bringen Sie saubere Sportschuhe mit."
+  ],
+  "Katılım Bilgileri": [
+    "Participation information",
+    "Informations de participation",
+    "Teilnahmeinformationen"
+  ],
+  "Yaş": [
+    "Age",
+    "Âge",
+    "Alter"
+  ],
+  "Yetişkin grup: 18–60 yaş": [
+    "Adult group: ages 18–60",
+    "Groupe adulte : 18–60 ans",
+    "Erwachsenengruppe: 18–60 Jahre"
+  ],
+  "İlk Ders": [
+    "First lesson",
+    "Premier cours",
+    "Erste Stunde"
+  ],
+  "Randevu ile": [
+    "By appointment",
+    "Sur rendez-vous",
+    "Nach Vereinbarung"
+  ],
+  "Yeni başlayan grup: 6 kişi.": [
+    "Beginner group: 6 people.",
+    "Groupe débutant : 6 personnes.",
+    "Anfängergruppe: 6 Personen."
+  ],
+  "Devam": [
+    "Attendance",
+    "Assiduité",
+    "Teilnahme"
+  ],
+  "Devam zorunluluğu bulunmamaktadır.": [
+    "Attendance is not mandatory.",
+    "Il n’y a pas d’obligation de présence.",
+    "Es besteht keine Anwesenheitspflicht."
+  ],
+  "Krav Maga Eğitiminde Neler Çalışılır?": [
+    "What is covered in Krav Maga training?",
+    "Que travaille-t-on en Krav Maga ?",
+    "Was wird im Krav-Maga-Training geübt?"
+  ],
+  "Eğitim İçeriği": [
+    "Training content",
+    "Contenu de la formation",
+    "Trainingsinhalte"
+  ],
+  "Amaç yalnızca hareket öğrenmek değil; farklı koşullarda güvenli ve kontrollü hareket edebilme becerisi geliştirmektir.": [
+    "The aim is not only to learn movements, but also to develop the ability to move safely and with control in different conditions.",
+    "L’objectif est d’apprendre des mouvements et de développer la capacité d’agir de manière sûre et contrôlée dans différentes situations.",
+    "Ziel ist es, Bewegungen zu erlernen und die Fähigkeit zu entwickeln, sich unter unterschiedlichen Bedingungen sicher und kontrolliert zu bewegen."
+  ],
+  "Farkındalık": [
+    "Awareness",
+    "Vigilance",
+    "Wahrnehmung"
+  ],
+  "Çevreyi gözlemleme ve potansiyel riski mümkün olduğunca erken fark etme.": [
+    "Observe the surroundings and recognise potential risks as early as possible.",
+    "Observer son environnement et repérer les risques potentiels aussi tôt que possible.",
+    "Die Umgebung beobachten und mögliche Risiken möglichst früh erkennen."
+  ],
+  "Doğal Refleksler": [
+    "Natural reflexes",
+    "Réflexes naturels",
+    "Natürliche Reflexe"
+  ],
+  "Karmaşık hareketler yerine kişinin doğal tepkilerinden yararlanan temel prensipler.": [
+    "Basic principles that draw on natural responses instead of complex movements.",
+    "Principes fondamentaux fondés sur les réactions naturelles plutôt que sur des mouvements complexes.",
+    "Grundprinzipien, die natürliche Reaktionen statt komplexer Bewegungen nutzen."
+  ],
+  "Mesafe & Hareket": [
+    "Distance & movement",
+    "Distance et mouvement",
+    "Distanz und Bewegung"
+  ],
+  "Güvenli mesafe oluşturma ve çevredeki çıkış seçeneklerini değerlendirme.": [
+    "Create safe distance and assess nearby exit options.",
+    "Créer une distance de sécurité et évaluer les possibilités de sortie.",
+    "Sicheren Abstand schaffen und nahegelegene Ausgänge einschätzen."
+  ],
+  "Temel Savunmalar": [
+    "Basic defences",
+    "Défenses de base",
+    "Grundlegende Abwehr"
+  ],
+  "Günlük hayatta karşılaşılabilecek farklı fiziksel tehditlere karşı temel savunmalar.": [
+    "Basic defences against different physical threats that may occur in daily life.",
+    "Défenses de base face à diverses menaces physiques possibles dans la vie quotidienne.",
+    "Grundlegende Abwehr gegen mögliche körperliche Bedrohungen im Alltag."
+  ],
+  "Stres Altında Karar": [
+    "Decisions under stress",
+    "Décider sous stress",
+    "Entscheiden unter Stress"
+  ],
+  "Kontrollü çalışmalarla baskı altında farkındalık ve karar verme becerisini geliştirme.": [
+    "Develop awareness and decision-making under pressure through controlled practice.",
+    "Développer la vigilance et la prise de décision sous pression grâce à une pratique contrôlée.",
+    "Wahrnehmung und Entscheidungsfähigkeit unter Druck durch kontrolliertes Training entwickeln."
+  ],
+  "Uyum Sağlama": [
+    "Adaptation",
+    "Adaptation",
+    "Anpassung"
+  ],
+  "Tek bir senaryoya bağlı kalmadan değişen koşullara göre hareket edebilme.": [
+    "Respond to changing conditions without relying on a single scenario.",
+    "S’adapter aux situations changeantes sans dépendre d’un seul scénario.",
+    "Auf veränderte Bedingungen reagieren, ohne sich auf ein einziges Szenario zu verlassen."
+  ],
+  "Krav Maga'nın Kökeni": [
+    "Origins of Krav Maga",
+    "Origines du Krav Maga",
+    "Ursprung von Krav Maga"
+  ],
+  "Kısa Tarihçe": [
+    "Brief history",
+    "Bref historique",
+    "Kurze Geschichte"
+  ],
+  "Krav Maga'nın gelişimi Imi Lichtenfeld'in çalışmalarıyla ilişkilidir. Sistem yakın dövüş ve kişisel savunma ihtiyaçları doğrultusunda geliştirilmiş, daha sonraki dönemlerde sivil kullanıma da uyarlanmıştır.": [
+    "The development of Krav Maga is associated with the work of Imi Lichtenfeld. It was developed for close combat and self-defence needs and later adapted for civilian use.",
+    "Le développement du Krav Maga est associé aux travaux d’Imi Lichtenfeld. Le système a été conçu pour le combat rapproché et l’autodéfense, puis adapté à un usage civil.",
+    "Die Entwicklung von Krav Maga ist mit der Arbeit von Imi Lichtenfeld verbunden. Das System wurde für Nahkampf und Selbstverteidigung entwickelt und später auch für zivile Anwendungen angepasst."
+  ],
+  "Günümüzde Krav Maga farklı ülkelerde kişisel savunma, güvenlik, kolluk ve askerî eğitim ihtiyaçlarına göre farklı programlarla uygulanmaktadır.": [
+    "Today, Krav Maga is taught in different countries through programmes adapted to self-defence, security, law enforcement and military training needs.",
+    "Aujourd’hui, le Krav Maga est enseigné dans différents pays selon des programmes adaptés à l’autodéfense, à la sécurité, aux forces de l’ordre et à la formation militaire.",
+    "Heute wird Krav Maga in verschiedenen Ländern in Programmen für Selbstverteidigung, Sicherheit, Strafverfolgung und militärische Ausbildung unterrichtet."
+  ],
+  "İlk Derse Katılın": [
+    "Join your first lesson",
+    "Participer à votre premier cours",
+    "An der ersten Stunde teilnehmen"
+  ],
+  "Akademiyi ve eğitim ortamını görmek için randevu oluşturun.": [
+    "Arrange an appointment to see the academy and training environment.",
+    "Prenez rendez-vous pour découvrir l’académie et son environnement de formation.",
+    "Vereinbaren Sie einen Termin, um die Akademie und das Trainingsumfeld kennenzulernen."
+  ],
+  "İlk kez katılacak öğrenciler başlangıç sınıfından başlar.": [
+    "First-time participants start in the beginner class.",
+    "Les nouveaux participants commencent dans le groupe débutant.",
+    "Neue Teilnehmende beginnen in der Anfängergruppe."
+  ],
+  "WhatsApp ile Ders Bilgisi Alın": [
+    "Ask about lessons via WhatsApp",
+    "Se renseigner sur les cours par WhatsApp",
+    "Unterrichtsinformationen über WhatsApp"
+  ],
+  "Eğitmen ve akademi geçmişi:": [
+    "Instructor and academy background:",
+    "Parcours de l’instructeur et de l’académie :",
+    "Werdegang von Trainer und Akademie:"
+  ],
+  "Salonda eğitmenlerle çalışan yetişkin Krav Maga grubu": [
+    "An adult Krav Maga group training with instructors in the gym",
+    "Un groupe d’adultes pratiquant le Krav Maga avec des instructeurs en salle",
+    "Eine erwachsene Krav-Maga-Gruppe trainiert mit Lehrkräften in der Halle"
   ]
 };
