@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 const path=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";
-if(!["/","/index","/iletisim","/belgeler","/bulent-cetin","/temsilcilik","/legionnaire"].includes(path))return;
+if(!["/","/index","/iletisim","/belgeler","/bulent-cetin","/temsilcilik","/legionnaire","/egitmen-and-seviye-sorgu"].includes(path))return;
 const nav=document.querySelector(".kmt-nav-inner");if(!nav||document.getElementById("kmt-lang"))return;
 const styles=document.createElement("style");
 styles.textContent=".kmt-lang{flex:0 0 auto;display:flex;align-items:center;gap:3px;white-space:nowrap}.kmt-lang button,.kmt-lang select{font:700 11px Arial,sans-serif;color:#ddd;background:#151719;border:1px solid #37393c;border-radius:5px;min-height:30px;padding:4px 6px;cursor:pointer}.kmt-lang button[aria-pressed=true]{border-color:#e81822;color:#fff;background:#a51422}.kmt-lang button:focus-visible,.kmt-lang select:focus-visible{outline:2px solid #e81822;outline-offset:2px}.kmt-lang select{display:none}.kmt-lang-note{margin:0;padding:7px 14px;background:#19191b;color:#ddd;font:12px/1.4 Arial,sans-serif;text-align:right}.kmt-lang-note[hidden]{display:none}@media(min-width:901px) and (max-width:1200px){.kmt-nav-inner{gap:8px!important}.kmt-nav-item>a,.kmt-nav-item>button{padding-left:8px!important;padding-right:8px!important}.kmt-lang button{padding:4px}}@media(max-width:1050px){.kmt-lang button{display:none}.kmt-lang select{display:block}}@media(max-width:900px){.kmt-nav-inner{gap:8px!important}.kmt-lang select{min-height:36px}.kmt-lang{margin-left:0}}@media(max-width:360px){.kmt-nav-inner{gap:5px!important;padding:0 9px!important}.kmt-nav-brand{font-size:12px!important}.kmt-home-dark .kmt-nav-brand::before{width:27px!important;height:27px!important;flex-basis:27px!important}.kmt-nav-mobile{min-width:40px!important;padding:7px!important}.kmt-lang select{padding:3px}}";
@@ -28,7 +28,7 @@ async function choose(lang){
  const rev=++revision;
  if(lang==="tr"){for(const [n,s] of originalText)n.nodeValue=s;for(const [n,k,s] of originalAttrs)n.setAttribute(k,s);document.documentElement.lang="tr";note.hidden=true;controls("tr");active="tr";try{sessionStorage.removeItem("kmt-language")}catch{}return;}
  try{
- const dict=await(dictPromise||(dictPromise=import("/assets/kmt-language-dictionary-20261206.mjs?v=20261229e").then(m=>m.default).catch(e=>{dictPromise=null;throw e})));
+ const dict=await(dictPromise||(dictPromise=import("/assets/kmt-language-dictionary-20261206.mjs?v=20261229f").then(m=>m.default).catch(e=>{dictPromise=null;throw e})));
  if(rev!==revision)return;
  collect();const i=codes.indexOf(lang)-1;
  for(const [n,s] of originalText){const t=dict[normalize(s)]?.[i];n.nodeValue=t===undefined?s:s.match(/^\s*/)[0]+t+s.match(/\s*$/)[0];}
