@@ -5753,5 +5753,15 @@ export default {
     "TECHNICAL TRAINING · 27 DECEMBER 2026",
     "FORMATION TECHNIQUE · 27 DÉCEMBRE 2026",
     "TECHNIKTRAINING · 27. DEZEMBER 2026"
+  ],
+  "GIC — General Instructor Course": [
+    "GIC — General Instructor Course",
+    "GIC — General Instructor Course",
+    "GIC — General Instructor Course"
+  ],
+  "Genel Eğitmenlik Kursu. Tarih, yer ve başvuru koşulları daha sonra açıklanacaktır.": [
+    "General Instructor Course. Dates, venue and application requirements will be announced later.",
+    "Cours général d’instructeur. Les dates, le lieu et les conditions de candidature seront communiqués ultérieurement.",
+    "Allgemeiner Ausbilderlehrgang. Termine, Veranstaltungsort und Bewerbungsbedingungen werden später bekannt gegeben."
   ]
 };
