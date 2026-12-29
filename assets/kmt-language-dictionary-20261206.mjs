@@ -2248,5 +2248,205 @@ export default {
     "Biography",
     "Biographie",
     "Werdegang"
+  ],
+  "KADIKÖY’DE": [
+    "IN KADIKÖY",
+    "À KADIKÖY",
+    "IN KADIKÖY"
+  ],
+  "Kadıköy, Göztepe’de randevulu bire bir Krav Maga eğitimi.": [
+    "One-to-one Krav Maga training by appointment in Göztepe, Kadıköy.",
+    "Cours particuliers de Krav Maga sur rendez-vous à Göztepe, Kadıköy.",
+    "Krav-Maga-Einzeltraining nach Vereinbarung in Göztepe, Kadıköy."
+  ],
+  "Ders Bilgisi Al": [
+    "Ask about lessons",
+    "Renseignements sur les cours",
+    "Informationen zum Unterricht"
+  ],
+  "Konum": [
+    "Location",
+    "Lieu",
+    "Standort"
+  ],
+  "Kadıköy Eğitim Noktaları": [
+    "Training locations in Kadıköy",
+    "Lieux de formation à Kadıköy",
+    "Trainingsorte in Kadıköy"
+  ],
+  "İstanbul’un Anadolu Yakası’nda, Kadıköy’de kişisel savunma eğitimi almak isteyenler için bire bir özel dersler ve seanslar Göztepe’de randevu ile planlanır. Feneryolu merkez ofisimiz pazartesi günleri randevulu danışmanlık görüşmelerine açıktır.": [
+    "For those seeking self-defence training in Kadıköy on Istanbul’s Asian side, private one-to-one lessons and sessions are arranged by appointment in Göztepe. Our Feneryolu head office is open for consultation appointments on Mondays.",
+    "Pour les personnes souhaitant suivre une formation d’autodéfense à Kadıköy, sur la rive asiatique d’Istanbul, des cours particuliers et séances sont organisés sur rendez-vous à Göztepe. Notre bureau central de Feneryolu reçoit sur rendez-vous le lundi pour des consultations.",
+    "Für Interessierte an Selbstverteidigung in Kadıköy auf der asiatischen Seite Istanbuls werden Einzelstunden und Trainingseinheiten nach Vereinbarung in Göztepe geplant. Unser Hauptbüro in Feneryolu ist montags für Beratungstermine nach Vereinbarung geöffnet."
+  ],
+  "Kadıköy Krav Maga Programları": [
+    "Krav Maga programmes in Kadıköy",
+    "Programmes Krav Maga à Kadıköy",
+    "Krav-Maga-Programme in Kadıköy"
+  ],
+  "Grup eğitimlerinin güncel durumu için": [
+    "For the current status of group training,",
+    "Pour connaître la disponibilité actuelle des cours collectifs,",
+    "Zum aktuellen Stand des Gruppentrainings"
+  ],
+  "iletişime geçebilirsiniz": [
+    "please contact us",
+    "contactez-nous",
+    "kontaktieren Sie uns"
+  ],
+  ". Bülent Çetin ve eğitmen kadromuzla bire bir dersler için gün ve saati birlikte belirliyoruz.": [
+    ". We arrange the date and time of one-to-one lessons with Bülent Çetin and our instructors together with you.",
+    ". Nous fixons avec vous le jour et l’heure des cours particuliers avec Bülent Çetin et notre équipe d’instructeurs.",
+    ". Tag und Uhrzeit für Einzelstunden mit Bülent Çetin und unserem Trainerteam vereinbaren wir gemeinsam."
+  ],
+  "Grupların ihtiyaçlarına göre planlanan, randevulu Krav Maga çalışmaları. Bilgi almak için iletişime geçin.": [
+    "Krav Maga sessions by appointment, planned around group needs. Contact us for details.",
+    "Séances de Krav Maga sur rendez-vous, organisées selon les besoins du groupe. Contactez-nous pour en savoir plus.",
+    "Krav-Maga-Einheiten nach Vereinbarung, abgestimmt auf die Bedürfnisse der Gruppe. Kontaktieren Sie uns für Informationen."
+  ],
+  "Kişisel hedefe, kondisyon düzeyine ve ihtiyaçlara göre bire bir çalışma planı.": [
+    "A one-to-one plan tailored to personal goals, fitness and needs.",
+    "Un programme individuel adapté aux objectifs, à la condition physique et aux besoins de chacun.",
+    "Ein individueller Trainingsplan abgestimmt auf Ziele, Fitness und Bedürfnisse."
+  ],
+  "Çocuk Krav Maga": [
+    "Krav Maga for children",
+    "Krav Maga pour enfants",
+    "Krav Maga für Kinder"
+  ],
+  "09–12 yaş grubu için güvenlik, farkındalık ve yaşa uygun savunma eğitimi.": [
+    "Safety, awareness and age-appropriate self-defence training for children aged 9–12.",
+    "Formation à la sécurité, à la vigilance et à l’autodéfense adaptée aux enfants de 9 à 12 ans.",
+    "Sicherheits-, Aufmerksamkeits- und altersgerechtes Selbstverteidigungstraining für Kinder von 9 bis 12 Jahren."
+  ],
+  "Ders Verdiğimiz Noktalar ve Merkez Ofis": [
+    "Training locations and head office",
+    "Lieux de cours et bureau central",
+    "Trainingsorte und Hauptbüro"
+  ],
+  "25 Aralık 2026 sonrasında mevcut salonumuzda ders yapılmayacaktır. Yeni dönem eğitim noktalarımızı ve danışmanlık ofisimizi aşağıda bulabilirsiniz.": [
+    "After 25 December 2026, lessons will no longer be held at our former premises. Our new training locations and consultation office are listed below.",
+    "Après le 25 décembre 2026, les cours ne seront plus dispensés dans notre ancien local. Nos nouveaux lieux de formation et notre bureau de consultation figurent ci-dessous.",
+    "Nach dem 25. Dezember 2026 findet in unseren bisherigen Räumen kein Unterricht mehr statt. Unsere neuen Trainingsorte und das Beratungsbüro finden Sie unten."
+  ],
+  "Göztepe Krav Maga Eğitim Noktası – VE Sports Training Studio": [
+    "Göztepe Krav Maga training location – VE Sports Training Studio",
+    "Lieu de formation Krav Maga de Göztepe – VE Sports Training Studio",
+    "Krav-Maga-Trainingsort Göztepe – VE Sports Training Studio"
+  ],
+  "Özel ders ve seans günleri hakkında bilgi alın.": [
+    "Ask about private lesson and session days.",
+    "Renseignez-vous sur les jours de cours particuliers et de séances.",
+    "Informieren Sie sich über Tage für Einzelstunden und Trainingseinheiten."
+  ],
+  "Eğitim stüdyosunu inceleyin": [
+    "Explore the training studio",
+    "Découvrir le studio de formation",
+    "Trainingsstudio ansehen"
+  ],
+  "Feneryolu Merkez Ofisi": [
+    "Feneryolu head office",
+    "Bureau central de Feneryolu",
+    "Hauptbüro Feneryolu"
+  ],
+  "Pazartesi randevulu danışmanlık; diğer günler ofis ziyarete kapalıdır.": [
+    "Consultations by appointment on Mondays; the office is closed to visitors on other days.",
+    "Consultations sur rendez-vous le lundi ; le bureau est fermé aux visites les autres jours.",
+    "Beratung montags nach Vereinbarung; an anderen Tagen ist das Büro für Besucher geschlossen."
+  ],
+  "Telefon:": [
+    "Phone:",
+    "Téléphone :",
+    "Telefon:"
+  ],
+  "Seans Saatleri ve Fiyatlar": [
+    "Session times and prices",
+    "Horaires et tarifs des séances",
+    "Trainingszeiten und Preise"
+  ],
+  "Ders Noktaları ve Yol Tarifi": [
+    "Training locations and directions",
+    "Lieux de cours et itinéraire",
+    "Trainingsorte und Anfahrt"
+  ],
+  "Tüm Eğitimler": [
+    "All training",
+    "Toutes les formations",
+    "Alle Trainingsangebote"
+  ],
+  "Krav Maga Hakkında Sık Sorulanlar": [
+    "Frequently asked questions about Krav Maga",
+    "Questions fréquentes sur le Krav Maga",
+    "Häufige Fragen zu Krav Maga"
+  ],
+  "Başlangıç seviyesinde Krav Maga eğitimi alınabilir mi?": [
+    "Can beginners take Krav Maga classes?",
+    "Peut-on pratiquer le Krav Maga en tant que débutant ?",
+    "Können Anfänger Krav Maga trainieren?"
+  ],
+  "Evet. Başlangıç seviyesinden itibaren genel seans ve bire bir özel ders seçenekleri sunulur.": [
+    "Yes. General sessions and one-to-one private lessons are offered from beginner level.",
+    "Oui. Des séances collectives et des cours particuliers sont proposés dès le niveau débutant.",
+    "Ja. Allgemeine Trainingseinheiten und Einzelunterricht werden ab Anfängerniveau angeboten."
+  ],
+  "Çocuklar için Krav Maga eğitimi var mı?": [
+    "Is Krav Maga training available for children?",
+    "Y a-t-il des cours de Krav Maga pour enfants ?",
+    "Gibt es Krav-Maga-Training für Kinder?"
+  ],
+  "Evet. 09–12 yaş grubu için Kids Defense / çocuk Krav Maga programı bulunur.": [
+    "Yes. A Kids Defense / children’s Krav Maga programme is available for ages 9–12.",
+    "Oui. Un programme Kids Defense / Krav Maga pour enfants est proposé aux 9–12 ans.",
+    "Ja. Für Kinder von 9 bis 12 Jahren gibt es ein Kids-Defense-/Krav-Maga-Programm."
+  ],
+  "Kadıköy'de Krav Maga dersi nerede?": [
+    "Where are Krav Maga lessons held in Kadıköy?",
+    "Où ont lieu les cours de Krav Maga à Kadıköy ?",
+    "Wo findet Krav-Maga-Unterricht in Kadıköy statt?"
+  ],
+  "1 Ocak 2027 itibarıyla Krav Maga dersleri Göztepe, Bağdat Caddesi No: 167 D: 2 adresindeki eğitim noktamızda randevulu olarak planlanır.": [
+    "From 1 January 2027, Krav Maga lessons are scheduled by appointment at our training location at Bağdat Caddesi No: 167 D: 2, Göztepe.",
+    "À partir du 1er janvier 2027, les cours de Krav Maga sont organisés sur rendez-vous à notre lieu de formation situé Bağdat Caddesi No: 167 D: 2, Göztepe.",
+    "Ab dem 1. Januar 2027 wird der Krav-Maga-Unterricht nach Vereinbarung an unserem Trainingsort Bağdat Caddesi No: 167 D: 2 in Göztepe geplant."
+  ],
+  "Göztepe’de Krav Maga özel dersleri nasıl planlanır?": [
+    "How are private Krav Maga lessons arranged in Göztepe?",
+    "Comment sont organisés les cours particuliers de Krav Maga à Göztepe ?",
+    "Wie werden Krav-Maga-Einzelstunden in Göztepe vereinbart?"
+  ],
+  "Göztepe, Bağdat Caddesi No: 167 D: 2 adresindeki eğitim noktamızda Bülent Çetin ile 60 dakikalık bire bir dersler randevu ile planlanır. Gün ve saat bilgisi için Krav Maga Türk ile iletişime geçin.": [
+    "Sixty-minute one-to-one lessons with Bülent Çetin are arranged by appointment at Bağdat Caddesi No: 167 D: 2, Göztepe. Contact Krav Maga Türk for days and times.",
+    "Des cours individuels de 60 minutes avec Bülent Çetin sont organisés sur rendez-vous à Bağdat Caddesi No: 167 D: 2, Göztepe. Contactez Krav Maga Türk pour connaître les jours et horaires.",
+    "60-minütige Einzelstunden mit Bülent Çetin werden nach Vereinbarung in der Bağdat Caddesi No: 167 D: 2, Göztepe, geplant. Kontaktieren Sie Krav Maga Türk für Tage und Zeiten."
+  ],
+  "Feneryolu merkez ofisinde uygulamalı Krav Maga dersi veriliyor mu?": [
+    "Are practical Krav Maga lessons held at the Feneryolu head office?",
+    "Des cours pratiques de Krav Maga ont-ils lieu au bureau central de Feneryolu ?",
+    "Findet praktischer Krav-Maga-Unterricht im Hauptbüro Feneryolu statt?"
+  ],
+  "Hayır. Feneryolu merkez ofisinde yalnızca pazartesi günü randevulu güvenlik ve eğitim danışmanlığı görüşmeleri yapılır. Uygulamalı dersler Göztepe eğitim noktasında planlanır.": [
+    "No. The Feneryolu head office hosts security and training consultations by appointment on Mondays only. Practical lessons are scheduled at the Göztepe training location.",
+    "Non. Le bureau central de Feneryolu accueille uniquement des consultations de sécurité et de formation sur rendez-vous le lundi. Les cours pratiques sont organisés au lieu de formation de Göztepe.",
+    "Nein. Im Hauptbüro Feneryolu finden ausschließlich montags Sicherheits- und Ausbildungsberatungen nach Vereinbarung statt. Praktischer Unterricht wird am Trainingsort Göztepe geplant."
+  ],
+  "Kadıköy’de hangi kişisel savunma eğitimleri için bilgi alabilirim?": [
+    "Which self-defence programmes can I ask about in Kadıköy?",
+    "Sur quelles formations d’autodéfense puis-je me renseigner à Kadıköy ?",
+    "Über welche Selbstverteidigungsangebote in Kadıköy kann ich mich informieren?"
+  ],
+  "Bire bir özel ders, grup seansları, kadınlara yönelik kişisel savunma ve 9–12 yaş çocuk Krav Maga programlarının güncel uygunluğu hakkında Krav Maga Türk ile iletişime geçebilirsiniz.": [
+    "Contact Krav Maga Türk for current availability of private lessons, group sessions, women’s self-defence and Krav Maga programmes for children aged 9–12.",
+    "Contactez Krav Maga Türk pour connaître les disponibilités des cours particuliers, séances collectives, formations d’autodéfense pour femmes et programmes Krav Maga pour les enfants de 9 à 12 ans.",
+    "Kontaktieren Sie Krav Maga Türk zur aktuellen Verfügbarkeit von Einzelstunden, Gruppentraining, Selbstverteidigung für Frauen und Krav-Maga-Programmen für Kinder von 9 bis 12 Jahren."
+  ],
+  "Kadıköy sahilinde Bülent ve Burcu Hoca, arka planda vapur ve Haydarpaşa Garı": [
+    "Instructors Bülent and Burcu on the Kadıköy waterfront, with a ferry and Haydarpaşa station in the background",
+    "Les instructeurs Bülent et Burcu sur le front de mer de Kadıköy, avec un ferry et la gare de Haydarpaşa en arrière-plan",
+    "Die Trainer Bülent und Burcu an der Küste von Kadıköy, im Hintergrund eine Fähre und der Bahnhof Haydarpaşa"
+  ],
+  "Yeni dönem özel eğitim": [
+    "New-term private training",
+    "Formation privée de la nouvelle période",
+    "Privattraining im neuen Zeitraum"
   ]
 };
