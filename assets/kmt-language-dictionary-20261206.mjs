@@ -3618,5 +3618,500 @@ export default {
     "Ask about children’s lessons via WhatsApp",
     "Se renseigner sur les cours enfants par WhatsApp",
     "Kinderunterricht über WhatsApp anfragen"
+  ],
+  "İÇERİKLERİ": [
+    "RESOURCES",
+    "RESSOURCES",
+    "INHALTE"
+  ],
+  "Eğitim kütüphanesi": [
+    "Training library",
+    "Bibliothèque de formation",
+    "Trainingsbibliothek"
+  ],
+  "Posterleri tam boy görmek için bir görsel seçin.": [
+    "Select an image to view the poster at full size.",
+    "Sélectionnez une image pour voir l’affiche en grand format.",
+    "Wählen Sie ein Bild, um das Poster in voller Größe anzusehen."
+  ],
+  "Görselleri İncele": [
+    "Browse images",
+    "Découvrir les images",
+    "Bilder ansehen"
+  ],
+  "Tüm konular": [
+    "All topics",
+    "Tous les sujets",
+    "Alle Themen"
+  ],
+  "Temizle": [
+    "Clear",
+    "Effacer",
+    "Zurücksetzen"
+  ],
+  "TEKNİK EĞİTİM · GÖRSEL KÜTÜPHANE": [
+    "TECHNICAL TRAINING · IMAGE LIBRARY",
+    "FORMATION TECHNIQUE · BIBLIOTHÈQUE VISUELLE",
+    "TECHNIKTRAINING · BILDBIBLIOTHEK"
+  ],
+  "Teknik Eğitim Görselleri": [
+    "Technical training images",
+    "Images de formation technique",
+    "Bilder zum Techniktraining"
+  ],
+  "Ayı sarmalı, bilek tutuşları, yumruk mekaniği, anatomik kontrol noktaları ve çocuklar için güvenlik; orijinal oranlarında büyütülebilir eğitim infografikleri.": [
+    "Training infographics on bear hugs, wrist grips, punching mechanics, anatomical control points and children’s safety, expandable at their original proportions.",
+    "Infographies de formation sur les saisies en étreinte, les saisies du poignet, la mécanique du coup de poing, les points anatomiques et la sécurité des enfants, agrandissables dans leurs proportions d’origine.",
+    "Vergrößerbare Trainingsinfografiken zu Umklammerungen, Handgelenkgriffen, Schlagmechanik, anatomischen Kontrollpunkten und Kindersicherheit im Originalformat."
+  ],
+  "TEKNİK EĞİTİM · YENİ": [
+    "TECHNICAL TRAINING · NEW",
+    "FORMATION TECHNIQUE · NOUVEAU",
+    "TECHNIKTRAINING · NEU"
+  ],
+  "Dim Mak: Anatomik Farkındalık ve Güvenli Eğitim": [
+    "Dim Mak: Anatomical awareness and safe training",
+    "Dim Mak : conscience anatomique et formation sûre",
+    "Dim Mak: Anatomisches Bewusstsein und sicheres Training"
+  ],
+  "Kontrollü çalışma, koruyucu ekipman ve eğitmen gözetimi.": [
+    "Controlled practice, protective equipment and instructor supervision.",
+    "Pratique contrôlée, équipement de protection et supervision d’un instructeur.",
+    "Kontrolliertes Üben, Schutzausrüstung und Aufsicht durch eine Lehrkraft."
+  ],
+  "Makaleyi oku": [
+    "Read the article",
+    "Lire l’article",
+    "Artikel lesen"
+  ],
+  "Programın Amaçları ve Kazanımları": [
+    "Programme aims and learning outcomes",
+    "Objectifs et acquis du programme",
+    "Programmziele und Lernergebnisse"
+  ],
+  "Dokuz başlıkta teknik, farkındalık ve gelişim.": [
+    "Technique, awareness and development across nine areas.",
+    "Technique, vigilance et progression en neuf thèmes.",
+    "Technik, Wahrnehmung und Entwicklung in neun Bereichen."
+  ],
+  "FARKINDALIK · YENİ": [
+    "AWARENESS · NEW",
+    "VIGILANCE · NOUVEAU",
+    "WAHRNEHMUNG · NEU"
+  ],
+  "Kulvarlama ve Alan Kontrolü": [
+    "Positioning and space awareness",
+    "Positionnement et gestion de l’espace",
+    "Positionierung und Raumbewusstsein"
+  ],
+  "Mesafe, çevresel farkındalık ve güvenli çıkış.": [
+    "Distance, awareness of surroundings and safe exit.",
+    "Distance, vigilance et sortie sûre.",
+    "Distanz, Umfeldwahrnehmung und sicherer Rückzug."
+  ],
+  "GÜVENLİK · YENİ": [
+    "SAFETY · NEW",
+    "SÉCURITÉ · NOUVEAU",
+    "SICHERHEIT · NEU"
+  ],
+  "Krav Maga’da Boyun Kilitleri ve Riskler": [
+    "Neck restraints in Krav Maga and their risks",
+    "Les clés de cou en Krav Maga et leurs risques",
+    "Halsgriffe im Krav Maga und ihre Risiken"
+  ],
+  "Baş ve boyun güvenliği, farkındalık ve acil yardım.": [
+    "Head and neck safety, awareness and emergency assistance.",
+    "Sécurité de la tête et du cou, vigilance et aide d’urgence.",
+    "Sicherheit von Kopf und Hals, Aufmerksamkeit und Notfallhilfe."
+  ],
+  "KADIN GÜVENLİĞİ · YENİ": [
+    "WOMEN’S SAFETY · NEW",
+    "SÉCURITÉ DES FEMMES · NOUVEAU",
+    "SICHERHEIT VON FRAUEN · NEU"
+  ],
+  "Günlük Eşyalar ve Güvenlik Farkındalığı": [
+    "Everyday items and safety awareness",
+    "Objets du quotidien et vigilance",
+    "Alltagsgegenstände und Sicherheitsbewusstsein"
+  ],
+  "Fark et, mesafeyi koru, güvenli alana geç ve yardım iste.": [
+    "Notice, keep your distance, move to safety and ask for help.",
+    "Observez, gardez vos distances, rejoignez un lieu sûr et demandez de l’aide.",
+    "Wahrnehmen, Abstand halten, einen sicheren Ort aufsuchen und Hilfe holen."
+  ],
+  "Kapkaç ve sokakta güvenlik rehberini oku": [
+    "Read the street safety and snatch theft guide",
+    "Lire le guide de sécurité dans la rue et contre les vols à l’arraché",
+    "Leitfaden zu Straßensicherheit und Handtaschenraub lesen"
+  ],
+  "Ayı Sarmalı ve Kurtulma": [
+    "Bear hug awareness and escape",
+    "Étreinte et dégagement",
+    "Umklammerung und Befreiung"
+  ],
+  "Büyütmek için görsele dokunun.": [
+    "Tap the image to enlarge.",
+    "Touchez l’image pour l’agrandir.",
+    "Zum Vergrößern auf das Bild tippen."
+  ],
+  "Bilek Tutuşlarından Kurtulma": [
+    "Releasing wrist grips",
+    "Se dégager d’une saisie du poignet",
+    "Befreiung aus Handgelenkgriffen"
+  ],
+  "Yumruk Mekaniği": [
+    "Punching mechanics",
+    "Mécanique du coup de poing",
+    "Schlagmechanik"
+  ],
+  "Yumruk Savunması ve Duruş": [
+    "Defence against punches and stance",
+    "Défense contre les coups de poing et posture",
+    "Schlagabwehr und Haltung"
+  ],
+  "Çocuklar İçin Öz Savunma": [
+    "Self-defence for children",
+    "Autodéfense pour enfants",
+    "Selbstverteidigung für Kinder"
+  ],
+  "Anatomik Kontrol Noktaları": [
+    "Anatomical control points",
+    "Points anatomiques de contrôle",
+    "Anatomische Kontrollpunkte"
+  ],
+  "Baş ve yan görünüm referans şeması.": [
+    "Front and side-view reference diagram.",
+    "Schéma de référence en vue de face et de côté.",
+    "Referenzdiagramm in Vorder- und Seitenansicht."
+  ],
+  "Yerde Meşru Müdafaa Teknikleri": [
+    "Self-defence on the ground",
+    "Autodéfense au sol",
+    "Selbstverteidigung am Boden"
+  ],
+  "Yerde saldırı pozisyonları, güvenli çıkış ve sert zeminde yaralanma risklerine ilişkin eğitim infografiği. Görseli büyütmek için dokunun.": [
+    "Training infographic about ground positions, safe exit and injury risks on hard surfaces. Tap to enlarge.",
+    "Infographie sur les positions au sol, la sortie sûre et les risques de blessure sur sol dur. Touchez pour agrandir.",
+    "Trainingsinfografik zu Bodenpositionen, sicherem Rückzug und Verletzungsrisiken auf hartem Untergrund. Zum Vergrößern tippen."
+  ],
+  "Beton zemine düşme ve saldırı riskleri makalesini oku →": [
+    "Read the article about falls and attacks on concrete →",
+    "Lire l’article sur les chutes et les agressions sur béton →",
+    "Artikel zu Stürzen und Angriffen auf Beton lesen →"
+  ],
+  "TEKNİK · GÜVENLİK · YENİ": [
+    "TECHNIQUE · SAFETY · NEW",
+    "TECHNIQUE · SÉCURITÉ · NOUVEAU",
+    "TECHNIK · SICHERHEIT · NEU"
+  ],
+  "Beyzbol Sopası Tehdidinde Güvenlik": [
+    "Safety when threatened with a baseball bat",
+    "Sécurité face à une menace avec batte de baseball",
+    "Sicherheit bei Bedrohung mit einem Baseballschläger"
+  ],
+  "Künt travma, risk farkındalığı ve güvenli davranış. Görseli büyütmek için dokunun.": [
+    "Blunt trauma, risk awareness and safe behaviour. Tap to enlarge.",
+    "Traumatismes contondants, vigilance et comportement sûr. Touchez pour agrandir.",
+    "Stumpfe Verletzungen, Risikobewusstsein und sicheres Verhalten. Zum Vergrößern tippen."
+  ],
+  "Araştırma makalesini oku →": [
+    "Read the research article →",
+    "Lire l’article de recherche →",
+    "Forschungsartikel lesen →"
+  ],
+  "Bıçak Savunması Eğitim Posteri": [
+    "Knife threat safety training poster",
+    "Affiche de formation face aux menaces au couteau",
+    "Trainingsposter zu Messerbedrohungen"
+  ],
+  "Saha gerçekliği, anatomik risk farkındalığı ve güvenli eğitim. Görseli büyütmek için dokunun.": [
+    "Real-world context, awareness of anatomical risks and safe training. Tap to enlarge.",
+    "Réalité du terrain, risques anatomiques et formation sûre. Touchez pour agrandir.",
+    "Praxisbezug, anatomische Risiken und sicheres Training. Zum Vergrößern tippen."
+  ],
+  "Eğitim ve güvenlik makalesini oku →": [
+    "Read the training and safety article →",
+    "Lire l’article sur la formation et la sécurité →",
+    "Artikel zu Training und Sicherheit lesen →"
+  ],
+  "TEKNİK · GÜVENLİK": [
+    "TECHNIQUE · SAFETY",
+    "TECHNIQUE · SÉCURITÉ",
+    "TECHNIK · SICHERHEIT"
+  ],
+  "Yerden Güvenli Kalkış · Aşama 1": [
+    "Getting up safely from the ground · Stage 1",
+    "Se relever du sol en sécurité · Étape 1",
+    "Sicheres Aufstehen vom Boden · Stufe 1"
+  ],
+  "Düşüş ve güvenli kalkış rehberi →": [
+    "Guide to falls and getting up safely →",
+    "Guide des chutes et du relevé en sécurité →",
+    "Leitfaden zu Stürzen und sicherem Aufstehen →"
+  ],
+  "Köpek Saldırısında Güvenlik": [
+    "Safety during a dog attack",
+    "Sécurité face à une attaque de chien",
+    "Sicherheit bei einem Hundeangriff"
+  ],
+  "Ayakta sakin kalın; yalnızca yere düşerseniz kapanın. Güvenlik notlu posteri büyütmek için dokunun.": [
+    "Stay calm while standing; curl up only if you fall. Tap to enlarge the safety poster.",
+    "Restez calme debout ; protégez-vous au sol uniquement si vous tombez. Touchez pour agrandir l’affiche.",
+    "Bleiben Sie im Stehen ruhig; rollen Sie sich nur bei einem Sturz zusammen. Zum Vergrößern des Sicherheitsposters tippen."
+  ],
+  "Güncel güvenlik rehberi ve ilk yardım →": [
+    "Safety guide and first aid →",
+    "Guide de sécurité et premiers secours →",
+    "Sicherheitsleitfaden und Erste Hilfe →"
+  ],
+  "WOMEN DEFENSE · EĞİTİM": [
+    "WOMEN’S DEFENCE · TRAINING",
+    "DÉFENSE DES FEMMES · FORMATION",
+    "FRAUENSELBSTVERTEIDIGUNG · TRAINING"
+  ],
+  "Kadın Savunmasında Araç Güvenliği": [
+    "Vehicle safety in women’s self-defence",
+    "Sécurité automobile et défense des femmes",
+    "Fahrzeugsicherheit in der Frauenselbstverteidigung"
+  ],
+  "Krav Maga Türk Eğitim Aşamaları · Yaklaşma, biniş, seyir ve iniş sırasında önleyici farkındalık.": [
+    "Krav Maga Türk training stages · Preventive awareness while approaching, entering, travelling in and leaving a vehicle.",
+    "Étapes de formation Krav Maga Türk · Vigilance préventive à l’approche, à la montée, pendant le trajet et à la descente du véhicule.",
+    "Krav Maga Türk Trainingsstufen · Vorbeugende Aufmerksamkeit beim Nähern, Einsteigen, Fahren und Aussteigen."
+  ],
+  "Kadın güvenliği ve destek rehberini oku →": [
+    "Read the women’s safety and support guide →",
+    "Lire le guide de sécurité et d’aide aux femmes →",
+    "Leitfaden zu Frauensicherheit und Unterstützung lesen →"
+  ],
+  "Dirsek Vuruşları (Dikey – Yatay)": [
+    "Elbow strikes (vertical – horizontal)",
+    "Coups de coude (vertical – horizontal)",
+    "Ellenbogenschläge (vertikal – horizontal)"
+  ],
+  "Tablo 11.2 · Yakın mesafe farkındalığı ve kontrollü eğitim. Görseli büyütmek için dokunun.": [
+    "Table 11.2 · Close-range awareness and controlled training. Tap to enlarge.",
+    "Tableau 11.2 · Vigilance à courte distance et entraînement contrôlé. Touchez pour agrandir.",
+    "Tabelle 11.2 · Aufmerksamkeit im Nahbereich und kontrolliertes Training. Zum Vergrößern tippen."
+  ],
+  "Dirsek vuruşları ve güvenli eğitim makalesini oku →": [
+    "Read the article on elbow strikes and safe training →",
+    "Lire l’article sur les coups de coude et l’entraînement sûr →",
+    "Artikel zu Ellenbogenschlägen und sicherem Training lesen →"
+  ],
+  "Eğitim Sistemi": [
+    "Training system",
+    "Système de formation",
+    "Ausbildungssystem"
+  ],
+  "Ders yapısı, eğitim içeriği, genel seviyeler ve Krav Maga çalışmalarına ilişkin hukuksal bilgiler.": [
+    "Class structure, training content, general levels and legal information related to Krav Maga.",
+    "Structure des cours, contenu, niveaux généraux et informations juridiques sur la pratique du Krav Maga.",
+    "Kursstruktur, Trainingsinhalte, allgemeine Stufen und rechtliche Informationen zu Krav Maga."
+  ],
+  "Genel Seviyeler": [
+    "General levels",
+    "Niveaux généraux",
+    "Allgemeine Stufen"
+  ],
+  "Seviye sisteminin genel görünümü.": [
+    "Overview of the level system.",
+    "Vue d’ensemble du système de niveaux.",
+    "Überblick über das Stufensystem."
+  ],
+  "Hukuksal Bilgiler": [
+    "Legal information",
+    "Informations juridiques",
+    "Rechtliche Informationen"
+  ],
+  "Krav Maga çalışmalarına ilişkin bilgilendirme.": [
+    "Information about Krav Maga practice.",
+    "Informations sur la pratique du Krav Maga.",
+    "Informationen zur Krav-Maga-Praxis."
+  ],
+  "Öğrenci gelişim basamakları ve her seviye grubuna ait eğitim bilgileri.": [
+    "Student progression stages and training information for each level group.",
+    "Étapes de progression des élèves et informations de formation pour chaque groupe de niveaux.",
+    "Entwicklungsstufen der Teilnehmenden und Trainingsinformationen für jede Stufengruppe."
+  ],
+  "Temel seviye eğitim basamakları.": [
+    "Basic-level training stages.",
+    "Étapes de formation de base.",
+    "Trainingsstufen des Grundniveaus."
+  ],
+  "Mezun seviye eğitim basamakları.": [
+    "Graduate-level training stages.",
+    "Étapes de formation Graduate.",
+    "Trainingsstufen des Graduate-Niveaus."
+  ],
+  "Uzman seviye eğitim basamakları.": [
+    "Expert-level training stages.",
+    "Étapes de formation Expert.",
+    "Trainingsstufen des Expert-Niveaus."
+  ],
+  "Eğitim Programları": [
+    "Training programmes",
+    "Programmes de formation",
+    "Ausbildungsprogramme"
+  ],
+  "Instructor, yakın koruma, bireysel çalışma ve çocuk grubu eğitimlerine ait içerikler.": [
+    "Resources for instructor, close-protection, individual and children’s group training.",
+    "Contenus pour la formation des instructeurs, la protection rapprochée, le travail individuel et les groupes d’enfants.",
+    "Inhalte für Trainer-, Personenschutz-, Einzel- und Kindergruppentraining."
+  ],
+  "Eğitmen gelişim programı.": [
+    "Instructor development programme.",
+    "Programme de développement des instructeurs.",
+    "Programm zur Trainerentwicklung."
+  ],
+  "Yakın koruma eğitim içeriği.": [
+    "Close-protection training content.",
+    "Contenu de formation en protection rapprochée.",
+    "Inhalte der Personenschutzausbildung."
+  ],
+  "Bireysel hedef ve seviyeye göre çalışma.": [
+    "Training adapted to individual goals and level.",
+    "Travail adapté aux objectifs et au niveau individuels.",
+    "Training nach individuellen Zielen und Niveau."
+  ],
+  "Çocuk Dersi": [
+    "Children’s lessons",
+    "Cours pour enfants",
+    "Kinderunterricht"
+  ],
+  "Yaş grubuna uygun Krav Maga eğitim içeriği.": [
+    "Age-appropriate Krav Maga training content.",
+    "Contenu Krav Maga adapté à l’âge.",
+    "Altersgerechte Krav-Maga-Trainingsinhalte."
+  ],
+  "Okullarda Güvenlik": [
+    "School safety",
+    "Sécurité dans les écoles",
+    "Sicherheit an Schulen"
+  ],
+  "Özel eğitimli personel ve risk analizi.": [
+    "Specially trained staff and risk analysis.",
+    "Personnel spécialement formé et analyse des risques.",
+    "Speziell geschultes Personal und Risikoanalyse."
+  ],
+  "TEKNİK · 01": [
+    "TECHNIQUE · 01",
+    "TECHNIQUE · 01",
+    "TECHNIK · 01"
+  ],
+  "TEKNİK · 01 · YENİ": [
+    "TECHNIQUE · 01 · NEW",
+    "TECHNIQUE · 01 · NOUVEAU",
+    "TECHNIK · 01 · NEU"
+  ],
+  "TEKNİK · 02": [
+    "TECHNIQUE · 02",
+    "TECHNIQUE · 02",
+    "TECHNIK · 02"
+  ],
+  "TEKNİK · 02 · YENİ": [
+    "TECHNIQUE · 02 · NEW",
+    "TECHNIQUE · 02 · NOUVEAU",
+    "TECHNIK · 02 · NEU"
+  ],
+  "TEKNİK · 03": [
+    "TECHNIQUE · 03",
+    "TECHNIQUE · 03",
+    "TECHNIK · 03"
+  ],
+  "TEKNİK · 03 · YENİ": [
+    "TECHNIQUE · 03 · NEW",
+    "TECHNIQUE · 03 · NOUVEAU",
+    "TECHNIK · 03 · NEU"
+  ],
+  "TEKNİK · 04": [
+    "TECHNIQUE · 04",
+    "TECHNIQUE · 04",
+    "TECHNIK · 04"
+  ],
+  "TEKNİK · 04 · YENİ": [
+    "TECHNIQUE · 04 · NEW",
+    "TECHNIQUE · 04 · NOUVEAU",
+    "TECHNIK · 04 · NEU"
+  ],
+  "TEKNİK · 05": [
+    "TECHNIQUE · 05",
+    "TECHNIQUE · 05",
+    "TECHNIK · 05"
+  ],
+  "TEKNİK · 05 · YENİ": [
+    "TECHNIQUE · 05 · NEW",
+    "TECHNIQUE · 05 · NOUVEAU",
+    "TECHNIK · 05 · NEU"
+  ],
+  "TEKNİK · 06": [
+    "TECHNIQUE · 06",
+    "TECHNIQUE · 06",
+    "TECHNIK · 06"
+  ],
+  "TEKNİK · 06 · YENİ": [
+    "TECHNIQUE · 06 · NEW",
+    "TECHNIQUE · 06 · NOUVEAU",
+    "TECHNIK · 06 · NEU"
+  ],
+  "TEKNİK · 07": [
+    "TECHNIQUE · 07",
+    "TECHNIQUE · 07",
+    "TECHNIK · 07"
+  ],
+  "TEKNİK · 07 · YENİ": [
+    "TECHNIQUE · 07 · NEW",
+    "TECHNIQUE · 07 · NOUVEAU",
+    "TECHNIK · 07 · NEU"
+  ],
+  "TEKNİK · 08": [
+    "TECHNIQUE · 08",
+    "TECHNIQUE · 08",
+    "TECHNIK · 08"
+  ],
+  "TEKNİK · 08 · YENİ": [
+    "TECHNIQUE · 08 · NEW",
+    "TECHNIQUE · 08 · NOUVEAU",
+    "TECHNIK · 08 · NEU"
+  ],
+  "TEKNİK · 09": [
+    "TECHNIQUE · 09",
+    "TECHNIQUE · 09",
+    "TECHNIK · 09"
+  ],
+  "TEKNİK · 09 · YENİ": [
+    "TECHNIQUE · 09 · NEW",
+    "TECHNIQUE · 09 · NOUVEAU",
+    "TECHNIK · 09 · NEU"
+  ],
+  "01 · GENEL EĞİTİM": [
+    "01 · GENERAL TRAINING",
+    "01 · FORMATION GÉNÉRALE",
+    "01 · ALLGEMEINES TRAINING"
+  ],
+  "02 · SEVİYELER": [
+    "02 · LEVELS",
+    "02 · NIVEAUX",
+    "02 · STUFEN"
+  ],
+  "03 · UZMANLIK VE ÖZEL PROGRAMLAR": [
+    "03 · SPECIALISATION AND SPECIAL PROGRAMMES",
+    "03 · SPÉCIALISATION ET PROGRAMMES SPÉCIAUX",
+    "03 · SPEZIALISIERUNG UND SONDERPROGRAMME"
+  ],
+  "Arşivde ara": [
+    "Search the archive",
+    "Rechercher dans les archives",
+    "Archiv durchsuchen"
+  ],
+  "Eğitim görsellerinde ara": [
+    "Search training images",
+    "Rechercher des images de formation",
+    "Trainingsbilder durchsuchen"
+  ],
+  "Konu seç": [
+    "Choose a topic",
+    "Choisir un sujet",
+    "Thema wählen"
   ]
 };
