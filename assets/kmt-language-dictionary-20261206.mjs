@@ -3715,9 +3715,9 @@ export default {
     "SICHERHEIT · NEU"
   ],
   "Krav Maga’da Boyun Kilitleri ve Riskler": [
-    "Neck restraints in Krav Maga and their risks",
-    "Les clés de cou en Krav Maga et leurs risques",
-    "Halsgriffe im Krav Maga und ihre Risiken"
+    "Neck Holds and Risks in Krav Maga",
+    "Les prises au cou et leurs risques en Krav Maga",
+    "Halsgriffe und ihre Risiken im Krav Maga"
   ],
   "Baş ve boyun güvenliği, farkındalık ve acil yardım.": [
     "Head and neck safety, awareness and emergency assistance.",
@@ -5903,5 +5903,110 @@ export default {
     "This article is for general awareness and does not replace individual training.",
     "Cet article vise une sensibilisation générale et ne remplace pas une formation individuelle.",
     "Dieser Artikel dient der allgemeinen Aufklärung und ersetzt keine individuelle Ausbildung."
+  ],
+  "Web İçerikler": [
+    "Training resources",
+    "Ressources pédagogiques",
+    "Trainingsmaterialien"
+  ],
+  "GÜVENLİK VE FARKINDALIK · 12 ARALIK 2026": [
+    "SAFETY AND AWARENESS · 12 DECEMBER 2026",
+    "SÉCURITÉ ET VIGILANCE · 12 DÉCEMBRE 2026",
+    "SICHERHEIT UND AUFMERKSAMKEIT · 12. DEZEMBER 2026"
+  ],
+  "Sokakta önden, yandan ve arkadan boyun saldırılarının riskleri, bilinç kaybı, güvenli savunma ve acil yardım.": [
+    "Risks of neck attacks from the front, side or rear, loss of consciousness, safety and emergency help.",
+    "Risques des attaques au cou de face, de côté ou par derrière, perte de conscience, sécurité et aide d’urgence.",
+    "Risiken von Angriffen auf den Hals von vorn, seitlich oder hinten, Bewusstlosigkeit, Sicherheit und Nothilfe."
+  ],
+  "Krav Maga Türk boyun saldırıları ve risk faktörleri eğitim posteri": [
+    "Krav Maga Türk training poster on neck attacks and risk factors",
+    "Affiche pédagogique Krav Maga Türk sur les attaques au cou et leurs risques",
+    "Krav Maga Türk Lehrposter zu Halsangriffen und Risikofaktoren"
+  ],
+  "Akademi eğitim posteri: saldırı yönleri ve ortak riskler. Görseli büyütmek için dokunun.": [
+    "Academy training poster: attack directions and shared risks. Tap to enlarge.",
+    "Affiche de l’académie : directions des attaques et risques communs. Touchez pour agrandir.",
+    "Lehrposter der Akademie: Angriffsrichtungen und gemeinsame Risiken. Zum Vergrößern antippen."
+  ],
+  "Sokakta saldırının yönü neden önemlidir?": [
+    "Why does the direction of an attack matter?",
+    "Pourquoi la direction d’une attaque est-elle importante ?",
+    "Warum ist die Angriffsrichtung wichtig?"
+  ],
+  "Akademi müfredatında boyun saldırıları önden, yandan ve arkadan olmak üzere üç başlıkta değerlendirilir. Önden gelen bir tehdidi fark etmek kimi durumlarda daha kolay olabilir; yandan veya arkadan gelen beklenmedik saldırılar ise tepki verme fırsatını azaltabilir. Bu, önden saldırıların daha güvenli olduğu anlamına gelmez. Her yönden boyun baskısı ciddi yaralanmaya neden olabilir.": [
+    "The academy curriculum considers neck attacks from the front, side and rear. A frontal threat may sometimes be easier to notice; an unexpected attack from the side or rear may leave less time to react. This does not make frontal attacks safe. Pressure on the neck from any direction can cause serious injury.",
+    "Le programme de l’académie considère les attaques au cou venant de face, de côté et de derrière. Une menace de face peut parfois être plus facile à voir ; une attaque inattendue de côté ou par derrière peut laisser moins de temps pour réagir. Cela ne rend pas une attaque de face plus sûre. Une pression sur le cou, quelle que soit sa direction, peut provoquer des blessures graves.",
+    "Der Lehrplan behandelt Halsangriffe von vorn, von der Seite und von hinten. Eine Bedrohung von vorn kann manchmal leichter zu erkennen sein; ein unerwarteter Angriff von der Seite oder hinten kann die Reaktionszeit verkürzen. Ein Angriff von vorn ist deshalb nicht sicher. Druck auf den Hals kann aus jeder Richtung schwere Verletzungen verursachen."
+  ],
+  "Boyun baskısı ve bilinç kaybı": [
+    "Neck pressure and loss of consciousness",
+    "Pression sur le cou et perte de conscience",
+    "Druck auf den Hals und Bewusstlosigkeit"
+  ],
+  "Boyun bölgesindeki damarların veya solunum yolunun sıkışması beyne oksijen ulaşmasını azaltabilir. Senkop (geçici bilinç kaybı), damar yaralanması, inme ve solunum sorunları olası sonuçlardır. Yere düşme sırasında başın sert zemine çarpması da ek risk oluşturur. Görünür iz olmaması iç yaralanmayı dışlamaz.": [
+    "Compression of blood vessels or the airway in the neck can reduce oxygen reaching the brain. Possible consequences include syncope (temporary loss of consciousness), vascular injury, stroke and breathing problems. A fall onto a hard surface adds the risk of head injury. The absence of visible marks does not rule out internal injury.",
+    "La compression des vaisseaux ou des voies respiratoires dans le cou peut réduire l’apport d’oxygène au cerveau. Une syncope (perte de conscience temporaire), une lésion vasculaire, un AVC et des difficultés respiratoires sont possibles. Une chute sur un sol dur ajoute un risque de traumatisme crânien. L’absence de traces visibles n’exclut pas une blessure interne.",
+    "Das Abdrücken von Blutgefäßen oder Atemwegen am Hals kann die Sauerstoffversorgung des Gehirns verringern. Mögliche Folgen sind eine Synkope (kurze Bewusstlosigkeit), Gefäßverletzungen, Schlaganfall und Atemprobleme. Ein Sturz auf harten Boden birgt zusätzlich ein Risiko für Kopfverletzungen. Fehlende sichtbare Spuren schließen innere Verletzungen nicht aus."
+  ],
+  "Savunmada öncelik: korunma ve uzaklaşma": [
+    "Defence priorities: protection and getting away",
+    "Priorités de défense : se protéger et s’éloigner",
+    "Prioritäten der Verteidigung: Schutz und Abstand"
+  ],
+  "Baş ve boynu korumak, çeneyi kontrollü biçimde aşağı almak ve ellerle koruyucu bir bariyer oluşturmak akademinin savunma farkındalığı yaklaşımının parçalarıdır. Bunlar tek başına baskıyı önleme garantisi değildir. Öncelik teması sonlandırmak, güvenli mesafeye ulaşmak ve yardım istemektir. Boynu zorlayacak hareketlerden kaçınılmalıdır.": [
+    "Protecting the head and neck, lowering the chin in a controlled way and using the hands as a protective barrier are parts of the academy’s awareness approach. None guarantees that pressure can be prevented. The priority is to end contact, reach a safe distance and seek help. Avoid movements that strain the neck.",
+    "Protéger la tête et le cou, baisser le menton de manière contrôlée et créer une barrière protectrice avec les mains font partie de l’approche de sensibilisation de l’académie. Ces gestes ne garantissent pas à eux seuls la prévention d’une pression. La priorité est de rompre le contact, de gagner une distance sûre et de demander de l’aide. Évitez les mouvements qui sollicitent le cou.",
+    "Kopf und Hals zu schützen, das Kinn kontrolliert zu senken und mit den Händen eine schützende Barriere zu bilden, gehört zum Bewusstseinsansatz der Akademie. Dies garantiert für sich allein nicht, Druck zu verhindern. Vorrang haben das Beenden des Kontakts, sicherer Abstand und Hilfe. Bewegungen, die den Hals belasten, sind zu vermeiden."
+  ],
+  "Güvenli eğitim": [
+    "Safe training",
+    "Entraînement en sécurité",
+    "Sicheres Training"
+  ],
+  "Boyun bölgesine gerçek baskı uygulamadan, eğitmen gözetiminde kontrollü simülasyon yapılmalıdır. Bilinç kaybı bir eğitim hedefi değildir. Rahatsızlık halinde çalışma hemen durdurulmalıdır.": [
+    "Controlled simulations must be supervised by an instructor and use no actual pressure on the neck. Loss of consciousness is not a training goal. Stop immediately if discomfort occurs.",
+    "Les simulations contrôlées doivent se dérouler sous la supervision d’un instructeur, sans exercer de pression réelle sur le cou. La perte de conscience n’est pas un objectif d’entraînement. En cas de gêne, arrêtez immédiatement.",
+    "Kontrollierte Simulationen müssen unter Anleitung und ohne tatsächlichen Druck auf den Hals stattfinden. Bewusstlosigkeit ist kein Trainingsziel. Bei Beschwerden sofort aufhören."
+  ],
+  "Saldırı sonrasında ne yapılmalı?": [
+    "What should you do after an attack?",
+    "Que faire après une attaque ?",
+    "Was ist nach einem Angriff zu tun?"
+  ],
+  "Boyun sıkıştırması sonrasında gecikmeden tıbbi değerlendirme alın. Nefes darlığı, ses değişikliği, yutma güçlüğü, bayılma, şiddetli baş ağrısı veya nörolojik belirtiler varsa 112’yi arayın. Belirtiler sonradan ortaya çıkabilir.": [
+    "Seek medical assessment without delay after neck compression. Call 112 in Türkiye for breathing difficulty, voice changes, difficulty swallowing, fainting, severe headache or neurological symptoms. Symptoms can appear later.",
+    "Après une compression du cou, consultez sans délai. En Turquie, appelez le 112 en cas de difficulté à respirer ou à avaler, de modification de la voix, d’évanouissement, de fort mal de tête ou de signes neurologiques. Les symptômes peuvent apparaître plus tard.",
+    "Lassen Sie sich nach einer Halskompression unverzüglich medizinisch untersuchen. Rufen Sie in der Türkei bei Atemnot, Stimmveränderung, Schluckbeschwerden, Ohnmacht, starken Kopfschmerzen oder neurologischen Symptomen die 112 an. Symptome können später auftreten."
+  ],
+  "Bilimsel kaynaklar": [
+    "Scientific sources",
+    "Sources scientifiques",
+    "Wissenschaftliche Quellen"
+  ],
+  "Stellpflug ve ark., JACEP Open (2022): Acil serviste boyun sıkıştırmasının değerlendirilmesi": [
+    "Stellpflug et al., JACEP Open (2022): Evaluation of strangulation in the emergency department",
+    "Stellpflug et coll., JACEP Open (2022) : évaluation de la strangulation aux urgences",
+    "Stellpflug et al., JACEP Open (2022): Beurteilung von Strangulation in der Notaufnahme"
+  ],
+  "IFAS: Ölümcül olmayan boyun sıkıştırmalarında klinik yönetim rehberi": [
+    "IFAS: Clinical management guidelines for non-fatal strangulation",
+    "IFAS : recommandations cliniques pour la strangulation non mortelle",
+    "IFAS: Leitlinie zur klinischen Versorgung nach nicht tödlicher Strangulation"
+  ],
+  "NSW Emergency Care Institute: Klinik değerlendirme rehberi (2022)": [
+    "NSW Emergency Care Institute: Clinical assessment guide (2022)",
+    "NSW Emergency Care Institute : guide d’évaluation clinique (2022)",
+    "NSW Emergency Care Institute: Leitfaden zur klinischen Beurteilung (2022)"
+  ],
+  "Bu içerik eğitim ve farkındalık amaçlıdır; tıbbi değerlendirme yerine geçmez.": [
+    "This content is for education and awareness; it does not replace medical assessment.",
+    "Ce contenu vise l’éducation et la sensibilisation ; il ne remplace pas une évaluation médicale.",
+    "Dieser Inhalt dient der Aufklärung und ersetzt keine medizinische Untersuchung."
+  ],
+  "Tüm eğitim görselleri": [
+    "All training images",
+    "Toutes les illustrations pédagogiques",
+    "Alle Trainingsbilder"
   ]
 };
