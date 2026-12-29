@@ -4883,5 +4883,565 @@ export default {
     "Open full size",
     "Ouvrir en taille réelle",
     "In voller Größe öffnen"
+  ],
+  "Krav Maga Türk'ün 1 Ocak 2027 itibarıyla yeni döneminde Kadıköy merkez ofisimizde randevulu danışmanlık görüşmeleri, farklı eğitim noktalarımızda ise özel dersler ve seanslar planlanmaktadır.": [
+    "From 1 January 2027, consultations are arranged by appointment at our Kadıköy head office, while private lessons and sessions are held at our training locations.",
+    "À partir du 1er janvier 2027, les consultations sont organisées sur rendez-vous à notre bureau central de Kadıköy et les cours particuliers dans nos lieux de formation.",
+    "Ab dem 1. Januar 2027 finden Beratungen nach Vereinbarung in unserem Hauptbüro in Kadıköy statt; Einzelstunden und Trainingseinheiten werden an unseren Trainingsorten geplant."
+  ],
+  "Merkez Ofis • Feneryolu / Kadıköy": [
+    "Head office • Feneryolu / Kadıköy",
+    "Bureau central • Feneryolu / Kadıköy",
+    "Hauptbüro • Feneryolu / Kadıköy"
+  ],
+  "Güvenlik danışmanlığı, eğitim danışmanlığı ve eğitim planlaması için ziyaretçi kabulü yalnızca pazartesi günleri, randevu ile yapılır. Merkez ofis diğer günler ziyarete kapalıdır. Uygulamalı dersler ofiste yapılmaz.": [
+    "Visitors for security consultation, training consultation and planning are received by appointment on Mondays only. The head office is closed to visitors on other days. Practical lessons are not held at the office.",
+    "Les visiteurs sont reçus uniquement sur rendez-vous le lundi pour les conseils en sécurité, les conseils en formation et la planification. Le bureau est fermé aux visites les autres jours. Les cours pratiques n’ont pas lieu au bureau.",
+    "Besucher für Sicherheitsberatung, Ausbildungsberatung und Trainingsplanung werden nur montags nach Vereinbarung empfangen. An anderen Tagen ist das Büro für Besucher geschlossen. Praktischer Unterricht findet nicht im Büro statt."
+  ],
+  "Merkez Ofise Yol Tarifi": [
+    "Directions to the head office",
+    "Itinéraire vers le bureau central",
+    "Anfahrt zum Hauptbüro"
+  ],
+  "Danışmanlık Randevusu Al": [
+    "Book a consultation",
+    "Prendre rendez-vous pour une consultation",
+    "Beratungstermin vereinbaren"
+  ],
+  "Krav Maga özel dersleri ve seanslar İstanbul'un Anadolu Yakası'nda, şimdilik Kadıköy'deki eğitim noktalarımızda randevu ile planlanır. Seans günleri, saatleri ve uygun ders noktası hakkında bilgi alın.": [
+    "Krav Maga private lessons and sessions are currently arranged by appointment at our Kadıköy training locations on Istanbul’s Asian side. Ask about days, times and suitable locations.",
+    "Les cours particuliers et séances de Krav Maga sont actuellement organisés sur rendez-vous dans nos lieux de formation de Kadıköy, sur la rive asiatique d’Istanbul. Renseignez-vous sur les jours, horaires et lieux disponibles.",
+    "Krav-Maga-Einzelstunden und Trainingseinheiten werden derzeit nach Vereinbarung an unseren Trainingsorten in Kadıköy auf der asiatischen Seite Istanbuls geplant. Fragen Sie nach Tagen, Zeiten und geeigneten Orten."
+  ],
+  "Göztepe • Bağdat Caddesi – VE Sports Training Studio": [
+    "Göztepe • Bağdat Caddesi – VE Sports Training Studio",
+    "Göztepe • Bağdat Caddesi – VE Sports Training Studio",
+    "Göztepe • Bağdat Caddesi – VE Sports Training Studio"
+  ],
+  "Krav Maga Türk dersleri ve rezervasyonları kendi eğitmenimizle planlanır.": [
+    "Krav Maga Türk lessons and bookings are arranged with our own instructor.",
+    "Les cours et réservations Krav Maga Türk sont organisés avec notre propre instructeur.",
+    "Kurse und Buchungen von Krav Maga Türk werden mit unserer eigenen Lehrkraft geplant."
+  ],
+  "Seans ve Gün Bilgisi Al": [
+    "Ask about session days",
+    "Renseignements sur les jours de séance",
+    "Trainingstage erfragen"
+  ],
+  "Yol Tarifi": [
+    "Directions",
+    "Itinéraire",
+    "Wegbeschreibung"
+  ],
+  "Diğer eğitim noktalarımız kesinleştikçe burada ayrıca yayınlanacaktır.": [
+    "Additional training locations will be published here once confirmed.",
+    "Les autres lieux de formation seront publiés ici dès confirmation.",
+    "Weitere Trainingsorte werden hier veröffentlicht, sobald sie feststehen."
+  ],
+  "Merkez ofis": [
+    "Head office",
+    "Bureau central",
+    "Hauptbüro"
+  ],
+  "Ders verdiğimiz noktalar": [
+    "Training locations",
+    "Lieux de cours",
+    "Trainingsorte"
+  ],
+  "Telefonla Randevu Al": [
+    "Book by phone",
+    "Prendre rendez-vous par téléphone",
+    "Telefonisch Termin vereinbaren"
+  ],
+  "6 Aralık 2026 tarihinde görülen genel işletme puanı. Aşağıdaki kartlar, yorumlarda öne çıkan konuları Türkçe özetler. Kartlarda doğrudan alıntılara veya tek tek yorumların yıldız puanlarına yer verilmez.": [
+    "Overall business rating observed on 6 December 2026. The cards below summarise recurring review themes in Turkish; they do not reproduce direct quotations or individual star ratings.",
+    "Note globale de l’établissement constatée le 6 décembre 2026. Les cartes ci-dessous résument en turc les thèmes récurrents des avis, sans citations directes ni notes individuelles.",
+    "Am 6. Dezember 2026 beobachtete Gesamtbewertung. Die folgenden Karten fassen wiederkehrende Themen der Rezensionen auf Türkisch zusammen; sie enthalten keine direkten Zitate oder individuellen Sternebewertungen."
+  ],
+  "Akademiden yazılar": [
+    "Articles from the academy",
+    "Articles de l’académie",
+    "Beiträge aus der Akademie"
+  ],
+  "Kişisel güvenlik, eğitim ve akademi haberleri.": [
+    "Personal safety, training and academy news.",
+    "Sécurité personnelle, formation et actualités de l’académie.",
+    "Persönliche Sicherheit, Training und Neuigkeiten der Akademie."
+  ],
+  "Yazıları İncele": [
+    "Browse articles",
+    "Découvrir les articles",
+    "Artikel ansehen"
+  ],
+  "Makaleyi oku →": [
+    "Read the article →",
+    "Lire l’article →",
+    "Artikel lesen →"
+  ],
+  "Anatomik farkındalık, kontrollü çalışma ve eğitmen sorumluluğu.": [
+    "Anatomical awareness, controlled practice and instructor responsibility.",
+    "Conscience anatomique, pratique contrôlée et responsabilité de l’instructeur.",
+    "Anatomisches Bewusstsein, kontrolliertes Üben und Verantwortung der Lehrkraft."
+  ],
+  "Kişisel Güvenlik ve Rehberler": [
+    "Personal safety and guides",
+    "Sécurité personnelle et guides",
+    "Persönliche Sicherheit und Ratgeber"
+  ],
+  "Krav Maga’da Kulvarlama ve Alan Kontrolü": [
+    "Positioning and space awareness in Krav Maga",
+    "Positionnement et gestion de l’espace en Krav Maga",
+    "Positionierung und Raumbewusstsein im Krav Maga"
+  ],
+  "Farkındalık, mesafe ve güvenli çıkış.": [
+    "Awareness, distance and safe exit.",
+    "Vigilance, distance et sortie sûre.",
+    "Aufmerksamkeit, Distanz und sicherer Rückzug."
+  ],
+  "Köpek Saldırısında Ne Yapmalı? Güvenli Korunma ve İlk Yardım": [
+    "What to do during a dog attack: safety and first aid",
+    "Que faire face à une attaque de chien ? Sécurité et premiers secours",
+    "Was tun bei einem Hundeangriff? Sicherheit und Erste Hilfe"
+  ],
+  "Haberler, güvenli mesafe ve kuduz riskli temas sonrası ilk yardım.": [
+    "News, safe distance and first aid after possible rabies exposure.",
+    "Actualités, distance de sécurité et premiers secours après une exposition possible à la rage.",
+    "Nachrichten, Sicherheitsabstand und Erste Hilfe nach möglichem Tollwutkontakt."
+  ],
+  "Beyzbol Sopası Tehdidinde Güvenlik ve Künt Travmanın Hayati Riskleri": [
+    "Baseball bat threats: safety and the serious risks of blunt trauma",
+    "Menace avec une batte de baseball : sécurité et risques graves des traumatismes contondants",
+    "Bedrohung mit Baseballschläger: Sicherheit und ernste Risiken stumpfer Verletzungen"
+  ],
+  "Görünmeyen yaralanmalar, güncel haberler ve araştırmalar.": [
+    "Hidden injuries, recent news and research.",
+    "Blessures invisibles, actualités et recherches.",
+    "Verborgene Verletzungen, aktuelle Nachrichten und Forschung."
+  ],
+  "Krav Maga Bıçak Savunması: Saha Gerçekliği ve Güvenli Eğitim": [
+    "Krav Maga and knife threats: real-world risks and safe training",
+    "Krav Maga face au couteau : réalité du terrain et formation sûre",
+    "Krav Maga bei Messerbedrohungen: Praxisrisiken und sicheres Training"
+  ],
+  "Saha gerçekliği, güvenli eğitim materyali ve risk farkındalığı.": [
+    "Real-world context, safe training materials and risk awareness.",
+    "Réalité du terrain, matériel de formation sûr et sensibilisation aux risques.",
+    "Praxisbezug, sichere Trainingsmaterialien und Risikobewusstsein."
+  ],
+  "Yere Düştüğünüzde: Beton Zemin ve Saldırı Riski": [
+    "When you fall: concrete surfaces and attack risks",
+    "En cas de chute : sol en béton et risque d’agression",
+    "Bei einem Sturz: Betonboden und Angriffsrisiko"
+  ],
+  "Yerde saldırı, baş-boyun yaralanması, güvenli çıkış ve saldırının olası amaçları.": [
+    "Ground attacks, head and neck injury, safe exit and possible motives.",
+    "Agressions au sol, blessures à la tête et au cou, sortie sûre et motivations possibles.",
+    "Angriffe am Boden, Kopf- und Halsverletzungen, sicherer Rückzug und mögliche Motive."
+  ],
+  "Afyonkarahisar Saldırısı: Tehdit Anında Ne Yapmalı?": [
+    "Afyonkarahisar attack: what to do when threatened",
+    "Agression à Afyonkarahisar : comment réagir face à une menace ?",
+    "Angriff in Afyonkarahisar: Was bei Bedrohung tun?"
+  ],
+  "Silahlı tehditte güvenli kaçış, sakin iletişim, siper ve 112 adımları.": [
+    "Safe escape, calm communication, cover and calling 112 during an armed threat.",
+    "Fuite sûre, communication calme, mise à couvert et appel au 112 face à une menace armée.",
+    "Sicherer Rückzug, ruhige Kommunikation, Deckung und Notruf 112 bei bewaffneter Bedrohung."
+  ],
+  "Kalabalık Ortamda Acil Çıkış Planı": [
+    "Emergency exit planning in crowded places",
+    "Plan de sortie d’urgence dans les lieux fréquentés",
+    "Notausgangsplanung in Menschenmengen"
+  ],
+  "Sinema, iş yeri, ev ve etkinlik için çıkışları önceden belirleme rehberi.": [
+    "A guide to identifying exits in advance at cinemas, workplaces, homes and events.",
+    "Guide pour repérer les sorties à l’avance au cinéma, au travail, à la maison et lors d’événements.",
+    "Leitfaden zum frühzeitigen Erkennen von Ausgängen in Kino, Arbeitsplatz, Zuhause und bei Veranstaltungen."
+  ],
+  "Kadın Güvenliği": [
+    "Women’s safety",
+    "Sécurité des femmes",
+    "Sicherheit von Frauen"
+  ],
+  "Kadınlar İçin Kapkaç ve Sokakta Güvenlik": [
+    "Snatch theft and street safety for women",
+    "Vols à l’arraché et sécurité des femmes dans la rue",
+    "Handtaschenraub und Straßensicherheit für Frauen"
+  ],
+  "WOMEN DEFENSE • EĞİTİM REHBERİ": [
+    "WOMEN’S DEFENCE • TRAINING GUIDE",
+    "DÉFENSE DES FEMMES • GUIDE DE FORMATION",
+    "FRAUENSELBSTVERTEIDIGUNG • TRAININGSLEITFADEN"
+  ],
+  "Women Defense: Kadın Savunmasında Araç Güvenliği ve Şiddeti Önleme": [
+    "Women’s defence: vehicle safety and violence prevention",
+    "Défense des femmes : sécurité automobile et prévention des violences",
+    "Frauenselbstverteidigung: Fahrzeugsicherheit und Gewaltprävention"
+  ],
+  "Araç güvenliği, şiddeti önleme, resmî yardım kanalları ve kadınlara yönelik workshop çalışmaları.": [
+    "Vehicle safety, violence prevention, official support channels and workshops for women.",
+    "Sécurité automobile, prévention des violences, dispositifs officiels d’aide et ateliers pour femmes.",
+    "Fahrzeugsicherheit, Gewaltprävention, offizielle Hilfsangebote und Workshops für Frauen."
+  ],
+  "Teknik Eğitim": [
+    "Technical training",
+    "Formation technique",
+    "Techniktraining"
+  ],
+  "Kontrollü çalışma, eğitmen sorumluluğu ve yaralanmaları önleme.": [
+    "Controlled practice, instructor responsibility and injury prevention.",
+    "Pratique contrôlée, responsabilité de l’instructeur et prévention des blessures.",
+    "Kontrolliertes Üben, Verantwortung der Lehrkraft und Verletzungsprävention."
+  ],
+  "Krav Maga Türk Programının Amaçları ve Kazanımları": [
+    "Aims and learning outcomes of the Krav Maga Türk programme",
+    "Objectifs et acquis du programme Krav Maga Türk",
+    "Ziele und Lernergebnisse des Krav Maga Türk Programms"
+  ],
+  "Dokuz başlıkta eğitim hedefleri ve güvenli gelişim.": [
+    "Training objectives and safe development across nine areas.",
+    "Objectifs de formation et progression sûre en neuf thèmes.",
+    "Trainingsziele und sichere Entwicklung in neun Bereichen."
+  ],
+  "Yere Düştüğümüzde Nasıl Kalkmalıyız? Beton Zeminde Güvenli Kalkış": [
+    "How to get up after a fall: safety on concrete",
+    "Comment se relever après une chute : sécurité sur béton",
+    "Wie steht man nach einem Sturz sicher auf Beton auf?"
+  ],
+  "Baş ve boyun koruması, kalça kaslarının rolü ve kontrollü kalkış.": [
+    "Head and neck protection, the role of hip muscles and controlled recovery.",
+    "Protection de la tête et du cou, rôle des muscles de la hanche et relevé contrôlé.",
+    "Schutz von Kopf und Hals, Rolle der Hüftmuskulatur und kontrolliertes Aufstehen."
+  ],
+  "Krav Maga Dirsek Vuruşları: Dikey ve Yatay Teknikler, Güvenli Eğitim": [
+    "Krav Maga elbow strikes: vertical and horizontal techniques and safe training",
+    "Coups de coude en Krav Maga : techniques verticales et horizontales, formation sûre",
+    "Krav-Maga-Ellenbogenschläge: vertikale und horizontale Techniken und sicheres Training"
+  ],
+  "Tablo 11.2, dikey ve yatay dirsekler, yakın mesafe farkındalığı ve sınıf güvenliği.": [
+    "Table 11.2, vertical and horizontal elbow movements, close-range awareness and class safety.",
+    "Tableau 11.2, mouvements de coude verticaux et horizontaux, vigilance à courte distance et sécurité en cours.",
+    "Tabelle 11.2, vertikale und horizontale Ellenbogenbewegungen, Aufmerksamkeit im Nahbereich und Sicherheit im Unterricht."
+  ],
+  "Kolluk ve Özel Güvenlik": [
+    "Law enforcement and private security",
+    "Forces de l’ordre et sécurité privée",
+    "Strafverfolgung und private Sicherheit"
+  ],
+  "Kolluk Kuvvetleri ve Özel Güvenlik İçin Krav Maga Eğitimi": [
+    "Krav Maga training for law enforcement and private security",
+    "Formation Krav Maga pour les forces de l’ordre et la sécurité privée",
+    "Krav-Maga-Training für Strafverfolgung und private Sicherheit"
+  ],
+  "5188 sayılı Kanun, mesafe yönetimi, 10–20–30 derslik programlar ve görev odaklı senaryo eğitimleri.": [
+    "Law No. 5188, distance management, 10–20–30 lesson programmes and duty-oriented scenarios.",
+    "Loi n° 5188, gestion de la distance, programmes de 10–20–30 cours et scénarios adaptés aux missions.",
+    "Gesetz Nr. 5188, Distanzmanagement, Programme mit 10–20–30 Stunden und einsatzbezogene Szenarien."
+  ],
+  "Çocuk ve Okul Güvenliği": [
+    "Child and school safety",
+    "Sécurité des enfants et des écoles",
+    "Kinder- und Schulsicherheit"
+  ],
+  "Çocuklar İçin Yangın Güvenliği": [
+    "Fire safety for children",
+    "Sécurité incendie pour les enfants",
+    "Brandschutz für Kinder"
+  ],
+  "Dumanlı ortamda alçaktan ilerleme, aile kaçış planı, tahliye ve 112 için temel kurallar.": [
+    "Basic guidance on staying low in smoke, family escape planning, evacuation and calling 112.",
+    "Principes de base : rester bas en présence de fumée, préparer un plan familial, évacuer et appeler le 112.",
+    "Grundregeln zu tiefem Fortbewegen bei Rauch, Fluchtplan der Familie, Evakuierung und Notruf 112."
+  ],
+  "Okul Güvenliği: Özel Eğitimli Güvenlik": [
+    "School safety: specially trained security",
+    "Sécurité scolaire : personnel spécialement formé",
+    "Schulsicherheit: speziell geschultes Sicherheitspersonal"
+  ],
+  "Güvenlik personelinin eğitimi, risk analizi ve okul ortamındaki rolü.": [
+    "Security personnel training, risk analysis and their role in schools.",
+    "Formation du personnel de sécurité, analyse des risques et rôle en milieu scolaire.",
+    "Ausbildung des Sicherheitspersonals, Risikoanalyse und seine Rolle im Schulumfeld."
+  ],
+  "Akademi Haberleri ve Eğitim": [
+    "Academy news and training",
+    "Actualités de l’académie et formation",
+    "Akademienachrichten und Ausbildung"
+  ],
+  "KMT Akıllı Eğitim Sistemi: İnteraktif Video": [
+    "KMT smart learning system: interactive video",
+    "Système de formation intelligent KMT : vidéo interactive",
+    "KMT Smart-Lernsystem: interaktives Video"
+  ],
+  "Bölüm seçimi, yavaş çekim, Türkçe/İngilizce teknik başlıkları ve kaldığınız yerden devam etme.": [
+    "Chapter selection, slow motion, Turkish/English technical titles and resume playback.",
+    "Sélection des chapitres, ralenti, titres techniques turcs/anglais et reprise de lecture.",
+    "Kapitelauswahl, Zeitlupe, türkische/englische Technikbezeichnungen und Fortsetzen der Wiedergabe."
+  ],
+  "Online Eğitimlerimiz 27 Ülkede": [
+    "Our online training in 27 countries",
+    "Nos formations en ligne dans 27 pays",
+    "Unser Online-Training in 27 Ländern"
+  ],
+  "2.058 öğrencinin bulunduğu 27 ülkenin haritası ve tam listesi.": [
+    "A map and list of 27 countries with 2,058 students.",
+    "Une carte et la liste de 27 pays comptant 2 058 élèves.",
+    "Karte und Liste von 27 Ländern mit 2.058 Teilnehmenden."
+  ],
+  "Krav Maga Türk: Yeni Kitaba İlk Bakış": [
+    "Krav Maga Türk: a first look at the new book",
+    "Krav Maga Türk : premier aperçu du nouveau livre",
+    "Krav Maga Türk: ein erster Blick ins neue Buch"
+  ],
+  "Görsel destekli eğitim rehberine ve bölüm ön izlemesine göz atın.": [
+    "Explore the illustrated training guide and chapter preview.",
+    "Découvrez le guide de formation illustré et un aperçu des chapitres.",
+    "Entdecken Sie den bebilderten Trainingsleitfaden und eine Kapitelvorschau."
+  ],
+  "Krav Maga Dünyasında Ekim 2026": [
+    "Krav Maga around the world in October 2026",
+    "Le Krav Maga dans le monde en octobre 2026",
+    "Krav Maga weltweit im Oktober 2026"
+  ],
+  "Uluslararası seminerler, eğitmen gelişimi, kriz önleme ve çocuk güvenliği.": [
+    "International seminars, instructor development, crisis prevention and child safety.",
+    "Séminaires internationaux, développement des instructeurs, prévention des crises et sécurité des enfants.",
+    "Internationale Seminare, Trainerentwicklung, Krisenprävention und Kindersicherheit."
+  ],
+  "Güvenlik ve Eğitim Rehberleri": [
+    "Safety and training guides",
+    "Guides de sécurité et de formation",
+    "Sicherheits- und Trainingsratgeber"
+  ],
+  "KONU BAŞLIKLARI": [
+    "TOPICS",
+    "THÈMES",
+    "THEMEN"
+  ],
+  "Güvenlik ve eğitim rehberleri": [
+    "Safety and training guides",
+    "Guides de sécurité et de formation",
+    "Sicherheits- und Trainingsratgeber"
+  ],
+  "İlgilendiğiniz güvenlik ve eğitim konusuna aşağıdaki rehberlerden ulaşabilirsiniz.": [
+    "Find safety and training topics in the guides below.",
+    "Retrouvez les sujets de sécurité et de formation dans les guides ci-dessous.",
+    "Finden Sie Sicherheits- und Ausbildungsthemen in den folgenden Ratgebern."
+  ],
+  "Güvenlik Personeli İçin Farkındalık": [
+    "Awareness for security personnel",
+    "Vigilance pour le personnel de sécurité",
+    "Aufmerksamkeit für Sicherheitspersonal"
+  ],
+  "Mesafe, risk değerlendirmesi, görev güvenliği ve kontrollü müdahale yaklaşımı.": [
+    "Distance, risk assessment, duty safety and controlled intervention.",
+    "Distance, évaluation des risques, sécurité en service et intervention contrôlée.",
+    "Distanz, Risikobewertung, Sicherheit im Dienst und kontrolliertes Eingreifen."
+  ],
+  "Yakın Koruma Eğitimleri": [
+    "Close-protection training",
+    "Formations en protection rapprochée",
+    "Personenschutztraining"
+  ],
+  "CPO eğitim yapısı, yakın koruma prensipleri ve görev ortamına uyarlanmış çalışma başlıkları.": [
+    "CPO training structure, close-protection principles and duty-oriented topics.",
+    "Structure de formation CPO, principes de protection rapprochée et thèmes adaptés aux missions.",
+    "CPO-Ausbildungsstruktur, Personenschutzgrundsätze und einsatzbezogene Themen."
+  ],
+  "EĞİTİM İÇERİĞİ": [
+    "TRAINING CONTENT",
+    "CONTENU DE FORMATION",
+    "AUSBILDUNGSINHALTE"
+  ],
+  "Eğitim Merkezi": [
+    "Training centre",
+    "Centre de formation",
+    "Ausbildungszentrum"
+  ],
+  "Grup eğitimleri, özel ders, çocuk eğitimi, seviye ve CPO içeriklerine açılan ortak eğitim merkezi.": [
+    "A shared training centre linking group, private, children’s, level and CPO content.",
+    "Centre de formation donnant accès aux contenus collectifs, particuliers, enfants, niveaux et CPO.",
+    "Gemeinsames Ausbildungszentrum für Gruppen-, Einzel-, Kinder-, Stufen- und CPO-Inhalte."
+  ],
+  "BASIN & MEDYA": [
+    "PRESS & MEDIA",
+    "PRESSE ET MÉDIAS",
+    "PRESSE UND MEDIEN"
+  ],
+  "Televizyon, haber ve medya çalışmalarından seçilmiş kayıtlar.": [
+    "Selected television, news and media records.",
+    "Sélection d’archives télévisées et médiatiques.",
+    "Ausgewählte Fernseh-, Nachrichten- und Medienbeiträge."
+  ],
+  "Kurumsal Çalışmalar ve Referanslar": [
+    "Corporate work and references",
+    "Activités institutionnelles et références",
+    "Arbeit mit Organisationen und Referenzen"
+  ],
+  "Güvenlik, eğitim ve danışmanlık alanlarında geçmiş kurumsal çalışma kayıtları.": [
+    "Records of previous corporate work in security, training and consulting.",
+    "Archives d’activités passées en sécurité, formation et conseil auprès des organisations.",
+    "Aufzeichnungen früherer Arbeit mit Organisationen in Sicherheit, Ausbildung und Beratung."
+  ],
+  "ONLINE AKADEMİ": [
+    "ONLINE ACADEMY",
+    "ACADÉMIE EN LIGNE",
+    "ONLINE-AKADEMIE"
+  ],
+  "Dijital Eğitim Modeli": [
+    "Digital training model",
+    "Modèle de formation numérique",
+    "Digitales Ausbildungsmodell"
+  ],
+  "Video eğitim, öğrenci paneli ve takip edilebilir online eğitim yapısı.": [
+    "Video training, a student panel and trackable online learning.",
+    "Formation vidéo, espace élève et suivi de l’apprentissage en ligne.",
+    "Videotraining, Schülerbereich und nachvollziehbares Online-Lernen."
+  ],
+  "Kategoriler": [
+    "Categories",
+    "Catégories",
+    "Kategorien"
+  ],
+  "KATEGORİLER": [
+    "CATEGORIES",
+    "CATÉGORIES",
+    "KATEGORIEN"
+  ],
+  "İçeriğe konu üzerinden ulaşın": [
+    "Browse content by topic",
+    "Parcourir les contenus par thème",
+    "Inhalte nach Thema durchsuchen"
+  ],
+  "Çocuk Güvenliği": [
+    "Child safety",
+    "Sécurité des enfants",
+    "Kindersicherheit"
+  ],
+  "GÜNCEL BLOG · 27 ARALIK 2026": [
+    "LATEST BLOG · 27 DECEMBER 2026",
+    "BLOG RÉCENT · 27 DÉCEMBRE 2026",
+    "AKTUELLER BLOG · 27 DEZEMBER 2026"
+  ],
+  "8 yazı": [
+    "8 articles",
+    "8 articles",
+    "8 Artikel"
+  ],
+  "GÜVENLİK • 24 ARALIK 2026": [
+    "SAFETY • 24 DECEMBER 2026",
+    "SÉCURITÉ • 24 DÉCEMBRE 2026",
+    "SICHERHEIT • 24 DEZEMBER 2026"
+  ],
+  "GÜVENLİK • 12 ARALIK 2026": [
+    "SAFETY • 12 DECEMBER 2026",
+    "SÉCURITÉ • 12 DÉCEMBRE 2026",
+    "SICHERHEIT • 12 DEZEMBER 2026"
+  ],
+  "GÜVENLİK REHBERİ • 29 KASIM 2026": [
+    "SAFETY GUIDE • 29 NOVEMBER 2026",
+    "GUIDE DE SÉCURITÉ • 29 NOVEMBRE 2026",
+    "SICHERHEITSLEITFADEN • 29 NOVEMBER 2026"
+  ],
+  "KİŞİSEL GÜVENLİK • 15 ARALIK 2026": [
+    "PERSONAL SAFETY • 15 DECEMBER 2026",
+    "SÉCURITÉ PERSONNELLE • 15 DÉCEMBRE 2026",
+    "PERSÖNLICHE SICHERHEIT • 15 DEZEMBER 2026"
+  ],
+  "KİŞİSEL GÜVENLİK • 25 KASIM 2026": [
+    "PERSONAL SAFETY • 25 NOVEMBER 2026",
+    "SÉCURITÉ PERSONNELLE • 25 NOVEMBRE 2026",
+    "PERSÖNLICHE SICHERHEIT • 25 NOVEMBER 2026"
+  ],
+  "KİŞİSEL GÜVENLİK • 18 KASIM 2026": [
+    "PERSONAL SAFETY • 18 NOVEMBER 2026",
+    "SÉCURITÉ PERSONNELLE • 18 NOVEMBRE 2026",
+    "PERSÖNLICHE SICHERHEIT • 18 NOVEMBER 2026"
+  ],
+  "GÜVENLİK REHBERİ • 8 KASIM 2026": [
+    "SAFETY GUIDE • 8 NOVEMBER 2026",
+    "GUIDE DE SÉCURITÉ • 8 NOVEMBRE 2026",
+    "SICHERHEITSLEITFADEN • 8 NOVEMBER 2026"
+  ],
+  "GÜVENLİK REHBERİ • 27 EKİM 2026": [
+    "SAFETY GUIDE • 27 OCTOBER 2026",
+    "GUIDE DE SÉCURITÉ • 27 OCTOBRE 2026",
+    "SICHERHEITSLEITFADEN • 27 OKTOBER 2026"
+  ],
+  "2 yazı": [
+    "2 articles",
+    "2 articles",
+    "2 Artikel"
+  ],
+  "GÜVENLİK • 7 ARALIK 2026": [
+    "SAFETY • 7 DECEMBER 2026",
+    "SÉCURITÉ • 7 DÉCEMBRE 2026",
+    "SICHERHEIT • 7 DEZEMBER 2026"
+  ],
+  "4 yazı": [
+    "4 articles",
+    "4 articles",
+    "4 Artikel"
+  ],
+  "TEKNİK EĞİTİM • 27 ARALIK 2026": [
+    "TECHNICAL TRAINING • 27 DECEMBER 2026",
+    "FORMATION TECHNIQUE • 27 DÉCEMBRE 2026",
+    "TECHNIKTRAINING • 27 DEZEMBER 2026"
+  ],
+  "TEKNİK EĞİTİM • 25 ARALIK 2026": [
+    "TECHNICAL TRAINING • 25 DECEMBER 2026",
+    "FORMATION TECHNIQUE • 25 DÉCEMBRE 2026",
+    "TECHNIKTRAINING • 25 DEZEMBER 2026"
+  ],
+  "TEKNİK EĞİTİM • 30 KASIM 2026": [
+    "TECHNICAL TRAINING • 30 NOVEMBER 2026",
+    "FORMATION TECHNIQUE • 30 NOVEMBRE 2026",
+    "TECHNIKTRAINING • 30 NOVEMBER 2026"
+  ],
+  "TEKNİK EĞİTİM • 27 KASIM 2026": [
+    "TECHNICAL TRAINING • 27 NOVEMBER 2026",
+    "FORMATION TECHNIQUE • 27 NOVEMBRE 2026",
+    "TECHNIKTRAINING • 27 NOVEMBER 2026"
+  ],
+  "1 yazı": [
+    "1 articles",
+    "1 articles",
+    "1 Artikel"
+  ],
+  "KOLLUK VE ÖZEL GÜVENLİK • 21 KASIM 2026": [
+    "LAW ENFORCEMENT AND PRIVATE SECURITY • 21 NOVEMBER 2026",
+    "FORCES DE L’ORDRE ET SÉCURITÉ PRIVÉE • 21 NOVEMBRE 2026",
+    "STRAFVERFOLGUNG UND PRIVATE SICHERHEIT • 21 NOVEMBER 2026"
+  ],
+  "ÇOCUK GÜVENLİĞİ • 15 KASIM 2026": [
+    "CHILD SAFETY • 15 NOVEMBER 2026",
+    "SÉCURITÉ DES ENFANTS • 15 NOVEMBRE 2026",
+    "KINDERSICHERHEIT • 15 NOVEMBER 2026"
+  ],
+  "OKUL GÜVENLİĞİ • 18 EKİM 2026": [
+    "SCHOOL SAFETY • 18 OCTOBER 2026",
+    "SÉCURITÉ SCOLAIRE • 18 OCTOBRE 2026",
+    "SCHULSICHERHEIT • 18 OKTOBER 2026"
+  ],
+  "DİJİTAL EĞİTİM • 9 KASIM 2026": [
+    "DIGITAL TRAINING • 9 NOVEMBER 2026",
+    "FORMATION NUMÉRIQUE • 9 NOVEMBRE 2026",
+    "DIGITALES TRAINING • 9 NOVEMBER 2026"
+  ],
+  "ONLINE EĞİTİM • 30 EKİM 2026": [
+    "ONLINE TRAINING • 30 OCTOBER 2026",
+    "FORMATION EN LIGNE • 30 OCTOBRE 2026",
+    "ONLINE-TRAINING • 30 OKTOBER 2026"
+  ],
+  "YENİ KİTAP • 20 EKİM 2026": [
+    "NEW BOOK • 20 OCTOBER 2026",
+    "NOUVEAU LIVRE • 20 OCTOBRE 2026",
+    "NEUES BUCH • 20 OKTOBER 2026"
+  ],
+  "DÜNYADAN • 4 EKİM 2026": [
+    "WORLD NEWS • 4 OCTOBER 2026",
+    "ACTUALITÉS DU MONDE • 4 OCTOBRE 2026",
+    "WELTWEIT • 4 OKTOBER 2026"
   ]
 };
