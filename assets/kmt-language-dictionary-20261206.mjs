@@ -733,5 +733,315 @@ export default {
     "Krav Maga Türk considers technical development, professional experience and transparency to be core principles of its training.",
     "Krav Maga Türk considère le développement technique, l’expérience professionnelle et la transparence comme des principes fondamentaux de sa formation.",
     "Krav Maga Türk betrachtet technische Entwicklung, Berufserfahrung und Transparenz als grundlegende Prinzipien seiner Ausbildung."
+  ],
+  "Disiplin. Tecrübe. Kararlılık.": [
+    "Discipline. Experience. Determination.",
+    "Discipline. Expérience. Détermination.",
+    "Disziplin. Erfahrung. Entschlossenheit."
+  ],
+  "Özgeçmiş · 1979’dan Bugüne": [
+    "Biography · From 1979 to today",
+    "Biographie · Depuis 1979",
+    "Werdegang · Seit 1979"
+  ],
+  "ÖZGEÇMİŞ": [
+    "BIOGRAPHY",
+    "BIOGRAPHIE",
+    "WERDEGANG"
+  ],
+  "1979'DAN BUGÜNE": [
+    "FROM 1979 TO TODAY",
+    "DE 1979 À AUJOURD’HUI",
+    "SEIT 1979"
+  ],
+  "SPOR VE YAKIN SAVUNMA": [
+    "SPORT AND CLOSE DEFENCE",
+    "SPORT ET DÉFENSE RAPPROCHÉE",
+    "SPORT UND NAHVERTEIDIGUNG"
+  ],
+  "Spor hayatına 1979 yılında Tae Kwon Do ile başladı. 2. Dan siyah kuşak sahibi ve resmî hakemdir.": [
+    "He began practising Taekwondo in 1979. He holds a second-dan black belt and is an official referee.",
+    "Il a commencé le taekwondo en 1979. Il est ceinture noire 2e dan et arbitre officiel.",
+    "Er begann 1979 mit Taekwondo. Er trägt den schwarzen Gürtel, 2. Dan, und ist offizieller Kampfrichter."
+  ],
+  "1986 yılında Küçükyalı Spor Tıp Enstitüsü'nde, Prof. Hamdi Turgut'tan fizyoterapi eğitimi aldı. Prof. Hamdi Turgut, Marmara Üniversitesi Spor Akademisi'nde eğitmen olarak görev yaptı.": [
+    "In 1986 he received physiotherapy training from Prof. Hamdi Turgut at the Küçükyalı Sports Medicine Institute. Prof. Turgut taught at Marmara University’s sports academy.",
+    "En 1986, il a suivi une formation en physiothérapie auprès du professeur Hamdi Turgut à l’Institut de médecine du sport de Küçükyalı. Le professeur enseignait à l’académie des sports de l’université de Marmara.",
+    "1986 erhielt er am sportmedizinischen Institut Küçükyalı Physiotherapieunterricht bei Prof. Hamdi Turgut. Prof. Turgut lehrte an der Sportakademie der Marmara-Universität."
+  ],
+  "1994 yılında Fransız Yabancı Lejyonu'ndaki hizmet dönemi sırasında CQC (Close Quarters Combat) ile tanıştığını belirtmektedir. Lejyon sonrasında, 1996–1998 yılları arasında 2495 sayılı Kanun kapsamında Sabancı ailesinin yakın koruma görevinde bulunduğunu ifade etmektedir.": [
+    "He states that he encountered close quarters combat (CQC) during his French Foreign Legion service in 1994. He also states that he provided close protection to the Sabancı family from 1996 to 1998 under Law No. 2495.",
+    "Il indique avoir découvert le combat rapproché (CQC) durant son service à la Légion étrangère française en 1994. Il indique également avoir assuré la protection rapprochée de la famille Sabancı de 1996 à 1998 dans le cadre de la loi n° 2495.",
+    "Er gibt an, während seines Dienstes in der französischen Fremdenlegion 1994 mit Close Quarters Combat (CQC) in Berührung gekommen zu sein. Nach eigenen Angaben war er von 1996 bis 1998 gemäß Gesetz Nr. 2495 im Personenschutz der Familie Sabancı tätig."
+  ],
+  "Fransız Yabancı Lejyonu Eski Lejyonerler Bürosunun 5 Kasım 2025 tarihli kurumsal yanıtı, Bülent Çetin'in Lejyon'daki geçmiş hizmetine ilişkin dosya kaydı bulunduğunu teyit etmektedir. Yazışma, hizmet belgesinin düzenlenmesi için ek evrak sürecine işaret etmektedir.": [
+    "An official response dated 5 November 2025 from the French Foreign Legion’s former legionnaires office confirms that a file concerning Bülent Çetin’s past service exists. The correspondence notes that further documents are required to issue a service certificate.",
+    "Une réponse officielle du 5 novembre 2025 du bureau des anciens légionnaires confirme l’existence d’un dossier relatif au service passé de Bülent Çetin. La correspondance indique que des documents supplémentaires sont nécessaires pour établir une attestation de service.",
+    "Eine offizielle Antwort des Büros für ehemalige Fremdenlegionäre vom 5. November 2025 bestätigt das Vorliegen einer Akte zu Bülent Çetins früherem Dienst. Für die Ausstellung einer Dienstbescheinigung sind weitere Unterlagen erforderlich."
+  ],
+  "2025 tarihli yazılı teyit hakkında": [
+    "About the 2025 written confirmation",
+    "À propos de la confirmation écrite de 2025",
+    "Zur schriftlichen Bestätigung von 2025"
+  ],
+  "Fransız Yabancı Lejyonu · Kurumsal Yanıt": [
+    "French Foreign Legion · Official response",
+    "Légion étrangère française · Réponse officielle",
+    "Französische Fremdenlegion · Offizielle Antwort"
+  ],
+  "FRANSIZ YABANCI LEJYONU · TARİHSEL KAYIT": [
+    "FRENCH FOREIGN LEGION · HISTORICAL RECORD",
+    "LÉGION ÉTRANGÈRE FRANÇAISE · ARCHIVES",
+    "FRANZÖSISCHE FREMDENLEGION · HISTORISCHER EINTRAG"
+  ],
+  "5 Kasım 2025 Tarihli Kurumsal Yanıt": [
+    "Official response dated 5 November 2025",
+    "Réponse officielle du 5 novembre 2025",
+    "Offizielle Antwort vom 5. November 2025"
+  ],
+  "Fransız Yabancı Lejyonu İnsan Kaynakları birimine bağlı Eski Lejyonerler Bürosunun (COMLE/DRHLE/BALE) yazılı yanıtında, Bülent Çetin'in geçmişte Lejyon bünyesinde hizmet verdiğine ilişkin dosya bilgisinin bulunduğu belirtilmiştir.": [
+    "The written response from the former legionnaires office (COMLE/DRHLE/BALE) states that a file exists concerning Bülent Çetin’s past Legion service.",
+    "La réponse écrite du bureau des anciens légionnaires (COMLE/DRHLE/BALE) indique qu’un dossier relatif au service passé de Bülent Çetin à la Légion existe.",
+    "Die schriftliche Antwort des Büros für ehemalige Legionäre (COMLE/DRHLE/BALE) bestätigt eine Akte über Bülent Çetins früheren Dienst in der Legion."
+  ],
+  "Yazışmada askerlik durumuna ilişkin resmî belge düzenlenmesi için ek kimlik ve dosya düzenleme evrakı istenmiştir. Bu yanıt, tek başına hizmet tarihini, süresini veya rütbeyi belgelendirmez.": [
+    "Additional identity and file documents were requested to issue an official service document. This response alone does not establish service dates, duration or rank.",
+    "Des pièces d’identité et documents supplémentaires ont été demandés pour établir un document officiel. Cette réponse ne prouve pas à elle seule les dates, la durée du service ou le grade.",
+    "Für ein offizielles Dokument wurden weitere Identitäts- und Aktenunterlagen angefordert. Diese Antwort allein belegt weder Dienstdaten noch Dauer oder Dienstgrad."
+  ],
+  "Yazışma kişisel askerlik dosyası ve kimlik bilgileri içerdiğinden orijinali kamuya açılmamıştır. Açıklama, yalnızca kurumsal yanıtın kapsamını özetler.": [
+    "The original correspondence is not public because it contains personal service and identity information. This text only summarises the scope of the official response.",
+    "La correspondance originale n’est pas publique car elle contient des données personnelles et militaires. Ce texte résume uniquement la portée de la réponse officielle.",
+    "Das Original ist wegen persönlicher Dienst- und Identitätsdaten nicht öffentlich. Dieser Text fasst lediglich den Inhalt der offiziellen Antwort zusammen."
+  ],
+  "Tanıtım Videosu": [
+    "Introduction video",
+    "Vidéo de présentation",
+    "Vorstellungsvideo"
+  ],
+  "TANITIM VİDEOSU": [
+    "INTRODUCTION VIDEO",
+    "VIDÉO DE PRÉSENTATION",
+    "VORSTELLUNGSVIDEO"
+  ],
+  "Krav Maga, yakın savunma ve güvenlik alanındaki çalışmaları tanıtan kısa videoyu izleyin.": [
+    "Watch a short introduction to the work in Krav Maga, close defence and security.",
+    "Découvrez une courte vidéo sur le Krav Maga, la défense rapprochée et la sécurité.",
+    "Sehen Sie ein kurzes Video über Krav Maga, Nahverteidigung und Sicherheit."
+  ],
+  "Krav Maga ve Eğitmenlik": [
+    "Krav Maga and instruction",
+    "Krav Maga et enseignement",
+    "Krav Maga und Trainertätigkeit"
+  ],
+  "KRAV MAGA VE EĞİTMENLİK": [
+    "KRAV MAGA AND INSTRUCTION",
+    "KRAV MAGA ET ENSEIGNEMENT",
+    "KRAV MAGA UND TRAINERTÄTIGKEIT"
+  ],
+  "“Krav Maga” adı altında şekil marka tescili TPE 2007/49875 numarasıyla alınmıştır. Krav Maga Global Security Academy'nin kurucusu ve sahibidir.": [
+    "A figurative trademark under the name “Krav Maga” was registered as TPE 2007/49875. He is the founder and owner of Krav Maga Global Security Academy.",
+    "Une marque figurative sous le nom « Krav Maga » a été enregistrée sous le numéro TPE 2007/49875. Il est fondateur et propriétaire de Krav Maga Global Security Academy.",
+    "Eine Bildmarke unter dem Namen „Krav Maga“ wurde unter TPE 2007/49875 eingetragen. Er ist Gründer und Inhaber der Krav Maga Global Security Academy."
+  ],
+  "Krav Maga alanında Türkiye'de resmî direktörlük görevi yürütmüş; 2016 yılında Krav Maga Global bünyesinde GIC-1 ve GIC-2 instructor eğitimlerini tamamlamıştır.": [
+    "He served as an official Krav Maga director in Türkiye and completed GIC-1 and GIC-2 instructor training with Krav Maga Global in 2016.",
+    "Il a exercé des fonctions de directeur officiel de Krav Maga en Turquie et a suivi les formations d’instructeur GIC-1 et GIC-2 de Krav Maga Global en 2016.",
+    "Er war als offizieller Krav-Maga-Direktor in der Türkei tätig und absolvierte 2016 die Trainerausbildungen GIC-1 und GIC-2 bei Krav Maga Global."
+  ],
+  "Krav Maga çalışmalarında çok sayıda antrenör ve öğrencinin yetişmesine katkıda bulunmuştur. Hâlen İstanbul Kadıköy'deki Krav Maga Türk Akademisi'nde aktif olarak eğitim vermektedir.": [
+    "He has helped train numerous instructors and students and currently teaches at Krav Maga Türk Academy in Kadıköy, Istanbul.",
+    "Il a contribué à former de nombreux entraîneurs et élèves et enseigne actuellement à l’académie Krav Maga Türk à Kadıköy, Istanbul.",
+    "Er hat zur Ausbildung zahlreicher Trainer und Schüler beigetragen und unterrichtet derzeit an der Krav Maga Türk Akademie in Kadıköy, Istanbul."
+  ],
+  "Mesleki Faaliyetler": [
+    "Professional activities",
+    "Activités professionnelles",
+    "Berufliche Tätigkeiten"
+  ],
+  "MESLEKİ FAALİYETLER": [
+    "PROFESSIONAL ACTIVITIES",
+    "ACTIVITÉS PROFESSIONNELLES",
+    "BERUFLICHE TÄTIGKEITEN"
+  ],
+  "DENEYİM": [
+    "EXPERIENCE",
+    "EXPÉRIENCE",
+    "ERFAHRUNG"
+  ],
+  "Saha Müdürü / Altunizade": [
+    "Field manager / Altunizade",
+    "Responsable de terrain / Altunizade",
+    "Einsatzleiter / Altunizade"
+  ],
+  "Güvenlik Danışmanlığı": [
+    "Security consulting",
+    "Conseil en sécurité",
+    "Sicherheitsberatung"
+  ],
+  "Denetim Müdürü": [
+    "Inspection manager",
+    "Responsable du contrôle",
+    "Kontrollleiter"
+  ],
+  "Operasyon Müdürü": [
+    "Operations manager",
+    "Responsable des opérations",
+    "Einsatzleiter"
+  ],
+  "NATO Zirvesi": [
+    "NATO Summit",
+    "Sommet de l’OTAN",
+    "NATO-Gipfel"
+  ],
+  "Başbakanlık ve Dışişleri Bakanlığı Koruma Hizmetleri": [
+    "Protection services for the Prime Ministry and Ministry of Foreign Affairs",
+    "Services de protection pour le Premier ministère et le ministère des Affaires étrangères",
+    "Schutzdienste für das Amt des Ministerpräsidenten und das Außenministerium"
+  ],
+  "Rota Forte Altın Fuarı": [
+    "Rota Forte Gold Fair",
+    "Salon de l’or Rota Forte",
+    "Rota Forte Goldmesse"
+  ],
+  "TPE Marka Tescili": [
+    "TPE trademark registration",
+    "Enregistrement de marque TPE",
+    "TPE-Markeneintragung"
+  ],
+  "12 Khan & Hakem": [
+    "12th Khan & referee",
+    "12e Khan et arbitre",
+    "12. Khan und Kampfrichter"
+  ],
+  "Eğitim ve Faaliyetler": [
+    "Training and activities",
+    "Formations et activités",
+    "Ausbildung und Tätigkeiten"
+  ],
+  "EĞİTİM VE FAALİYETLER": [
+    "TRAINING AND ACTIVITIES",
+    "FORMATIONS ET ACTIVITÉS",
+    "AUSBILDUNG UND TÄTIGKEITEN"
+  ],
+  "KURUMSAL ÇALIŞMALAR": [
+    "CORPORATE WORK",
+    "ACTIVITÉS AUPRÈS DES ORGANISATIONS",
+    "ARBEIT MIT ORGANISATIONEN"
+  ],
+  "Polonya / Türkiye Temsilciliği": [
+    "Poland / Türkiye representation",
+    "Représentation Pologne / Turquie",
+    "Vertretung Polen / Türkei"
+  ],
+  "Su Topu Milli Takımı": [
+    "National water polo team",
+    "Équipe nationale de water-polo",
+    "Wasserball-Nationalmannschaft"
+  ],
+  "Self Defense Eğitmenliği": [
+    "Self-defence instruction",
+    "Enseignement de l’autodéfense",
+    "Selbstverteidigungsunterricht"
+  ],
+  "Hollanda Konsolosluğu": [
+    "Consulate of the Netherlands",
+    "Consulat des Pays-Bas",
+    "Niederländisches Konsulat"
+  ],
+  "Personel Krav Maga Eğitimi": [
+    "Krav Maga training for staff",
+    "Formation Krav Maga pour le personnel",
+    "Krav-Maga-Training für Mitarbeitende"
+  ],
+  "Öğrencilere Krav Maga Eğitimi": [
+    "Krav Maga training for students",
+    "Formation Krav Maga pour les étudiants",
+    "Krav-Maga-Training für Studierende"
+  ],
+  "Kadın Çalışanlara Krav Maga Eğitimi": [
+    "Krav Maga training for women employees",
+    "Formation Krav Maga pour les employées",
+    "Krav-Maga-Training für Mitarbeiterinnen"
+  ],
+  "Çalışanlara Krav Maga Eğitimi": [
+    "Krav Maga training for employees",
+    "Formation Krav Maga pour les employés",
+    "Krav-Maga-Training für Beschäftigte"
+  ],
+  "Belçika Konsolosluğu": [
+    "Belgian Consulate",
+    "Consulat de Belgique",
+    "Belgisches Konsulat"
+  ],
+  "Emniyet Ataşesi Krav Maga Eğitimi": [
+    "Krav Maga training for the security attaché",
+    "Formation Krav Maga pour l’attaché de sécurité",
+    "Krav-Maga-Training für den Sicherheitsattaché"
+  ],
+  "Krav Maga Eğitimi": [
+    "Krav Maga training",
+    "Formation Krav Maga",
+    "Krav-Maga-Training"
+  ],
+  "Krav Maga Combat Eğitimi": [
+    "Krav Maga combat training",
+    "Formation Krav Maga combat",
+    "Krav-Maga-Kampftraining"
+  ],
+  "Çocuk Nörolojisi / Krav Maga Eğitimi": [
+    "Paediatric neurology / Krav Maga training",
+    "Neurologie pédiatrique / formation Krav Maga",
+    "Kinderneurologie / Krav-Maga-Training"
+  ],
+  "Güvenlik ve Yakın Koruma Danışmanlığı": [
+    "Security and close-protection consulting",
+    "Conseil en sécurité et protection rapprochée",
+    "Sicherheits- und Personenschutzberatung"
+  ],
+  "GÜVENLİK VE YAKIN KORUMA DANIŞMANLIĞI": [
+    "SECURITY AND CLOSE-PROTECTION CONSULTING",
+    "CONSEIL EN SÉCURITÉ ET PROTECTION RAPPROCHÉE",
+    "SICHERHEITS- UND PERSONENSCHUTZBERATUNG"
+  ],
+  "PROFESYONEL DENEYİM": [
+    "PROFESSIONAL EXPERIENCE",
+    "EXPÉRIENCE PROFESSIONNELLE",
+    "BERUFSERFAHRUNG"
+  ],
+  "Genel Merkez / Şişli": [
+    "Head office / Şişli",
+    "Siège / Şişli",
+    "Hauptsitz / Şişli"
+  ],
+  "Yakın Koruma, Güvenlik Eğitimi ve Danışmanlık": [
+    "Close protection, security training and consulting",
+    "Protection rapprochée, formation et conseil en sécurité",
+    "Personenschutz, Sicherheitstraining und Beratung"
+  ],
+  "Yakın Koruma Eğitimi ve Güvenlik Danışmanlığı": [
+    "Close-protection training and security consulting",
+    "Formation en protection rapprochée et conseil en sécurité",
+    "Personenschutzausbildung und Sicherheitsberatung"
+  ],
+  "Öne Çıkan İsimler": [
+    "Notable people",
+    "Personnalités",
+    "Bekannte Persönlichkeiten"
+  ],
+  "ÖNE ÇIKAN İSİMLER": [
+    "NOTABLE PEOPLE",
+    "PERSONNALITÉS",
+    "BEKANNTE PERSÖNLICHKEITEN"
+  ],
+  "Krav Maga Türk'ün yıllar içerisindeki çalışmalarında farklı alanlardan tanınmış isimler de yer almıştır.": [
+    "Krav Maga Türk’s activities over the years have included well-known people from different fields.",
+    "Les activités de Krav Maga Türk ont accueilli au fil des ans des personnalités de différents domaines.",
+    "An den Aktivitäten von Krav Maga Türk nahmen im Laufe der Jahre bekannte Persönlichkeiten aus verschiedenen Bereichen teil."
+  ],
+  "PROFİLİ GÖR ↗": [
+    "VIEW PROFILE ↗",
+    "VOIR LE PROFIL ↗",
+    "PROFIL ANSEHEN ↗"
   ]
 };
