@@ -1043,5 +1043,280 @@ export default {
     "VIEW PROFILE ↗",
     "VOIR LE PROFIL ↗",
     "PROFIL ANSEHEN ↗"
+  ],
+  "Yapılan Hata Son Hatadır,": [
+    "A mistake can be the last,",
+    "Une erreur peut être la dernière,",
+    "Ein Fehler kann der letzte sein,"
+  ],
+  "Telafisi Yoktur": [
+    "There may be no second chance",
+    "Il peut être impossible de la réparer",
+    "Es gibt möglicherweise keine zweite Chance"
+  ],
+  "1979’DAN BUGÜNE": [
+    "FROM 1979 TO TODAY",
+    "DE 1979 À AUJOURD’HUI",
+    "SEIT 1979"
+  ],
+  "ÖZEL DERS": [
+    "PRIVATE LESSONS",
+    "COURS PRIVÉS",
+    "PRIVATUNTERRICHT"
+  ],
+  "RANDEVU / İLETİŞİM": [
+    "APPOINTMENTS / CONTACT",
+    "RENDEZ-VOUS / CONTACT",
+    "TERMINE / KONTAKT"
+  ],
+  "ULUSLARARASI": [
+    "INTERNATIONAL",
+    "INTERNATIONAL",
+    "INTERNATIONAL"
+  ],
+  "TEMSİLCİLİK": [
+    "REPRESENTATION",
+    "REPRÉSENTATION",
+    "VERTRETUNG"
+  ],
+  "Global deneyim. Yerel eğitim.": [
+    "Global experience. Local training.",
+    "Expérience internationale. Formation locale.",
+    "Internationale Erfahrung. Lokales Training."
+  ],
+  "Geçmiş dönemlere ait temsilcilik ve iş birliği belgeleri.": [
+    "Representation and partnership records from previous periods.",
+    "Documents relatifs aux représentations et collaborations passées.",
+    "Dokumente zu früheren Vertretungen und Kooperationen."
+  ],
+  "İş Birlikleri": [
+    "Partnerships",
+    "Collaborations",
+    "Kooperationen"
+  ],
+  "Uluslararası Görüşmeler": [
+    "International meetings",
+    "Rencontres internationales",
+    "Internationale Gespräche"
+  ],
+  "Kişisel Arşiv": [
+    "Personal archive",
+    "Archives personnelles",
+    "Persönliches Archiv"
+  ],
+  "Krav Maga Türk Uluslararası İş Birlikleri": [
+    "Krav Maga Türk international partnerships",
+    "Collaborations internationales de Krav Maga Türk",
+    "Internationale Kooperationen von Krav Maga Türk"
+  ],
+  "ULUSLARARASI ÇALIŞMALAR": [
+    "INTERNATIONAL ACTIVITIES",
+    "ACTIVITÉS INTERNATIONALES",
+    "INTERNATIONALE TÄTIGKEITEN"
+  ],
+  "Uluslararası İş Birlikleri": [
+    "International partnerships",
+    "Collaborations internationales",
+    "Internationale Kooperationen"
+  ],
+  "Krav Maga Türk, farklı dönemlerde İsrail ve Avrupa merkezli Krav Maga ve güvenlik kuruluşlarıyla temsilcilik, eğitim ve mesleki iş birliği çalışmaları yürütmüştür.": [
+    "At different times, Krav Maga Türk has worked with Krav Maga and security organisations based in Israel and Europe on representation, training and professional cooperation.",
+    "À différentes périodes, Krav Maga Türk a collaboré avec des organisations de Krav Maga et de sécurité basées en Israël et en Europe dans les domaines de la représentation, de la formation et de la coopération professionnelle.",
+    "Krav Maga Türk hat zu verschiedenen Zeiten mit Krav-Maga- und Sicherheitsorganisationen in Israel und Europa in den Bereichen Vertretung, Ausbildung und berufliche Zusammenarbeit gearbeitet."
+  ],
+  "Bu çalışmalar; Krav Maga eğitmen gelişimi, teknik bilgi paylaşımı, uluslararası eğitim programları ve güvenlik eğitimi alanlarında edinilen deneyimlerin Türkiye'deki eğitim çalışmalarına aktarılmasına katkı sağlamıştır.": [
+    "These activities helped bring experience in instructor development, technical knowledge sharing, international training programmes and security education to training in Türkiye.",
+    "Ces activités ont contribué à transmettre aux formations en Turquie l’expérience acquise dans le développement des instructeurs, le partage technique, les programmes internationaux et la formation à la sécurité.",
+    "Diese Arbeit trug dazu bei, Erfahrungen aus Trainerentwicklung, technischem Wissensaustausch, internationalen Ausbildungsprogrammen und Sicherheitsausbildung in die Ausbildung in der Türkei einzubringen."
+  ],
+  "Uluslararası Temsilcilik ve İş Birlikleri": [
+    "International representation and partnerships",
+    "Représentation et collaborations internationales",
+    "Internationale Vertretung und Kooperationen"
+  ],
+  "KRONOLOJİ": [
+    "CHRONOLOGY",
+    "CHRONOLOGIE",
+    "CHRONOLOGIE"
+  ],
+  "Krav Maga Türk'ün farklı dönemlerde yürüttüğü uluslararası eğitim ve temsilcilik çalışmalarından seçilmiş kayıtlar.": [
+    "Selected records of Krav Maga Türk’s international training and representation activities over the years.",
+    "Sélection d’archives des activités internationales de formation et de représentation de Krav Maga Türk.",
+    "Ausgewählte Nachweise internationaler Ausbildungs- und Vertretungsarbeit von Krav Maga Türk aus verschiedenen Jahren."
+  ],
+  "İSRAİL": [
+    "ISRAEL",
+    "ISRAËL",
+    "ISRAEL"
+  ],
+  "KMG İsrail merkezinin 2014 tarihli yazışmaları, Bülent Çetin'in Türkiye temsilcisi olarak tanındığını belgelemektedir.": [
+    "Correspondence from KMG’s Israel headquarters in 2014 documents that Bülent Çetin was recognised as its representative in Türkiye.",
+    "Des courriers du siège israélien de KMG datant de 2014 attestent que Bülent Çetin était reconnu comme représentant en Turquie.",
+    "Korrespondenz der KMG-Zentrale in Israel aus dem Jahr 2014 dokumentiert die Anerkennung Bülent Çetins als Vertreter in der Türkei."
+  ],
+  "2016–2018 yıllarında eğitmen gelişimi, teknik eğitimler ve uluslararası programlar kapsamında çalışmalar yürütülmüştür.": [
+    "From 2016 to 2018, activities covered instructor development, technical training and international programmes.",
+    "De 2016 à 2018, les activités ont porté sur le développement des instructeurs, la formation technique et les programmes internationaux.",
+    "Von 2016 bis 2018 umfassten die Tätigkeiten Trainerentwicklung, technische Ausbildung und internationale Programme."
+  ],
+  "2014 tarihli KMG belgelerini incele": [
+    "View the 2014 KMG documents",
+    "Consulter les documents KMG de 2014",
+    "KMG-Dokumente von 2014 ansehen"
+  ],
+  "2014 Tarihli Temsilcilik Yazışmaları": [
+    "Representation correspondence from 2014",
+    "Correspondance de représentation de 2014",
+    "Vertretungskorrespondenz von 2014"
+  ],
+  "KMG İSRAİL MERKEZİ · TARİHSEL KAYITLAR": [
+    "KMG ISRAEL HEADQUARTERS · HISTORICAL RECORDS",
+    "SIÈGE KMG ISRAËL · ARCHIVES",
+    "KMG-ZENTRALE ISRAEL · HISTORISCHE UNTERLAGEN"
+  ],
+  "Bülent Çetin'in Krav Maga Global (KMG) ile Türkiye'deki temsilcilik geçmişi, KMG İsrail merkezinin 2014 tarihli yazışmalarıyla belgelenmektedir. Aşağıda kişisel bilgilerden arındırılmış kısa alıntılar yer alır.": [
+    "Bülent Çetin’s past representation of Krav Maga Global (KMG) in Türkiye is documented by correspondence from KMG’s Israel headquarters in 2014. Short excerpts with personal information removed appear below.",
+    "La représentation passée de Krav Maga Global (KMG) en Turquie par Bülent Çetin est documentée par des courriers du siège israélien de KMG datant de 2014. De courts extraits expurgés de données personnelles figurent ci-dessous.",
+    "Die frühere Vertretung von Krav Maga Global (KMG) in der Türkei durch Bülent Çetin ist durch Korrespondenz der KMG-Zentrale in Israel aus dem Jahr 2014 belegt. Es folgen kurze, um persönliche Daten bereinigte Auszüge."
+  ],
+  "BELGE 01": [
+    "DOCUMENT 01",
+    "DOCUMENT 01",
+    "DOKUMENT 01"
+  ],
+  "BELGE 02": [
+    "DOCUMENT 02",
+    "DOCUMENT 02",
+    "DOKUMENT 02"
+  ],
+  "BELGE 03": [
+    "DOCUMENT 03",
+    "DOCUMENT 03",
+    "DOKUMENT 03"
+  ],
+  "Türkiye temsilciliğinin açık teyidi": [
+    "Explicit confirmation of representation in Türkiye",
+    "Confirmation explicite de la représentation en Turquie",
+    "Ausdrückliche Bestätigung der Vertretung in der Türkei"
+  ],
+  "KMG web sitesindeki Türkiye kaydı": [
+    "Türkiye listing on the KMG website",
+    "Inscription de la Turquie sur le site KMG",
+    "Türkei-Eintrag auf der KMG-Website"
+  ],
+  "Director üyelik aktivasyonu": [
+    "Director membership activation",
+    "Activation de l’adhésion Director",
+    "Aktivierung der Director-Mitgliedschaft"
+  ],
+  "Yazışma alıntısını incele": [
+    "View correspondence excerpt",
+    "Voir l’extrait de correspondance",
+    "Korrespondenzauszug ansehen"
+  ],
+  "KMG · KURUMSAL YAZIŞMA ALINTISI": [
+    "KMG · OFFICIAL CORRESPONDENCE EXCERPT",
+    "KMG · EXTRAIT DE CORRESPONDANCE OFFICIELLE",
+    "KMG · AUSZUG AUS OFFIZIELLER KORRESPONDENZ"
+  ],
+  "Tarih": [
+    "Date",
+    "Date",
+    "Datum"
+  ],
+  "Konu": [
+    "Subject",
+    "Objet",
+    "Betreff"
+  ],
+  "Gönderen": [
+    "From",
+    "Expéditeur",
+    "Absender"
+  ],
+  "Türkçe özet:": [
+    "Turkish summary:",
+    "Résumé en turc :",
+    "Türkische Zusammenfassung:"
+  ],
+  "KMG yetkilisi Bülent Çetin'i Türkiye'deki KMG temsilcisi olarak tanıtmıştır.": [
+    "A KMG representative introduced Bülent Çetin as KMG’s representative in Türkiye.",
+    "Un responsable KMG a présenté Bülent Çetin comme représentant de KMG en Turquie.",
+    "Ein KMG-Vertreter stellte Bülent Çetin als KMG-Vertreter in der Türkei vor."
+  ],
+  "KMG sitesinde Türkiye bayrağı ile Bülent Çetin'in iletişim ve web sitesi bilgilerinin yer aldığı bildirilmiştir.": [
+    "The message states that the Turkish flag and Bülent Çetin’s contact and website details appeared on the KMG website.",
+    "Le message indique que le drapeau turc ainsi que les coordonnées et le site de Bülent Çetin figuraient sur le site KMG.",
+    "Die Nachricht besagt, dass die türkische Flagge sowie Bülent Çetins Kontakt- und Website-Angaben auf der KMG-Website erschienen."
+  ],
+  "Bülent Çetin'in Director düzeyindeki çevrim içi platform üyeliği etkinleştirilmiştir.": [
+    "Bülent Çetin’s Director-level online platform membership was activated.",
+    "L’adhésion de Bülent Çetin à la plateforme en ligne au niveau Director a été activée.",
+    "Bülent Çetins Online-Plattformmitgliedschaft auf Director-Ebene wurde aktiviert."
+  ],
+  "Orijinal e-postalar özel arşivde saklanmaktadır. Üçüncü kişilere ait iletişim bilgileri, özel e-posta adresleri ve hesap erişim bilgileri yayımlanmamıştır. Kayıtlar tarihsel niteliktedir; bugünkü KMG yetki veya sertifika statüsünü kanıtlamaz.": [
+    "The original emails are kept in a private archive. Third-party contact details, private email addresses and account credentials are not published. These records are historical and do not establish current KMG authorisation or certification.",
+    "Les e-mails originaux sont conservés dans des archives privées. Les coordonnées de tiers, adresses privées et accès aux comptes ne sont pas publiés. Ces documents sont historiques et ne prouvent pas un statut actuel d’autorisation ou de certification KMG.",
+    "Die Original-E-Mails werden privat archiviert. Kontaktdaten Dritter, private E-Mail-Adressen und Zugangsdaten werden nicht veröffentlicht. Die Unterlagen sind historisch und belegen keine aktuelle KMG-Berechtigung oder Zertifizierung."
+  ],
+  "ULUSLARARASI DENEYİM": [
+    "INTERNATIONAL EXPERIENCE",
+    "EXPÉRIENCE INTERNATIONALE",
+    "INTERNATIONALE ERFAHRUNG"
+  ],
+  "2014–2020: Belgelenmiş Uluslararası Yazışmalar": [
+    "2014–2020: Documented international correspondence",
+    "2014–2020 : correspondance internationale documentée",
+    "2014–2020: Dokumentierte internationale Korrespondenz"
+  ],
+  "Uluslararası Deneyimin Eğitime Aktarılması": [
+    "Bringing international experience into training",
+    "Intégrer l’expérience internationale à la formation",
+    "Internationale Erfahrung in die Ausbildung einbringen"
+  ],
+  "EĞİTİM YAKLAŞIMI": [
+    "TRAINING APPROACH",
+    "APPROCHE PÉDAGOGIQUE",
+    "AUSBILDUNGSANSATZ"
+  ],
+  "Uluslararası temsilcilik ve eğitim çalışmaları sırasında edinilen teknik bilgi ve mesleki deneyimler, Krav Maga Türk eğitim sisteminin gelişimine katkı sağlamıştır.": [
+    "Technical knowledge and professional experience gained through international representation and training contributed to the development of the Krav Maga Türk training system.",
+    "Les connaissances techniques et l’expérience professionnelle acquises lors des activités internationales ont contribué au développement du système de formation Krav Maga Türk.",
+    "Technisches Wissen und berufliche Erfahrung aus internationaler Vertretungs- und Ausbildungsarbeit trugen zur Entwicklung des Ausbildungssystems von Krav Maga Türk bei."
+  ],
+  "Çalışmalarımızda gerçek yaşam koşullarına uygun yakın savunma, kişisel güvenlik, eğitmen gelişimi ve güvenlik eğitimi yaklaşımı esas alınmaktadır.": [
+    "Our work focuses on close defence suited to real-life conditions, personal safety, instructor development and security training.",
+    "Notre approche privilégie la défense rapprochée adaptée aux situations réelles, la sécurité personnelle, le développement des instructeurs et la formation à la sécurité.",
+    "Unsere Arbeit konzentriert sich auf alltagsnahe Nahverteidigung, persönliche Sicherheit, Trainerentwicklung und Sicherheitsausbildung."
+  ],
+  "KAYIT SORGULAMA": [
+    "RECORD LOOKUP",
+    "CONSULTATION DES REGISTRES",
+    "REGISTERABFRAGE"
+  ],
+  "KAYIT VE SORGULAMA": [
+    "REGISTRATION AND LOOKUP",
+    "INSCRIPTION ET CONSULTATION",
+    "REGISTRIERUNG UND ABFRAGE"
+  ],
+  "Krav Maga Türk diploma ve sicil kayıtları, kayıt sorgulama sistemi üzerinden kontrol edilebilir.": [
+    "Krav Maga Türk diploma and registration records can be checked using the record lookup system.",
+    "Les diplômes et inscriptions Krav Maga Türk peuvent être vérifiés au moyen du système de consultation des registres.",
+    "Diplome und Registereinträge von Krav Maga Türk können über das Abfragesystem geprüft werden."
+  ],
+  "TEMSİLCİLİK VE EĞİTMENCİ SORGU": [
+    "REPRESENTATIVE AND INSTRUCTOR LOOKUP",
+    "RECHERCHE DE REPRÉSENTANT ET D’INSTRUCTEUR",
+    "VERTRETER- UND TRAINERSUCHE"
+  ],
+  "Uluslararası Deneyim · Yerel Eğitim": [
+    "International experience · Local training",
+    "Expérience internationale · Formation locale",
+    "Internationale Erfahrung · Lokales Training"
+  ],
+  "Krav Maga Türk, farklı dönemlerde edinilen uluslararası eğitim ve güvenlik deneyimini Türkiye'deki eğitim çalışmalarına aktarmaktadır.": [
+    "Krav Maga Türk brings international training and security experience gained over time into its training activities in Türkiye.",
+    "Krav Maga Türk transmet dans ses formations en Turquie l’expérience internationale acquise au fil du temps en matière de formation et de sécurité.",
+    "Krav Maga Türk bringt über die Jahre gewonnene internationale Ausbildungs- und Sicherheitserfahrung in seine Ausbildungsarbeit in der Türkei ein."
   ]
 };
