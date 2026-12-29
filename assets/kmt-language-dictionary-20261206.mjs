@@ -3248,5 +3248,375 @@ export default {
     "Contact information",
     "Coordonnées",
     "Kontaktinformationen"
+  ],
+  "ÇOCUK": [
+    "CHILDREN",
+    "ENFANTS",
+    "KINDER"
+  ],
+  "Güvenle büyü. Kendine inan.": [
+    "Grow safely. Believe in yourself.",
+    "Grandir en sécurité. Croire en soi.",
+    "Sicher aufwachsen. An dich glauben."
+  ],
+  "Özgüven. Farkındalık. Disiplin.": [
+    "Confidence. Awareness. Discipline.",
+    "Confiance. Vigilance. Discipline.",
+    "Selbstvertrauen. Aufmerksamkeit. Disziplin."
+  ],
+  "Ders İçin Bilgi Al": [
+    "Ask about classes",
+    "Renseignements sur les cours",
+    "Kursinformationen anfragen"
+  ],
+  "Program": [
+    "Programme",
+    "Programme",
+    "Programm"
+  ],
+  "İçerikler": [
+    "Resources",
+    "Contenus",
+    "Inhalte"
+  ],
+  "Çocuklar İçin Krav Maga": [
+    "Krav Maga for children",
+    "Krav Maga pour enfants",
+    "Krav Maga für Kinder"
+  ],
+  "Çocuk programında amaç yalnızca savunma hareketleri öğretmek değil; güvenli davranış alışkanlıkları geliştirmelerine yardımcı olmaktır.": [
+    "The children’s programme aims to help develop safe habits as well as teach defensive movements.",
+    "Le programme pour enfants vise à développer des habitudes de sécurité tout en enseignant des mouvements de défense.",
+    "Das Kinderprogramm vermittelt Verteidigungsbewegungen und unterstützt die Entwicklung sicherer Verhaltensweisen."
+  ],
+  "Çocuk Krav Maga eğitimi yetişkin programının küçültülmüş bir versiyonu değildir. Çalışmalar çocukların yaşına, fiziksel gelişimine ve öğrenme biçimine uygun şekilde uygulanır.": [
+    "Children’s Krav Maga is not simply a reduced version of the adult programme. Activities are adapted to children’s age, physical development and learning style.",
+    "Le Krav Maga pour enfants n’est pas une simple version réduite du programme adulte. Les exercices sont adaptés à l’âge, au développement physique et au mode d’apprentissage des enfants.",
+    "Krav Maga für Kinder ist keine verkleinerte Version des Erwachsenenprogramms. Die Übungen werden an Alter, körperliche Entwicklung und Lernweise der Kinder angepasst."
+  ],
+  "Derslerde çevresel farkındalık, kişisel alan, doğru mesafe, koordinasyon, kontrollü hareket ve temel kişisel güvenlik prensipleri üzerinde durulur.": [
+    "Lessons focus on awareness of surroundings, personal space, appropriate distance, coordination, controlled movement and basic personal safety.",
+    "Les cours portent sur la vigilance, l’espace personnel, la bonne distance, la coordination, les mouvements contrôlés et les principes de sécurité personnelle.",
+    "Im Unterricht stehen Umfeldwahrnehmung, persönlicher Raum, angemessene Distanz, Koordination, kontrollierte Bewegung und persönliche Sicherheit im Mittelpunkt."
+  ],
+  "Çalışmalar kontrollü bir eğitim ortamında, çocuğun fiziksel ve zihinsel gelişimi dikkate alınarak gerçekleştirilir.": [
+    "Activities take place in a controlled training environment with the child’s physical and mental development in mind.",
+    "Les exercices se déroulent dans un cadre contrôlé, en tenant compte du développement physique et mental de l’enfant.",
+    "Die Übungen finden in einer kontrollierten Umgebung unter Berücksichtigung der körperlichen und geistigen Entwicklung des Kindes statt."
+  ],
+  "Çocukların Kazanacağı Beceriler": [
+    "Skills children can develop",
+    "Compétences que les enfants peuvent développer",
+    "Fähigkeiten, die Kinder entwickeln können"
+  ],
+  "Eğitim Yaklaşımı": [
+    "Training approach",
+    "Approche pédagogique",
+    "Trainingsansatz"
+  ],
+  "Program yaş grubuna uygun fiziksel çalışmalar ile kişisel güvenlik farkındalığını birlikte geliştirir.": [
+    "The programme combines age-appropriate physical activities with personal safety awareness.",
+    "Le programme associe des activités physiques adaptées à l’âge et la sensibilisation à la sécurité personnelle.",
+    "Das Programm verbindet altersgerechte Bewegung mit Bewusstsein für persönliche Sicherheit."
+  ],
+  "Çevresini gözlemleme, riskli durumları fark etme ve güvenli davranış seçeneklerini değerlendirme.": [
+    "Observing surroundings, recognising risky situations and considering safe responses.",
+    "Observer son environnement, reconnaître les situations à risque et envisager des réponses sûres.",
+    "Die Umgebung beobachten, riskante Situationen erkennen und sichere Handlungsmöglichkeiten einschätzen."
+  ],
+  "Kişisel Alan": [
+    "Personal space",
+    "Espace personnel",
+    "Persönlicher Raum"
+  ],
+  "Kendi kişisel sınırlarını tanıma ve rahatsız edici durumlarda doğru tepki vermeyi öğrenme.": [
+    "Recognising personal boundaries and learning appropriate responses to uncomfortable situations.",
+    "Reconnaître ses limites personnelles et apprendre à réagir face aux situations gênantes.",
+    "Persönliche Grenzen erkennen und angemessene Reaktionen auf unangenehme Situationen lernen."
+  ],
+  "Koordinasyon": [
+    "Coordination",
+    "Coordination",
+    "Koordination"
+  ],
+  "Yaşa uygun hareket çalışmalarıyla denge, koordinasyon ve vücut kontrolünü geliştirme.": [
+    "Developing balance, coordination and body control through age-appropriate movement.",
+    "Développer l’équilibre, la coordination et le contrôle du corps par des mouvements adaptés à l’âge.",
+    "Gleichgewicht, Koordination und Körperkontrolle durch altersgerechte Bewegungen entwickeln."
+  ],
+  "Özgüven": [
+    "Confidence",
+    "Confiance en soi",
+    "Selbstvertrauen"
+  ],
+  "Kontrollü çalışmalarla kendini ifade etme ve güvenli hareket edebilme alışkanlığını destekleme.": [
+    "Supporting self-expression and safe movement through controlled practice.",
+    "Encourager l’expression de soi et les déplacements sûrs grâce à une pratique contrôlée.",
+    "Selbstausdruck und sichere Bewegung durch kontrollierte Übungen fördern."
+  ],
+  "Doğru Karar": [
+    "Sound decisions",
+    "Prise de décision",
+    "Gute Entscheidungen"
+  ],
+  "Bir sorunla karşılaşıldığında uzaklaşma, yardım isteme ve güvenli kişilere yönelme.": [
+    "Leaving, asking for help and approaching trusted people when a problem arises.",
+    "S’éloigner, demander de l’aide et se tourner vers des personnes de confiance en cas de problème.",
+    "Sich bei Problemen entfernen, Hilfe holen und sich an vertrauenswürdige Personen wenden."
+  ],
+  "Disiplin": [
+    "Discipline",
+    "Discipline",
+    "Disziplin"
+  ],
+  "Ders düzeni içerisinde dikkat, sorumluluk ve kontrollü çalışma alışkanlıklarını geliştirme.": [
+    "Developing attention, responsibility and controlled practice within the class routine.",
+    "Développer l’attention, le sens des responsabilités et la pratique contrôlée dans le cadre des cours.",
+    "Aufmerksamkeit, Verantwortung und kontrolliertes Üben im Unterricht entwickeln."
+  ],
+  "Çocuklara Özel Ders Programı": [
+    "Private lesson programme for children",
+    "Programme de cours particuliers pour enfants",
+    "Einzelunterrichtsprogramm für Kinder"
+  ],
+  "Çocukların yaş ve gelişim özellikleri dikkate alınarak uygulanan kontrollü Krav Maga çalışmaları.": [
+    "Controlled Krav Maga activities adapted to children’s ages and developmental stages.",
+    "Exercices contrôlés de Krav Maga adaptés à l’âge et au développement des enfants.",
+    "Kontrollierte Krav-Maga-Übungen unter Berücksichtigung von Alter und Entwicklungsstand der Kinder."
+  ],
+  "Çocuk Programı": [
+    "Children’s programme",
+    "Programme enfants",
+    "Kinderprogramm"
+  ],
+  "Yaş Grubu": [
+    "Age group",
+    "Tranche d’âge",
+    "Altersgruppe"
+  ],
+  "6–12 yaş": [
+    "Ages 6–12",
+    "6–12 ans",
+    "6–12 Jahre"
+  ],
+  "Eğitim": [
+    "Training",
+    "Formation",
+    "Training"
+  ],
+  "Bire bir özel eğitim": [
+    "One-to-one private training",
+    "Formation privée individuelle",
+    "Individuelles Einzeltraining"
+  ],
+  "Başlangıç": [
+    "Beginner",
+    "Débutant",
+    "Anfänger"
+  ],
+  "Katılım": [
+    "Participation",
+    "Participation",
+    "Teilnahme"
+  ],
+  "Randevulu": [
+    "By appointment",
+    "Sur rendez-vous",
+    "Nach Vereinbarung"
+  ],
+  "Özel ders ücretleri için bilgi alın.": [
+    "Enquire about private lesson prices.",
+    "Renseignez-vous sur les tarifs des cours particuliers.",
+    "Preise für Einzelunterricht auf Anfrage."
+  ],
+  "Ebeveyn Bilgisi": [
+    "Parent information",
+    "Informations pour les parents",
+    "Informationen für Eltern"
+  ],
+  "İlk Katılım": [
+    "First attendance",
+    "Première participation",
+    "Erste Teilnahme"
+  ],
+  "Kıyafet": [
+    "Clothing",
+    "Tenue",
+    "Kleidung"
+  ],
+  "Rahat Spor Kıyafeti": [
+    "Comfortable sportswear",
+    "Tenue de sport confortable",
+    "Bequeme Sportkleidung"
+  ],
+  "Ayakkabı": [
+    "Shoes",
+    "Chaussures",
+    "Schuhe"
+  ],
+  "Temiz Spor Ayakkabısı": [
+    "Clean sports shoes",
+    "Chaussures de sport propres",
+    "Saubere Sportschuhe"
+  ],
+  "İlk katılım öncesinde çocuğun yaş bilgisi ve ders uygunluğu için iletişim kurulması önerilir.": [
+    "Before the first session, please contact us about the child’s age and lesson suitability.",
+    "Avant la première séance, contactez-nous au sujet de l’âge de l’enfant et de l’adéquation du cours.",
+    "Bitte kontaktieren Sie uns vor der ersten Teilnahme zum Alter des Kindes und zur Eignung des Kurses."
+  ],
+  "Çocuk Krav Maga Derslerinde Neler Çalışılır?": [
+    "What do children practise in Krav Maga lessons?",
+    "Que pratique-t-on dans les cours de Krav Maga pour enfants ?",
+    "Was wird im Krav-Maga-Unterricht für Kinder geübt?"
+  ],
+  "Ders İçeriği": [
+    "Lesson content",
+    "Contenu du cours",
+    "Unterrichtsinhalte"
+  ],
+  "Çevresel Farkındalık": [
+    "Environmental awareness",
+    "Vigilance de l’environnement",
+    "Umfeldwahrnehmung"
+  ],
+  "Çevreyi gözlemleme ve güvenli olmayan durumları erken fark etmeye yönelik çalışmalar.": [
+    "Exercises to observe surroundings and recognise unsafe situations early.",
+    "Exercices pour observer son environnement et repérer tôt les situations dangereuses.",
+    "Übungen zur Beobachtung der Umgebung und zum frühzeitigen Erkennen unsicherer Situationen."
+  ],
+  "Mesafe Kontrolü": [
+    "Distance awareness",
+    "Gestion de la distance",
+    "Distanzkontrolle"
+  ],
+  "Kişisel alanın korunması ve güvenli mesafenin öneminin anlaşılması.": [
+    "Understanding personal space and the importance of safe distance.",
+    "Comprendre l’espace personnel et l’importance d’une distance de sécurité.",
+    "Persönlichen Raum und die Bedeutung eines sicheren Abstands verstehen."
+  ],
+  "Temel Hareketler": [
+    "Basic movements",
+    "Mouvements de base",
+    "Grundbewegungen"
+  ],
+  "Çocuğun yaşına uygun temel hareket, denge ve koordinasyon çalışmaları.": [
+    "Age-appropriate basic movement, balance and coordination exercises.",
+    "Exercices de mouvement, d’équilibre et de coordination adaptés à l’âge de l’enfant.",
+    "Altersgerechte Grundbewegungs-, Gleichgewichts- und Koordinationsübungen."
+  ],
+  "Yardım İsteme": [
+    "Asking for help",
+    "Demander de l’aide",
+    "Hilfe holen"
+  ],
+  "Riskli bir durumda güvenli yetişkinlerden yardım isteme alışkanlığının geliştirilmesi.": [
+    "Developing the habit of asking trusted adults for help in risky situations.",
+    "Apprendre à demander de l’aide à des adultes de confiance en situation à risque.",
+    "Lernen, in riskanten Situationen vertrauenswürdige Erwachsene um Hilfe zu bitten."
+  ],
+  "Kontrollü Savunma": [
+    "Controlled defence",
+    "Défense contrôlée",
+    "Kontrollierte Verteidigung"
+  ],
+  "Yaş grubuna uygun temel kişisel güvenlik ve kontrollü savunma prensipleri.": [
+    "Basic personal safety and controlled defence principles suited to the age group.",
+    "Principes de sécurité personnelle et de défense contrôlée adaptés à l’âge.",
+    "Altersgerechte Grundlagen der persönlichen Sicherheit und kontrollierten Verteidigung."
+  ],
+  "Güvenli Uzaklaşma": [
+    "Leaving safely",
+    "S’éloigner en sécurité",
+    "Sicher entfernen"
+  ],
+  "Mümkün olduğunda tehlikeli durumdan uzaklaşmayı önceliklendiren davranış biçimleri.": [
+    "Behaviours that prioritise leaving a dangerous situation when possible.",
+    "Comportements privilégiant l’éloignement d’une situation dangereuse lorsque c’est possible.",
+    "Verhaltensweisen, die nach Möglichkeit das Entfernen aus einer gefährlichen Situation priorisieren."
+  ],
+  "Derse Katılım Bilgileri": [
+    "Class participation information",
+    "Informations de participation aux cours",
+    "Informationen zur Kursteilnahme"
+  ],
+  "Ebeveynler İçin": [
+    "For parents",
+    "Pour les parents",
+    "Für Eltern"
+  ],
+  "Çocuğunuzun programa katılımından önce temel bilgileri inceleyebilirsiniz.": [
+    "Review the basic information before your child joins the programme.",
+    "Consultez les informations essentielles avant l’inscription de votre enfant.",
+    "Lesen Sie vor der Teilnahme Ihres Kindes die grundlegenden Informationen."
+  ],
+  "Derse Gelirken": [
+    "Before class",
+    "Pour venir en cours",
+    "Vor dem Kurs"
+  ],
+  "Rahat spor kıyafeti kullanılmalıdır.": [
+    "Wear comfortable sportswear.",
+    "Portez une tenue de sport confortable.",
+    "Tragen Sie bequeme Sportkleidung."
+  ],
+  "Temiz spor ayakkabısı getirilmelidir.": [
+    "Bring clean sports shoes.",
+    "Apportez des chaussures de sport propres.",
+    "Bringen Sie saubere Sportschuhe mit."
+  ],
+  "Derse zamanında gelinmesi önerilir.": [
+    "Please arrive on time.",
+    "Il est recommandé d’arriver à l’heure.",
+    "Bitte kommen Sie pünktlich."
+  ],
+  "İlk katılım öncesinde randevu alınmalıdır.": [
+    "An appointment is required before the first session.",
+    "Un rendez-vous est nécessaire avant la première séance.",
+    "Vor der ersten Teilnahme ist ein Termin erforderlich."
+  ],
+  "Çalışmalar yaş grubuna uygun uygulanır.": [
+    "Activities are adapted to the age group.",
+    "Les exercices sont adaptés à l’âge.",
+    "Die Übungen sind altersgerecht."
+  ],
+  "Güvenli eğitim ortamı önceliklidir.": [
+    "A safe training environment is a priority.",
+    "Un environnement de formation sûr est prioritaire.",
+    "Eine sichere Trainingsumgebung hat Vorrang."
+  ],
+  "Kontrollü çalışma prensibi uygulanır.": [
+    "Controlled practice is emphasised.",
+    "La pratique contrôlée est privilégiée.",
+    "Kontrolliertes Üben steht im Vordergrund."
+  ],
+  "Çocuğun gelişim seviyesi dikkate alınır.": [
+    "The child’s developmental level is taken into account.",
+    "Le niveau de développement de l’enfant est pris en compte.",
+    "Der Entwicklungsstand des Kindes wird berücksichtigt."
+  ],
+  "Çocuk Eğitimini Yakından Görün": [
+    "See children’s training",
+    "Découvrir la formation des enfants",
+    "Kindertraining kennenlernen"
+  ],
+  "Kids Defense eğitiminden görüntülerle çocuk programının çalışma yapısını ve akademideki eğitim ortamını inceleyebilirsiniz.": [
+    "Explore the children’s programme and academy training environment through Kids Defense footage.",
+    "Découvrez le programme pour enfants et l’environnement de l’académie grâce aux images de Kids Defense.",
+    "Lernen Sie das Kinderprogramm und das Trainingsumfeld anhand von Kids-Defense-Aufnahmen kennen."
+  ],
+  "Çocuğunuz İçin Bilgi Alın": [
+    "Enquire for your child",
+    "Renseignements pour votre enfant",
+    "Informationen für Ihr Kind"
+  ],
+  "Kids Defense programı, ders saatleri ve katılım koşulları hakkında bilgi almak için iletişim sayfamızdan bize ulaşabilirsiniz.": [
+    "Contact us through our contact page for information on Kids Defense, class times and participation conditions.",
+    "Contactez-nous via notre page de contact pour connaître le programme Kids Defense, les horaires et les conditions de participation.",
+    "Kontaktieren Sie uns über die Kontaktseite für Informationen zu Kids Defense, Kurszeiten und Teilnahmebedingungen."
+  ],
+  "WhatsApp ile Çocuk Dersi Bilgisi Al": [
+    "Ask about children’s lessons via WhatsApp",
+    "Se renseigner sur les cours enfants par WhatsApp",
+    "Kinderunterricht über WhatsApp anfragen"
   ]
 };
