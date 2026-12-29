@@ -1743,5 +1743,230 @@ export default {
     "not available",
     "indisponible",
     "nicht verfügbar"
+  ],
+  "BASINDA": [
+    "IN THE PRESS",
+    "DANS LA PRESSE",
+    "IN DER PRESSE"
+  ],
+  "TELEVİZYON • HABER • RÖPORTAJ": [
+    "TELEVISION • NEWS • INTERVIEWS",
+    "TÉLÉVISION • ACTUALITÉS • INTERVIEWS",
+    "FERNSEHEN • NACHRICHTEN • INTERVIEWS"
+  ],
+  "BASIN ÖYKÜMÜZ": [
+    "OUR PRESS STORY",
+    "NOTRE HISTOIRE DANS LA PRESSE",
+    "UNSERE PRESSEGESCHICHTE"
+  ],
+  "Krav Maga Türk'ün yakın savunma, kişisel güvenlik ve profesyonel güvenlik alanındaki çalışmaları yıllar içerisinde farklı televizyon, haber ve medya çalışmalarında yer aldı.": [
+    "Over the years, Krav Maga Türk’s work in close defence, personal safety and professional security has featured in television, news and media coverage.",
+    "Au fil des ans, les activités de Krav Maga Türk en défense rapprochée, sécurité personnelle et sécurité professionnelle ont été présentées à la télévision, dans l’actualité et les médias.",
+    "Die Arbeit von Krav Maga Türk in Nahverteidigung, persönlicher und professioneller Sicherheit wurde im Laufe der Jahre in Fernsehen, Nachrichten und Medien vorgestellt."
+  ],
+  "Bu arşivde televizyon programları, röportajlar, uygulamalı çekimler ve çeşitli kurumlarla gerçekleştirilen çalışmalardan seçilmiş görüntülere ulaşabilirsiniz.": [
+    "This archive contains selected footage from television programmes, interviews, practical demonstrations and work with various organisations.",
+    "Ces archives présentent une sélection d’images d’émissions, d’interviews, de démonstrations pratiques et de travaux réalisés avec diverses organisations.",
+    "Dieses Archiv enthält ausgewählte Aufnahmen aus Fernsehsendungen, Interviews, praktischen Demonstrationen und der Zusammenarbeit mit verschiedenen Organisationen."
+  ],
+  "VİDEO ARŞİVİ": [
+    "VIDEO ARCHIVE",
+    "ARCHIVES VIDÉO",
+    "VIDEOARCHIV"
+  ],
+  "Videoyu izlemek için kartın üzerindeki oynat düğmesine dokunun. Video yalnızca oynatıldığında yüklenir.": [
+    "Tap the play button on a card to watch its video. The video loads only when played.",
+    "Touchez le bouton de lecture d’une carte pour regarder la vidéo. Elle ne se charge qu’au lancement.",
+    "Tippen Sie auf die Wiedergabetaste einer Karte. Das Video wird erst beim Abspielen geladen."
+  ],
+  "Basın ve Medya Arşivi": [
+    "Press and media archive",
+    "Archives de presse et médias",
+    "Presse- und Medienarchiv"
+  ],
+  "TELEVİZYON": [
+    "TELEVISION",
+    "TÉLÉVISION",
+    "FERNSEHEN"
+  ],
+  "Krav Maga Türk Medya Çalışması": [
+    "Krav Maga Türk media feature",
+    "Reportage média sur Krav Maga Türk",
+    "Medienbeitrag über Krav Maga Türk"
+  ],
+  "MEDYA": [
+    "MEDIA",
+    "MÉDIAS",
+    "MEDIEN"
+  ],
+  "Krav Maga ve Yakın Savunma": [
+    "Krav Maga and close defence",
+    "Krav Maga et défense rapprochée",
+    "Krav Maga und Nahverteidigung"
+  ],
+  "TV ARŞİVİ": [
+    "TV ARCHIVE",
+    "ARCHIVES TV",
+    "TV-ARCHIV"
+  ],
+  "YAKIN SAVUNMA": [
+    "CLOSE DEFENCE",
+    "DÉFENSE RAPPROCHÉE",
+    "NAHVERTEIDIGUNG"
+  ],
+  "Uygulamalı Çekim": [
+    "Practical demonstration footage",
+    "Images de démonstration pratique",
+    "Aufnahmen einer praktischen Demonstration"
+  ],
+  "MEDYA ARŞİVİ": [
+    "MEDIA ARCHIVE",
+    "ARCHIVES MÉDIAS",
+    "MEDIENARCHIV"
+  ],
+  "Krav Maga Eğitim Çekimi": [
+    "Krav Maga training footage",
+    "Images de formation Krav Maga",
+    "Krav-Maga-Trainingsaufnahmen"
+  ],
+  "RÖPORTAJ": [
+    "INTERVIEW",
+    "INTERVIEW",
+    "INTERVIEW"
+  ],
+  "Krav Maga Türk Basın Çalışması": [
+    "Krav Maga Türk press feature",
+    "Reportage de presse sur Krav Maga Türk",
+    "Pressebeitrag über Krav Maga Türk"
+  ],
+  "Krav Maga ve Kişisel Güvenlik": [
+    "Krav Maga and personal safety",
+    "Krav Maga et sécurité personnelle",
+    "Krav Maga und persönliche Sicherheit"
+  ],
+  "Krav Maga Uygulamaları": [
+    "Krav Maga practice",
+    "Pratique du Krav Maga",
+    "Krav-Maga-Praxis"
+  ],
+  "Televizyon Çalışması": [
+    "Television feature",
+    "Reportage télévisé",
+    "Fernsehbeitrag"
+  ],
+  "Krav Maga Türk Arşivi": [
+    "Krav Maga Türk archive",
+    "Archives Krav Maga Türk",
+    "Krav Maga Türk Archiv"
+  ],
+  "HABER": [
+    "NEWS",
+    "ACTUALITÉS",
+    "NACHRICHTEN"
+  ],
+  "Krav Maga Basın Çalışması": [
+    "Krav Maga press feature",
+    "Reportage de presse sur le Krav Maga",
+    "Pressebeitrag über Krav Maga"
+  ],
+  "Krav Maga Türk Çekimleri": [
+    "Krav Maga Türk footage",
+    "Images de Krav Maga Türk",
+    "Krav Maga Türk Aufnahmen"
+  ],
+  "PROGRAM": [
+    "PROGRAMME",
+    "ÉMISSION",
+    "SENDUNG"
+  ],
+  "TV PROGRAMI": [
+    "TV PROGRAMME",
+    "ÉMISSION TV",
+    "TV-SENDUNG"
+  ],
+  "Yakın Savunma": [
+    "Close defence",
+    "Défense rapprochée",
+    "Nahverteidigung"
+  ],
+  "HABER ARŞİVİ": [
+    "NEWS ARCHIVE",
+    "ARCHIVES D’ACTUALITÉS",
+    "NACHRICHTENARCHIV"
+  ],
+  "BASIN": [
+    "PRESS",
+    "PRESSE",
+    "PRESSE"
+  ],
+  "Krav Maga ve Savunma": [
+    "Krav Maga and defence",
+    "Krav Maga et défense",
+    "Krav Maga und Verteidigung"
+  ],
+  "Krav Maga Uygulamalı Çekim": [
+    "Krav Maga practical demonstration",
+    "Démonstration pratique de Krav Maga",
+    "Praktische Krav-Maga-Demonstration"
+  ],
+  "Krav Maga Türk Arşiv Çalışması": [
+    "Krav Maga Türk archival feature",
+    "Reportage d’archives Krav Maga Türk",
+    "Archivbeitrag Krav Maga Türk"
+  ],
+  "Krav Maga Türk Kısa Video": [
+    "Krav Maga Türk short video",
+    "Vidéo courte Krav Maga Türk",
+    "Krav Maga Türk Kurzvideo"
+  ],
+  "BASINDA KRAV MAGA TÜRK": [
+    "KRAV MAGA TÜRK IN THE PRESS",
+    "KRAV MAGA TÜRK DANS LA PRESSE",
+    "KRAV MAGA TÜRK IN DER PRESSE"
+  ],
+  "Bu Dövüşte Her Şey Silah": [
+    "Everything is a weapon in this fight",
+    "Dans ce combat, tout est une arme",
+    "In diesem Kampf ist alles eine Waffe"
+  ],
+  "Krav Maga hakkında Hürriyet Kelebek'te yayımlanan basın çalışmasını görüntüleyin.": [
+    "View the Hürriyet Kelebek press feature about Krav Maga.",
+    "Consultez le reportage sur le Krav Maga publié dans Hürriyet Kelebek.",
+    "Sehen Sie den Pressebeitrag über Krav Maga in Hürriyet Kelebek."
+  ],
+  "KURUMSAL VE MEDYA ÇALIŞMALARI": [
+    "CORPORATE AND MEDIA ACTIVITIES",
+    "ACTIVITÉS AUPRÈS DES ORGANISATIONS ET DES MÉDIAS",
+    "UNTERNEHMENS- UND MEDIENARBEIT"
+  ],
+  "Krav Maga Türk'ün medya arşivinde ve eğitim çalışmalarında yer alan kurum ve yayınlardan bazıları.": [
+    "Some organisations and publications featured in Krav Maga Türk’s media archive and training activities.",
+    "Quelques organisations et publications présentes dans les archives médias et les activités de formation de Krav Maga Türk.",
+    "Einige Organisationen und Publikationen aus dem Medienarchiv und den Ausbildungsaktivitäten von Krav Maga Türk."
+  ],
+  "BELEDİYELER": [
+    "MUNICIPALITIES",
+    "MUNICIPALITÉS",
+    "GEMEINDEN"
+  ],
+  "SOSYAL ÇALIŞMALAR": [
+    "COMMUNITY ACTIVITIES",
+    "ACTIONS SOCIALES",
+    "SOZIALE AKTIVITÄTEN"
+  ],
+  "EĞİTİM ÇALIŞMALARI": [
+    "TRAINING ACTIVITIES",
+    "ACTIVITÉS DE FORMATION",
+    "AUSBILDUNGSAKTIVITÄTEN"
+  ],
+  "Kadına Şiddete Karşı Eğitim Çalışmaları": [
+    "Training activities against violence towards women",
+    "Actions de formation contre les violences faites aux femmes",
+    "Schulungen gegen Gewalt an Frauen"
+  ],
+  "Krav Maga Türk Medya Arşivi": [
+    "Krav Maga Türk media archive",
+    "Archives médias Krav Maga Türk",
+    "Krav Maga Türk Medienarchiv"
   ]
 };
