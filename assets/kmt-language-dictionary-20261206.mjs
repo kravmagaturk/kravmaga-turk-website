@@ -531,7 +531,7 @@ export default {
   ],
   "Tüm eğitim içerikleri": [
     "All training resources",
-    "Toutes les ressources",
+    "Toutes les ressources de formation",
     "Alle Trainingsinhalte"
   ],
   "Grup Eğitimleri": [
@@ -5763,5 +5763,145 @@ export default {
     "General Instructor Course. Dates, venue and application requirements will be announced later.",
     "Cours général d’instructeur. Les dates, le lieu et les conditions de candidature seront communiqués ultérieurement.",
     "Allgemeiner Ausbilderlehrgang. Termine, Veranstaltungsort und Bewerbungsbedingungen werden später bekannt gegeben."
+  ],
+  "KİŞİSEL GÜVENLİK VE FARKINDALIK · 24 ARALIK 2026": [
+    "PERSONAL SAFETY AND AWARENESS · 24 DECEMBER 2026",
+    "SÉCURITÉ PERSONNELLE ET VIGILANCE · 24 DÉCEMBRE 2026",
+    "PERSÖNLICHE SICHERHEIT UND AUFMERKSAMKEIT · 24. DEZEMBER 2026"
+  ],
+  "Krav Maga’da Kulvarlama ve Alan Kontrolü: Fark Et, Değerlendir, Güvenle Uzaklaş": [
+    "Positioning and space awareness in Krav Maga: notice, assess and leave safely",
+    "Positionnement et gestion de l’espace en Krav Maga : observer, évaluer et s’éloigner en sécurité",
+    "Positionierung und Raumbewusstsein im Krav Maga: wahrnehmen, einschätzen und sicher entfernen"
+  ],
+  "Bir ortamın güvenliğini değerlendirmek yalnızca çevreye bakmak değildir. Çıkışları, engelleri, insanların hareketlerini ve değişen mesafeleri fark edip bu bilgiyi doğru karara dönüştürmek gerekir. Krav Maga Türk’ün yaklaşımında alan kontrolü, tehlikeyi büyütmeden güvenli bir çıkış fırsatı aramaktır.": [
+    "Assessing a space means noticing exits, obstacles, people’s movements and changing distances, then using that information to make a sound decision. Krav Maga Türk approaches space awareness as finding a safe opportunity to leave without increasing danger.",
+    "Évaluer un lieu implique de repérer les sorties, obstacles, mouvements des personnes et distances changeantes, puis d’utiliser ces informations pour décider. Pour Krav Maga Türk, gérer l’espace consiste à chercher une sortie sûre sans aggraver le danger.",
+    "Einen Ort einzuschätzen bedeutet, Ausgänge, Hindernisse, Bewegungen und Abstände wahrzunehmen und daraus eine gute Entscheidung abzuleiten. Krav Maga Türk versteht Raumbewusstsein als Suche nach einer sicheren Rückzugsmöglichkeit ohne Gefahr zu steigern."
+  ],
+  "Bülent Çetin’in yaklaşımı:": [
+    "Bülent Çetin’s approach:",
+    "L’approche de Bülent Çetin :",
+    "Bülent Çetins Ansatz:"
+  ],
+  "Alan kontrolü, hayatta kalmak için önemli bir farkındalıktır. Ancak alanı okumayı ve uygun şekilde hareket etmeyi bilmiyorsanız, fark edilmemiş riskler tehlikeye dönüşebilir.": [
+    "Awareness of space can matter for survival. If you do not know how to assess a space and respond appropriately, unnoticed risks can become dangers.",
+    "La conscience de l’espace peut être importante pour la survie. Si l’on ne sait pas évaluer le lieu et agir de manière adaptée, des risques non repérés peuvent devenir des dangers.",
+    "Raumbewusstsein kann für das Überleben wichtig sein. Wer eine Umgebung nicht einschätzen und angemessen handeln kann, übersieht möglicherweise Risiken, die zur Gefahr werden."
+  ],
+  "Krav Maga Türk eğitim görseli. Senaryo temsili olup uygulamalar yalnızca eğitmen gözetiminde kontrollü çalışılmalıdır. Büyütmek için dokunun.": [
+    "Krav Maga Türk training image. The scenario is illustrative; practice only in a controlled setting under instructor supervision. Tap to enlarge.",
+    "Image de formation Krav Maga Türk. Le scénario est illustratif ; pratiquez uniquement sous supervision, dans un cadre contrôlé. Touchez pour agrandir.",
+    "Krav Maga Türk Trainingsbild. Das Szenario ist illustrativ; nur kontrolliert unter Aufsicht üben. Zum Vergrößern tippen."
+  ],
+  "Alan kontrolü nedir?": [
+    "What is space awareness?",
+    "Qu’est-ce que la gestion de l’espace ?",
+    "Was bedeutet Raumbewusstsein?"
+  ],
+  "Alan kontrolü, bulunduğumuz yeri, kişisel mesafeyi ve güvenli seçeneklerimizi sürekli değerlendirmektir. Kapılar, aydınlatma, kalabalık, dar geçitler, kaygan zemin ve yardım isteyebileceğimiz kişiler bu değerlendirmenin parçalarıdır. Hiçbir ortam tamamen kontrol edilemez; koşullar değiştikçe kararımızı da değiştirmemiz gerekir.": [
+    "Space awareness means continually assessing where we are, personal distance and safe options. Doors, lighting, crowds, narrow passages, slippery floors and people who can help are part of that assessment. No environment is fully controllable; decisions must change as conditions change.",
+    "Gérer l’espace consiste à évaluer en permanence le lieu, la distance personnelle et les options sûres. Portes, éclairage, foule, passages étroits, sols glissants et personnes pouvant aider font partie de l’évaluation. Aucun lieu n’est totalement maîtrisable ; les décisions évoluent avec les conditions.",
+    "Raumbewusstsein bedeutet, Standort, persönlichen Abstand und sichere Optionen laufend zu beurteilen. Türen, Beleuchtung, Menschenmengen, enge Durchgänge, rutschiger Boden und mögliche Helfer gehören dazu. Keine Umgebung ist vollständig kontrollierbar; Entscheidungen müssen sich an Änderungen anpassen."
+  ],
+  "Durumsal farkındalık; bilgiyi fark etmeyi, anlamlandırmayı ve uygun harekete karar vermeyi içerir. Birleşik Krallık’ın güvenlik rehberi, bilgi ve deneyimin riskleri yorumlamaya yardımcı olduğunu; stresin farkındalığı azaltabileceğini vurgular.": [
+    "Situational awareness involves noticing information, interpreting it and deciding on appropriate action. UK safety guidance highlights that knowledge and experience help interpret risk, while stress can reduce awareness.",
+    "La vigilance situationnelle consiste à percevoir l’information, à l’interpréter et à décider d’une action adaptée. Un guide britannique souligne que les connaissances et l’expérience aident à interpréter les risques, tandis que le stress peut réduire la vigilance.",
+    "Situationsbewusstsein umfasst Wahrnehmen, Einordnen und angemessenes Entscheiden. Ein britischer Sicherheitsleitfaden betont, dass Wissen und Erfahrung bei der Risikobewertung helfen und Stress die Aufmerksamkeit verringern kann."
+  ],
+  "Kulvarlama: hareket alanını okumak": [
+    "Positioning: reading the available space",
+    "Positionnement : lire l’espace de mouvement",
+    "Positionierung: Bewegungsraum einschätzen"
+  ],
+  "Krav Maga Türk eğitiminde kulvarlama, insanların ve engellerin konumunu değerlendirerek güvenli hareket ve çıkış hattını korumaya yönelik bir çalışma kavramıdır. Çok kişili bir tehditle karşılaşıldığında çevreye dikkat etmek ve sıkışmamaya çalışmak önemlidir. Kişileri bir hatta dizmenin veya tek bir hareketin güvenliği garanti ettiğini söylemek mümkün değildir: hareketli, öngörülemeyen koşullarda öncelik fırsat varsa uzaklaşmaktır.": [
+    "In Krav Maga Türk training, positioning is a concept for assessing people and obstacles to preserve safe movement and an exit route. With multiple threats, pay attention to the surroundings and avoid being trapped. No single arrangement or movement guarantees safety; in unpredictable conditions, leave when an opportunity arises.",
+    "Dans la formation Krav Maga Türk, le positionnement consiste à évaluer personnes et obstacles afin de préserver un mouvement et une sortie sûrs. Face à plusieurs menaces, il importe d’observer l’environnement et d’éviter d’être bloqué. Aucun placement ni mouvement ne garantit la sécurité ; si une occasion se présente, la priorité est de partir.",
+    "Im Training von Krav Maga Türk bezeichnet Positionierung die Einschätzung von Personen und Hindernissen, um sichere Bewegung und einen Ausgang zu erhalten. Bei mehreren Bedrohungen auf die Umgebung achten und Einschließen vermeiden. Keine einzelne Anordnung oder Bewegung garantiert Sicherheit; bei Gelegenheit ist Rückzug vorrangig."
+  ],
+  "Farkındalık nasıl bir alışkanlığa dönüşür?": [
+    "How can awareness become a habit?",
+    "Comment faire de la vigilance une habitude ?",
+    "Wie wird Aufmerksamkeit zur Gewohnheit?"
+  ],
+  "Girdiğiniz yerde çıkışları ve güvenli yardım noktalarını fark edin.": [
+    "Notice exits and safe places to seek help when entering.",
+    "Repérez les sorties et les points d’aide sûrs en entrant.",
+    "Beim Betreten Ausgänge und sichere Hilfepunkte wahrnehmen."
+  ],
+  "Telefon veya tek bir kişiye odaklanırken çevrenizden tamamen kopmayın.": [
+    "Do not lose awareness of your surroundings when focused on your phone or one person.",
+    "Ne perdez pas conscience de votre environnement lorsque vous regardez votre téléphone ou une personne.",
+    "Auch bei Konzentration auf Telefon oder eine Person die Umgebung wahrnehmen."
+  ],
+  "Kişisel mesafeye saygı gösterin; mümkünse aranıza mesafe koyup güvenli alana yönelin.": [
+    "Respect personal space; when possible, create distance and move toward safety.",
+    "Respectez l’espace personnel ; si possible, prenez de la distance et dirigez-vous vers un lieu sûr.",
+    "Persönlichen Raum respektieren; wenn möglich Abstand schaffen und einen sicheren Ort aufsuchen."
+  ],
+  "Dar ve kalabalık yerlerde hareketinizi engelleyebilecek eşya ve kapalı kapıları değerlendirin.": [
+    "In narrow or crowded places, notice objects and closed doors that may restrict movement.",
+    "Dans les lieux étroits ou bondés, repérez les objets et portes fermées pouvant entraver vos déplacements.",
+    "An engen oder vollen Orten Gegenstände und geschlossene Türen beachten, die Bewegung behindern können."
+  ],
+  "Rahatsızlık veren bir durumda sakin ve açık konuşun, tartışmayı büyütmeden uzaklaşma ve yardım isteme seçeneğini değerlendirin.": [
+    "In an uncomfortable situation, speak calmly and clearly; consider leaving and seeking help without escalating the argument.",
+    "En situation inconfortable, parlez calmement et clairement ; envisagez de partir et demander de l’aide sans aggraver le conflit.",
+    "In unangenehmen Situationen ruhig und klar sprechen; Rückzug und Hilfe suchen erwägen, ohne den Streit zu verschärfen."
+  ],
+  "Bir davranışı tek başına tehdit kanıtı saymayın: bağlam önemlidir. CISA’nın 2025 rehberi de gözlenen işaretlerin durumun bütünüyle değerlendirilmesi gerektiğini belirtir.": [
+    "Do not treat one behaviour alone as proof of a threat: context matters. CISA’s 2025 guidance says observed indicators should be considered in the context of the whole situation.",
+    "Un comportement isolé ne prouve pas une menace : le contexte compte. Le guide CISA de 2025 recommande d’évaluer les signes observés dans l’ensemble de la situation.",
+    "Ein einzelnes Verhalten ist kein Beweis für eine Bedrohung: Der Kontext zählt. Die CISA-Leitlinie von 2025 empfiehlt, beobachtete Anzeichen im Gesamtzusammenhang zu bewerten."
+  ],
+  "Eğitim: bilmek ve uygulayabilmek": [
+    "Training: knowing and applying",
+    "Formation : savoir et pouvoir appliquer",
+    "Training: Wissen und Anwenden"
+  ],
+  "Bir görseli veya makaleyi okumak, baskı altında doğru karar verebilmekle aynı şey değildir. Alanı fark etme, mesafe ve çıkış seçimi; uygun gözetim altında, kontrollü senaryolar ve geri bildirimle çalışılabilir. Çalışmalar katılımcının yaşı, sağlık durumu ve deneyimine göre uyarlanmalı; tehlikeli veya gerçekçi olmayan riskler oluşturulmamalıdır.": [
+    "Reading an image or article is not the same as making a sound decision under pressure. Awareness, distance and exit choices can be practised through controlled scenarios with supervision and feedback. Adapt practice to age, health and experience without creating dangerous or unrealistic risks.",
+    "Lire une image ou un article ne revient pas à décider correctement sous pression. La vigilance, la distance et le choix d’une sortie peuvent être travaillés dans des scénarios contrôlés, avec supervision et retours. Adaptez la pratique à l’âge, à la santé et à l’expérience, sans créer de risques dangereux ou irréalistes.",
+    "Ein Bild oder einen Artikel zu lesen ist nicht dasselbe wie unter Druck gut zu entscheiden. Wahrnehmung, Abstand und Ausgangswahl lassen sich in kontrollierten Szenarien unter Aufsicht und mit Rückmeldung üben. Übungen an Alter, Gesundheit und Erfahrung anpassen und gefährliche oder unrealistische Risiken vermeiden."
+  ],
+  "Tehlike yaklaştığında": [
+    "When danger approaches",
+    "Lorsque le danger approche",
+    "Wenn Gefahr näherkommt"
+  ],
+  "Mümkünse çatışmadan uzaklaşın, güvenli bir yere geçin ve çevreden yardım isteyin. Acil tehlikede Türkiye’de": [
+    "If possible, leave the confrontation, move to a safe place and ask for help. In an emergency in Türkiye, call",
+    "Si possible, éloignez-vous du conflit, rejoignez un lieu sûr et demandez de l’aide. En cas de danger immédiat en Turquie, appelez",
+    "Wenn möglich die Konfrontation verlassen, einen sicheren Ort aufsuchen und Hilfe holen. Bei akuter Gefahr in der Türkei"
+  ],
+  "112 Acil Çağrı Merkezi": [
+    "the 112 emergency number",
+    "le numéro d’urgence 112",
+    "den Notruf 112"
+  ],
+  "ni arayın. Kendinizi veya başkalarını korumak için tek bir tekniğe güvenmeyin; şartlar her an değişebilir.": [
+    ". Do not rely on a single technique to protect yourself or others; circumstances can change quickly.",
+    ". Ne comptez pas sur une seule technique pour vous protéger ou protéger autrui ; la situation peut changer rapidement.",
+    " anrufen. Verlassen Sie sich zum Schutz Ihrer selbst oder anderer nicht auf eine einzige Technik; die Lage kann sich schnell ändern."
+  ],
+  "Sonuç": [
+    "Conclusion",
+    "Conclusion",
+    "Fazit"
+  ],
+  "Farkındalık görmekle başlar; değerlendirme ve güvenli karar ile anlam kazanır. Krav Maga Türk’te amaç çatışmayı sürdürmek değil, kişinin seçeneklerini fark edip güvenliğine ulaşabilmesidir.": [
+    "Awareness begins with noticing and gains meaning through assessment and safe decisions. Krav Maga Türk aims to help people recognise their options and reach safety.",
+    "La vigilance commence par l’observation et prend son sens par l’évaluation et les décisions sûres. Krav Maga Türk vise à aider chacun à reconnaître ses options et à rejoindre un lieu sûr.",
+    "Aufmerksamkeit beginnt mit Wahrnehmen und gewinnt durch Einschätzung und sichere Entscheidungen Bedeutung. Krav Maga Türk möchte Menschen helfen, ihre Möglichkeiten zu erkennen und Sicherheit zu erreichen."
+  ],
+  "Kaynaklar": [
+    "Sources",
+    "Sources",
+    "Quellen"
+  ],
+  "Bu makale genel farkındalık içindir; kişiye özel eğitim yerine geçmez.": [
+    "This article is for general awareness and does not replace individual training.",
+    "Cet article vise une sensibilisation générale et ne remplace pas une formation individuelle.",
+    "Dieser Artikel dient der allgemeinen Aufklärung und ersetzt keine individuelle Ausbildung."
   ]
 };
