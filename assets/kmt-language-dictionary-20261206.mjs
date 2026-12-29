@@ -1318,5 +1318,215 @@ export default {
     "Krav Maga Türk brings international training and security experience gained over time into its training activities in Türkiye.",
     "Krav Maga Türk transmet dans ses formations en Turquie l’expérience internationale acquise au fil du temps en matière de formation et de sécurité.",
     "Krav Maga Türk bringt über die Jahre gewonnene internationale Ausbildungs- und Sicherheitserfahrung in seine Ausbildungsarbeit in der Türkei ein."
+  ],
+  "Disiplin. İrade. Aidiyet.": [
+    "Discipline. Willpower. Belonging.",
+    "Discipline. Volonté. Appartenance.",
+    "Disziplin. Willenskraft. Zugehörigkeit."
+  ],
+  "Askerî Dönemden Krav Maga'ya": [
+    "From military service to Krav Maga",
+    "Du service militaire au Krav Maga",
+    "Vom Militärdienst zu Krav Maga"
+  ],
+  "Bülent Çetin, kişisel anlatımına göre 1994 yılında Legionnaire dönemine başladı ve sakatlığı nedeniyle 1996 yılında Türkiye'ye döndü.": [
+    "According to his personal account, Bülent Çetin began his Legionnaire period in 1994 and returned to Türkiye in 1996 due to an injury.",
+    "Selon son récit personnel, Bülent Çetin a commencé sa période à la Légion en 1994 et est retourné en Turquie en 1996 à la suite d’une blessure.",
+    "Nach seiner persönlichen Darstellung begann Bülent Çetins Zeit als Legionär 1994; 1996 kehrte er wegen einer Verletzung in die Türkei zurück."
+  ],
+  "Bu sayfadaki fotoğraflar, o döneme ait kişisel arşivin bir bölümünü oluşturmaktadır.": [
+    "The photographs on this page form part of his personal archive from that period.",
+    "Les photographies de cette page font partie de ses archives personnelles de cette période.",
+    "Die Fotos auf dieser Seite gehören zu seinem persönlichen Archiv aus dieser Zeit."
+  ],
+  "Yıllar sonra bu görüntüler yalnızca askerî bir dönemin değil, birlikte geçirilen zor günlerin ve arkadaşlıkların da hatırası olarak kalmıştır.": [
+    "Years later, these images remain a reminder not only of a period of military service but also of difficult days and friendships shared.",
+    "Des années plus tard, ces images rappellent non seulement une période militaire, mais aussi les jours difficiles et les amitiés partagés.",
+    "Jahre später erinnern diese Bilder nicht nur an eine militärische Zeit, sondern auch an gemeinsam durchlebte schwierige Tage und Freundschaften."
+  ],
+  "“Bu resimler tarihe bir anı olarak kaldı. Baktıkça o güzel ve zor askerî günleri, dostlarımı özlüyorum.”": [
+    "“These pictures remain as a memory. When I look at them, I miss those good and difficult military days and my friends.”",
+    "« Ces images restent un souvenir. En les regardant, les beaux jours comme les moments difficiles de l’armée et mes amis me manquent. »",
+    "„Diese Bilder sind als Erinnerung geblieben. Wenn ich sie betrachte, vermisse ich die schönen und schweren Militärtage und meine Freunde.“"
+  ],
+  "Legionnaire Dönemi": [
+    "Legionnaire period",
+    "Période à la Légion",
+    "Zeit als Legionär"
+  ],
+  "Kişisel arşivde yer alan askerî dönem ve eğitim fotoğrafları.": [
+    "Military service and training photographs from the personal archive.",
+    "Photographies de la période militaire et de formation issues des archives personnelles.",
+    "Fotos aus Militärzeit und Ausbildung aus dem persönlichen Archiv."
+  ],
+  "Türkiye'ye Dönüş": [
+    "Return to Türkiye",
+    "Retour en Turquie",
+    "Rückkehr in die Türkei"
+  ],
+  "Sakatlık sonrasında Türkiye'ye dönüş ve güvenlik alanındaki çalışmaların devam etmesi.": [
+    "Return to Türkiye after injury and continuation of work in security.",
+    "Retour en Turquie après une blessure et poursuite des activités dans la sécurité.",
+    "Rückkehr in die Türkei nach einer Verletzung und Fortsetzung der Arbeit im Sicherheitsbereich."
+  ],
+  "SONRAKİ DÖNEM": [
+    "LATER YEARS",
+    "PÉRIODE ULTÉRIEURE",
+    "SPÄTERE JAHRE"
+  ],
+  "Krav Maga ve Güvenlik": [
+    "Krav Maga and security",
+    "Krav Maga et sécurité",
+    "Krav Maga und Sicherheit"
+  ],
+  "Kişisel güvenlik, yakın koruma ve Krav Maga alanındaki çalışmaların geliştirilmesi.": [
+    "Development of work in personal safety, close protection and Krav Maga.",
+    "Développement des activités en sécurité personnelle, protection rapprochée et Krav Maga.",
+    "Weiterentwicklung der Arbeit in persönlicher Sicherheit, Personenschutz und Krav Maga."
+  ],
+  "Lejyon Hizmet Kaydı Teyidi": [
+    "Confirmation of Legion service record",
+    "Confirmation du dossier de service à la Légion",
+    "Bestätigung des Legion-Dienstakteneinintrags"
+  ],
+  "5 KASIM 2025 · RESMÎ YAZIŞMA": [
+    "5 NOVEMBER 2025 · OFFICIAL CORRESPONDENCE",
+    "5 NOVEMBRE 2025 · CORRESPONDANCE OFFICIELLE",
+    "5. NOVEMBER 2025 · OFFIZIELLE KORRESPONDENZ"
+  ],
+  "Fransız Yabancı Lejyonu Eski Lejyonerler Bürosunun 5 Kasım 2025 tarihli resmî yanıtı": [
+    "Official response of 5 November 2025 from the French Foreign Legion’s former legionnaires office",
+    "Réponse officielle du 5 novembre 2025 du bureau des anciens légionnaires de la Légion étrangère française",
+    "Offizielle Antwort des Büros für ehemalige Legionäre der französischen Fremdenlegion vom 5. November 2025"
+  ],
+  "Resmî yazışmayı incele": [
+    "View the official correspondence",
+    "Consulter la correspondance officielle",
+    "Offizielle Korrespondenz ansehen"
+  ],
+  "5 Kasım 2025": [
+    "5 November 2025",
+    "5 novembre 2025",
+    "5. November 2025"
+  ],
+  "5 Kasım 2025 — Fransız Yabancı Lejyonu'nun resmî yanıtı": [
+    "5 November 2025 — Official response from the French Foreign Legion",
+    "5 novembre 2025 — Réponse officielle de la Légion étrangère française",
+    "5. November 2025 — Offizielle Antwort der französischen Fremdenlegion"
+  ],
+  "Konu: Demande de documents — ESS": [
+    "Subject: Request for documents — ESS",
+    "Objet : Demande de documents — ESS",
+    "Betreff: Dokumentenanfrage — ESS"
+  ],
+  "Kişisel Arşivden Kareler": [
+    "Images from the personal archive",
+    "Images des archives personnelles",
+    "Bilder aus dem persönlichen Archiv"
+  ],
+  "1994–1996 • FOTOĞRAF ARŞİVİ": [
+    "1994–1996 • PHOTO ARCHIVE",
+    "1994–1996 • ARCHIVES PHOTOGRAPHIQUES",
+    "1994–1996 • FOTOARCHIV"
+  ],
+  "Legionnaire döneminden kişisel arşiv çizimleri ve fotoğrafları.": [
+    "Personal archive illustrations and photographs from the Legionnaire period.",
+    "Dessins et photographies d’archives personnelles de la période à la Légion.",
+    "Zeichnungen und Fotos aus dem persönlichen Archiv der Legionärszeit."
+  ],
+  "Bir Hayatın Şarkısı": [
+    "A song of a life",
+    "La chanson d’une vie",
+    "Das Lied eines Lebens"
+  ],
+  "Bülent Çetin’in yaşamından, Lejyon yıllarından ve kişisel hatıralarından ilham alan Fransızca şarkı.": [
+    "A French-language song inspired by Bülent Çetin’s life, Legion years and personal memories.",
+    "Une chanson en français inspirée de la vie de Bülent Çetin, de ses années à la Légion et de ses souvenirs personnels.",
+    "Ein französischsprachiges Lied, inspiriert von Bülent Çetins Leben, seiner Legionärszeit und persönlichen Erinnerungen."
+  ],
+  "Geçmişten Bugüne": [
+    "From past to present",
+    "Du passé à aujourd’hui",
+    "Von damals bis heute"
+  ],
+  "Bu sayfa bir eğitim programından çok, kişisel geçmişin ve arşivin korunması amacıyla hazırlanmıştır.": [
+    "This page is intended to preserve personal history and archives rather than present a training programme.",
+    "Cette page vise à préserver une histoire et des archives personnelles plutôt qu’à présenter un programme de formation.",
+    "Diese Seite dient der Bewahrung persönlicher Geschichte und Archive und stellt kein Ausbildungsprogramm dar."
+  ],
+  "ARŞİV": [
+    "ARCHIVE",
+    "ARCHIVES",
+    "ARCHIV"
+  ],
+  "Bir Dönemin Hatırası": [
+    "Memories of a period",
+    "Souvenir d’une époque",
+    "Erinnerung an eine Zeit"
+  ],
+  "Fotoğraflar, 1990'lı yıllardaki askerî dönemden kalan kişisel hatıraların bir bölümünü belgelemektedir.": [
+    "The photographs document some personal memories from the military period in the 1990s.",
+    "Les photographies témoignent d’une partie des souvenirs personnels de la période militaire des années 1990.",
+    "Die Fotos dokumentieren persönliche Erinnerungen an die Militärzeit in den 1990er-Jahren."
+  ],
+  "Deneyimin Devamı": [
+    "Continuing the experience",
+    "La suite du parcours",
+    "Der weitere Werdegang"
+  ],
+  "Sonraki yıllarda kişisel güvenlik, yakın koruma ve Krav Maga alanındaki çalışmalar Bülent Çetin'in mesleki yaşamının önemli bir bölümünü oluşturdu.": [
+    "In the following years, work in personal safety, close protection and Krav Maga became an important part of Bülent Çetin’s professional life.",
+    "Les années suivantes, les activités en sécurité personnelle, protection rapprochée et Krav Maga ont constitué une part importante de la vie professionnelle de Bülent Çetin.",
+    "In den folgenden Jahren wurde die Arbeit in persönlicher Sicherheit, Personenschutz und Krav Maga zu einem wichtigen Teil von Bülent Çetins Berufsleben."
+  ],
+  "Krav Maga ve 4e Régiment": [
+    "Krav Maga and the 4e Régiment",
+    "Krav Maga et le 4e Régiment",
+    "Krav Maga und das 4e Régiment"
+  ],
+  "ARŞİV NOTU": [
+    "ARCHIVE NOTE",
+    "NOTE D’ARCHIVE",
+    "ARCHIVHINWEIS"
+  ],
+  "FRANSIZCA ARŞİV METNİ": [
+    "FRENCH ARCHIVE TEXT",
+    "TEXTE D’ARCHIVE EN FRANÇAIS",
+    "FRANZÖSISCHER ARCHIVTEXT"
+  ],
+  "Deneyimden Eğitime": [
+    "From experience to training",
+    "De l’expérience à la formation",
+    "Von der Erfahrung zur Ausbildung"
+  ],
+  "Geçmişte edinilen farklı deneyimlerin ardından çalışmalar kişisel güvenlik, yakın koruma ve Krav Maga eğitimleriyle devam etti.": [
+    "Following varied experiences, the work continued through personal safety, close-protection and Krav Maga training.",
+    "Après diverses expériences, les activités se sont poursuivies par des formations en sécurité personnelle, protection rapprochée et Krav Maga.",
+    "Nach unterschiedlichen früheren Erfahrungen wurde die Arbeit mit Ausbildungen in persönlicher Sicherheit, Personenschutz und Krav Maga fortgesetzt."
+  ],
+  "Kişisel Güvenlik": [
+    "Personal safety",
+    "Sécurité personnelle",
+    "Persönliche Sicherheit"
+  ],
+  "Farkındalık, mesafe ve değişen koşullara uyum sağlamaya yönelik eğitim yaklaşımı.": [
+    "A training approach focused on awareness, distance and adapting to changing conditions.",
+    "Une approche axée sur la vigilance, la distance et l’adaptation aux situations changeantes.",
+    "Ein Ausbildungsansatz mit Schwerpunkt auf Aufmerksamkeit, Distanz und Anpassung an veränderte Bedingungen."
+  ],
+  "Başlangıç seviyesinden ileri çalışmalara uzanan uygulamalı eğitim sistemi.": [
+    "A practical training system ranging from beginner to advanced levels.",
+    "Un système de formation pratique du niveau débutant aux exercices avancés.",
+    "Ein praxisorientiertes Ausbildungssystem von den Grundlagen bis zu fortgeschrittenen Übungen."
+  ],
+  "Güvenlik ve Close Protection alanındaki eğitim ve danışmanlık çalışmaları.": [
+    "Training and consulting in security and close protection.",
+    "Formation et conseil en sécurité et protection rapprochée.",
+    "Ausbildung und Beratung in Sicherheit und Personenschutz."
+  ],
+  "Geçmişten Bugüne Krav Maga Türk": [
+    "Krav Maga Türk: past to present",
+    "Krav Maga Türk : du passé à aujourd’hui",
+    "Krav Maga Türk: von damals bis heute"
   ]
 };
