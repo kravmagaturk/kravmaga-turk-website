@@ -5743,5 +5743,15 @@ export default {
     "Programme goals include coordination, technical awareness, balanced decisions, mental resilience, respect for partners and continuous improvement. Outcomes vary and training guarantees no result. Stop if pain or discomfort occurs and consult a health professional when needed.",
     "Les objectifs comprennent coordination, conscience technique, décisions équilibrées, résilience, respect du partenaire et progression continue. Les résultats varient et ne sont pas garantis. Arrêtez en cas de douleur ou malaise et consultez un professionnel de santé si nécessaire.",
     "Programmziele umfassen Koordination, technisches Bewusstsein, ausgewogene Entscheidungen, mentale Widerstandskraft, Respekt und kontinuierliche Entwicklung. Ergebnisse variieren und sind nicht garantiert. Bei Schmerzen oder Unwohlsein stoppen und bei Bedarf Fachpersonal konsultieren."
+  ],
+  "TEKNİK EĞİTİM · 25 ARALIK 2026": [
+    "TECHNICAL TRAINING · 25 DECEMBER 2026",
+    "FORMATION TECHNIQUE · 25 DÉCEMBRE 2026",
+    "TECHNIKTRAINING · 25. DEZEMBER 2026"
+  ],
+  "TEKNİK EĞİTİM · 27 ARALIK 2026": [
+    "TECHNICAL TRAINING · 27 DECEMBER 2026",
+    "FORMATION TECHNIQUE · 27 DÉCEMBRE 2026",
+    "TECHNIKTRAINING · 27. DEZEMBER 2026"
   ]
 };
