@@ -4258,5 +4258,35 @@ export default {
     "© Krav Maga Türk • Online training",
     "© Krav Maga Türk • Formation en ligne",
     "© Krav Maga Türk • Online-Training"
+  ],
+  "Kids Defense / Junior": [
+    "Kids Defense / Junior",
+    "Kids Defense / Junior",
+    "Kids Defense / Junior"
+  ],
+  "Kids: 6–8 yaş · Junior: 9–12 yaş": [
+    "Kids: ages 6–8 · Junior: ages 9–12",
+    "Kids : 6–8 ans · Junior : 9–12 ans",
+    "Kids: 6–8 Jahre · Junior: 9–12 Jahre"
+  ],
+  "Kids (6–8 yaş) ve Junior (9–12 yaş) için güvenlik, farkındalık ve yaşa uygun savunma eğitimi.": [
+    "Safety, awareness and age-appropriate self-defence training for Kids (ages 6–8) and Junior (ages 9–12).",
+    "Formation à la sécurité, à la vigilance et à l’autodéfense adaptée aux Kids (6–8 ans) et aux Juniors (9–12 ans).",
+    "Altersgerechtes Sicherheits-, Aufmerksamkeits- und Selbstverteidigungstraining für Kids (6–8 Jahre) und Junior (9–12 Jahre)."
+  ],
+  "Evet. Kids Defense 6–8 yaş, Junior programı ise 9–12 yaş grubuna yöneliktir.": [
+    "Yes. Kids Defense is for ages 6–8 and the Junior programme is for ages 9–12.",
+    "Oui. Kids Defense s’adresse aux 6–8 ans et le programme Junior aux 9–12 ans.",
+    "Ja. Kids Defense richtet sich an 6- bis 8-Jährige und das Juniorprogramm an 9- bis 12-Jährige."
+  ],
+  "Bire bir özel ders, grup seansları, kadınlara yönelik kişisel savunma ve Kids (6–8 yaş) ile Junior (9–12 yaş) programlarının güncel uygunluğu hakkında Krav Maga Türk ile iletişime geçebilirsiniz.": [
+    "Contact Krav Maga Türk for current availability of private lessons, group sessions, women’s self-defence and the Kids (ages 6–8) and Junior (ages 9–12) programmes.",
+    "Contactez Krav Maga Türk pour connaître les disponibilités des cours particuliers, séances collectives, formations d’autodéfense pour femmes et programmes Kids (6–8 ans) et Junior (9–12 ans).",
+    "Kontaktieren Sie Krav Maga Türk zur aktuellen Verfügbarkeit von Einzelstunden, Gruppentraining, Selbstverteidigung für Frauen und den Programmen Kids (6–8 Jahre) und Junior (9–12 Jahre)."
+  ],
+  "Kids Defense ve Junior programları, ders saatleri ve katılım koşulları hakkında bilgi almak için iletişim sayfamızdan bize ulaşabilirsiniz.": [
+    "Contact us through our contact page for information about Kids Defense and Junior programmes, class times and participation conditions.",
+    "Contactez-nous via notre page de contact pour les programmes Kids Defense et Junior, les horaires et les conditions de participation.",
+    "Kontaktieren Sie uns über die Kontaktseite für Informationen zu Kids Defense und Junior, Kurszeiten und Teilnahmebedingungen."
   ]
 };
