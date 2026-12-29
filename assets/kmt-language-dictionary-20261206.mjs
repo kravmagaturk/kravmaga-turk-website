@@ -4113,5 +4113,150 @@ export default {
     "Choose a topic",
     "Choisir un sujet",
     "Thema wählen"
+  ],
+  "KRAV MAGA TÜRK • EĞİTİM PLATFORMU": [
+    "KRAV MAGA TÜRK • LEARNING PLATFORM",
+    "KRAV MAGA TÜRK • PLATEFORME DE FORMATION",
+    "KRAV MAGA TÜRK • LERNPLATTFORM"
+  ],
+  "Basic Combatives, The Best Defense ve Materyal ana müfredatı; video dersleri, Practitioner / Graduate test hazırlığı ve kişisel ilerleme takibiyle tek platformda.": [
+    "Basic Combatives, The Best Defense and equipment curriculum in one platform, with video lessons, Practitioner / Graduate test preparation and personal progress tracking.",
+    "Les programmes Basic Combatives, The Best Defense et matériel sur une même plateforme, avec cours vidéo, préparation aux tests Practitioner / Graduate et suivi individuel.",
+    "Basic Combatives, The Best Defense und Ausrüstungscurriculum auf einer Plattform mit Videolektionen, Practitioner-/Graduate-Testvorbereitung und persönlicher Fortschrittsverfolgung."
+  ],
+  "Öğrenci Girişi": [
+    "Student login",
+    "Connexion élève",
+    "Schüleranmeldung"
+  ],
+  "Sicil numaranızla erişim isteği gönderin. Yönetici onayından sonra Google hesabınızı bağlayabilirsiniz.": [
+    "Send an access request using your registration number. You can link your Google account after administrator approval.",
+    "Envoyez une demande d’accès avec votre numéro d’inscription. Vous pourrez associer votre compte Google après validation de l’administrateur.",
+    "Senden Sie eine Zugangsanfrage mit Ihrer Registrierungsnummer. Nach Genehmigung durch die Verwaltung können Sie Ihr Google-Konto verknüpfen."
+  ],
+  "Sicil numaranız": [
+    "Your registration number",
+    "Votre numéro d’inscription",
+    "Ihre Registrierungsnummer"
+  ],
+  "Online Eğitime Gir": [
+    "Enter online training",
+    "Accéder à la formation en ligne",
+    "Zum Online-Training"
+  ],
+  "Google ile Giriş Yap": [
+    "Sign in with Google",
+    "Se connecter avec Google",
+    "Mit Google anmelden"
+  ],
+  "Müfredat": [
+    "Curriculum",
+    "Programme",
+    "Lehrplan"
+  ],
+  "Giriş bekleniyor": [
+    "Waiting for sign-in",
+    "En attente de connexion",
+    "Anmeldung ausstehend"
+  ],
+  "Bir ders seçin": [
+    "Select a lesson",
+    "Sélectionnez un cours",
+    "Lektion auswählen"
+  ],
+  "Ders oynatıcı burada açılacak.": [
+    "The lesson player will open here.",
+    "Le lecteur de cours s’ouvrira ici.",
+    "Der Unterrichtsplayer wird hier geöffnet."
+  ],
+  "KMT AKILLI VİDEO PANELİ": [
+    "KMT SMART VIDEO PANEL",
+    "PANNEAU VIDÉO INTELLIGENT KMT",
+    "KMT SMART-VIDEO-PANEL"
+  ],
+  "‹ Önceki ders": [
+    "‹ Previous lesson",
+    "‹ Cours précédent",
+    "‹ Vorherige Lektion"
+  ],
+  "↺ 10 sn": [
+    "↺ 10 sec",
+    "↺ 10 s",
+    "↺ 10 Sek."
+  ],
+  "▶ Oynat": [
+    "▶ Play",
+    "▶ Lire",
+    "▶ Abspielen"
+  ],
+  "10 sn ↻": [
+    "10 sec ↻",
+    "10 s ↻",
+    "10 Sek. ↻"
+  ],
+  "Sonraki ders ›": [
+    "Next lesson ›",
+    "Cours suivant ›",
+    "Nächste Lektion ›"
+  ],
+  "Hız": [
+    "Speed",
+    "Vitesse",
+    "Geschwindigkeit"
+  ],
+  "⛶ Tam ekran": [
+    "⛶ Fullscreen",
+    "⛶ Plein écran",
+    "⛶ Vollbild"
+  ],
+  "TAMAMLANAN": [
+    "COMPLETED",
+    "TERMINÉS",
+    "ABGESCHLOSSEN"
+  ],
+  "TOPLAM DERS": [
+    "TOTAL LESSONS",
+    "TOTAL DES COURS",
+    "LEKTIONEN GESAMT"
+  ],
+  "İLERLEME": [
+    "PROGRESS",
+    "PROGRESSION",
+    "FORTSCHRITT"
+  ],
+  "İZLENEN DK.": [
+    "MINUTES WATCHED",
+    "MINUTES VISIONNÉES",
+    "ANGESEHENE MIN."
+  ],
+  "Video zaman çizelgesi": [
+    "Video timeline",
+    "Chronologie de la vidéo",
+    "Video-Zeitleiste"
+  ],
+  "Video oynatma hızı": [
+    "Video playback speed",
+    "Vitesse de lecture vidéo",
+    "Videowiedergabegeschwindigkeit"
+  ],
+  "Video oynatma ve ders geçişleri": [
+    "Video playback and lesson navigation",
+    "Lecture vidéo et navigation entre les cours",
+    "Videowiedergabe und Lektionsnavigation"
+  ],
+  "KMT akıllı video eğitim oynatıcısı": [
+    "KMT smart video lesson player",
+    "Lecteur vidéo pédagogique intelligent KMT",
+    "KMT Smart-Videolernplayer"
+  ],
+  "İşaretlenmiş video bölümleri": [
+    "Marked video chapters",
+    "Chapitres vidéo marqués",
+    "Markierte Videoabschnitte"
+  ],
+  "© Krav Maga Türk • Online Eğitim": [
+    "© Krav Maga Türk • Online training",
+    "© Krav Maga Türk • Formation en ligne",
+    "© Krav Maga Türk • Online-Training"
   ]
 };
