@@ -2853,5 +2853,400 @@ export default {
     "An adult Krav Maga group training with instructors in the gym",
     "Un groupe d’adultes pratiquant le Krav Maga avec des instructeurs en salle",
     "Eine erwachsene Krav-Maga-Gruppe trainiert mit Lehrkräften in der Halle"
+  ],
+  "Akademiyi ve eğitim ortamını görmek için randevu oluşturun. İlk kez katılacak öğrenciler başlangıç sınıfından başlar.": [
+    "Arrange an appointment to see the academy and training environment. First-time participants start in the beginner class.",
+    "Prenez rendez-vous pour découvrir l’académie et son environnement. Les nouveaux participants commencent dans le groupe débutant.",
+    "Vereinbaren Sie einen Termin, um die Akademie und das Trainingsumfeld kennenzulernen. Neue Teilnehmende beginnen in der Anfängergruppe."
+  ],
+  "Kadıköy • Göztepe • Bire bir eğitim": [
+    "Kadıköy • Göztepe • One-to-one training",
+    "Kadıköy • Göztepe • Formation individuelle",
+    "Kadıköy • Göztepe • Einzeltraining"
+  ],
+  "Dersleri seviyenize, hedeflerinize ve ilerleme hızınıza göre planlıyoruz.": [
+    "We plan lessons around your level, goals and pace of progress.",
+    "Nous adaptons les cours à votre niveau, à vos objectifs et à votre rythme de progression.",
+    "Wir planen den Unterricht passend zu Ihrem Niveau, Ihren Zielen und Ihrem Lerntempo."
+  ],
+  "Ders Paketleri": [
+    "Lesson packages",
+    "Formules de cours",
+    "Unterrichtspakete"
+  ],
+  "Yeni Nesil Özel Eğitim Modeli": [
+    "A new private training model",
+    "Un nouveau modèle de formation privée",
+    "Ein neues Modell für Einzelunterricht"
+  ],
+  "1 Ocak 2027 itibarıyla kişisel savunma, gerçekçi tehdit senaryoları ve yakın koruma prensiplerini seviyenize özel programla çalışabilirsiniz. Başlangıçtan ileri seviyeye 60 dakikalık dersler, Baş Eğitmen Bülent Çetin ile anlaşmalı spor stüdyolarında randevulu olarak planlanır. Kadıköy, Göztepe Bağdat Caddesi eğitim noktamızda ders günleri ve saatleri randevu sırasında belirlenir.": [
+    "From 1 January 2027, you can study personal defence, realistic threat scenarios and close-protection principles in a programme tailored to your level. Sixty-minute lessons from beginner to advanced levels are arranged by appointment with Head Instructor Bülent Çetin at partner sports studios. Days and times at our Göztepe, Bağdat Caddesi training location in Kadıköy are agreed when booking.",
+    "À partir du 1er janvier 2027, vous pouvez travailler l’autodéfense, des scénarios réalistes et les principes de protection rapprochée dans un programme adapté à votre niveau. Les cours de 60 minutes, du niveau débutant au niveau avancé, sont organisés sur rendez-vous avec l’instructeur principal Bülent Çetin dans des studios partenaires. Les jours et horaires à Göztepe, Bağdat Caddesi, Kadıköy, sont fixés lors de la réservation.",
+    "Ab dem 1. Januar 2027 können Sie Selbstverteidigung, realistische Bedrohungsszenarien und Grundsätze des Personenschutzes in einem auf Ihr Niveau abgestimmten Programm üben. 60-minütige Stunden vom Anfänger- bis zum Fortgeschrittenenniveau werden nach Vereinbarung mit Cheftrainer Bülent Çetin in Partnerstudios geplant. Tage und Zeiten am Trainingsort Göztepe, Bağdat Caddesi, Kadıköy, werden bei der Terminvereinbarung festgelegt."
+  ],
+  "Özel Ders Nasıl Uygulanır?": [
+    "How do private lessons work?",
+    "Comment se déroulent les cours particuliers ?",
+    "Wie läuft Einzelunterricht ab?"
+  ],
+  "Bire Bir Eğitim": [
+    "One-to-one training",
+    "Formation individuelle",
+    "Einzeltraining"
+  ],
+  "Krav Maga özel derslerinde eğitmen ve öğrenci bire bir çalışır. Bu yapı, tekniklerin öğrencinin gelişim hızına göre çalışılmasına ve ders süresinin daha verimli kullanılmasına olanak sağlar.": [
+    "In private Krav Maga lessons, instructor and student work one-to-one. This allows techniques to be practised at the student’s pace and lesson time to be used efficiently.",
+    "Dans les cours particuliers de Krav Maga, l’instructeur et l’élève travaillent individuellement. Les techniques peuvent ainsi être adaptées au rythme de progression de l’élève et le temps de cours utilisé efficacement.",
+    "Im privaten Krav-Maga-Unterricht trainieren Lehrkraft und Schüler einzeln. Dadurch können Techniken im individuellen Lerntempo geübt und die Unterrichtszeit effizient genutzt werden."
+  ],
+  "Eğitim 10 derslik paketler şeklinde uygulanır. Önerilen çalışma düzeni haftada iki seans ve dersler arasında bir gün ara verilmesidir.": [
+    "Training is organised in packages of 10 lessons. The recommended schedule is two sessions per week with a day between lessons.",
+    "La formation est organisée en formules de 10 cours. Le rythme recommandé est de deux séances par semaine, avec un jour de repos entre les cours.",
+    "Das Training ist in Paketen zu zehn Stunden organisiert. Empfohlen werden zwei Einheiten pro Woche mit einem Tag Pause zwischen den Stunden."
+  ],
+  "Krav Maga Türk özel ders paketleri": [
+    "Krav Maga Türk private lesson packages are taught by",
+    "Les formules de cours particuliers Krav Maga Türk sont dispensées par",
+    "Die Einzelunterrichtspakete von Krav Maga Türk werden von"
+  ],
+  "tarafından verilmektedir.": [
+    ".",
+    " .",
+    "durchgeführt."
+  ],
+  "Bire Bir Ders Paketi": [
+    "One-to-one lesson package",
+    "Formule de cours individuels",
+    "Einzelunterrichtspaket"
+  ],
+  "Çalışma Sistemi": [
+    "Training format",
+    "Organisation de la formation",
+    "Trainingsablauf"
+  ],
+  "Her seans teknik çalışma, uygulama ve tekrar süreçlerinden oluşur.": [
+    "Each session consists of technical work, practice and repetition.",
+    "Chaque séance comprend un travail technique, de la pratique et des répétitions.",
+    "Jede Einheit besteht aus Technikarbeit, Anwendung und Wiederholung."
+  ],
+  "45 Dakika Teknik": [
+    "45 minutes of technique",
+    "45 minutes de technique",
+    "45 Minuten Technik"
+  ],
+  "Dersin ana bölümünde Krav Maga teknikleri eğitmen eşliğinde bire bir çalışılır.": [
+    "The main part of the lesson involves one-to-one practice of Krav Maga techniques with the instructor.",
+    "La partie principale du cours est consacrée à la pratique individuelle des techniques de Krav Maga avec l’instructeur.",
+    "Im Hauptteil werden Krav-Maga-Techniken einzeln mit der Lehrkraft geübt."
+  ],
+  "15 Dakika Etüt": [
+    "15 minutes of review",
+    "15 minutes de révision",
+    "15 Minuten Nachbereitung"
+  ],
+  "Teknik çalışmanın ardından dinlenme, tekrar ve değerlendirme süreci uygulanır.": [
+    "Technical practice is followed by rest, review and assessment.",
+    "Le travail technique est suivi d’un temps de repos, de répétition et d’évaluation.",
+    "Auf die Technikarbeit folgen Ruhe, Wiederholung und Auswertung."
+  ],
+  "10 Derslik Paket": [
+    "10-lesson package",
+    "Formule de 10 cours",
+    "Paket mit 10 Stunden"
+  ],
+  "Paket birbirini takip eden derslerle kademeli öğrenme ve gelişim üzerine kuruludur.": [
+    "The package is structured around progressive learning through successive lessons.",
+    "La formule repose sur un apprentissage progressif au fil des cours successifs.",
+    "Das Paket baut auf schrittweisem Lernen in aufeinanderfolgenden Stunden auf."
+  ],
+  "Özel Ders Paketleri": [
+    "Private lesson packages",
+    "Formules de cours particuliers",
+    "Einzelunterrichtspakete"
+  ],
+  "Eğitim Paketleri": [
+    "Training packages",
+    "Formules de formation",
+    "Trainingspakete"
+  ],
+  "Her eğitim paketi 10 dersten oluşur. Paketler temel seviyeden ileri seviyeye doğru ilerler.": [
+    "Each training package contains 10 lessons. Packages progress from basic to advanced levels.",
+    "Chaque formule comprend 10 cours. Les formules progressent du niveau de base au niveau avancé.",
+    "Jedes Trainingspaket umfasst zehn Stunden. Die Pakete führen vom Grund- zum Fortgeschrittenenniveau."
+  ],
+  "1. Paket": [
+    "Package 1",
+    "Formule 1",
+    "Paket 1"
+  ],
+  "2. Paket": [
+    "Package 2",
+    "Formule 2",
+    "Paket 2"
+  ],
+  "Temel Seviye": [
+    "Basic level",
+    "Niveau de base",
+    "Grundniveau"
+  ],
+  "İleri Seviye": [
+    "Advanced level",
+    "Niveau avancé",
+    "Fortgeschrittenenniveau"
+  ],
+  "Basit savunma hareketleri ve temel prensipler.": [
+    "Simple defensive movements and basic principles.",
+    "Mouvements de défense simples et principes fondamentaux.",
+    "Einfache Verteidigungsbewegungen und Grundprinzipien."
+  ],
+  "İleri savunma tekniklerine hazırlık çalışmaları.": [
+    "Preparatory work for advanced defensive techniques.",
+    "Travail préparatoire aux techniques de défense avancées.",
+    "Vorbereitung auf fortgeschrittene Verteidigungstechniken."
+  ],
+  "MATERYAL": [
+    "EQUIPMENT",
+    "MATÉRIEL",
+    "AUSRÜSTUNG"
+  ],
+  "Sopa ve bıçak tehdidine karşı savunma çalışmaları.": [
+    "Defence training concerning stick and knife threats.",
+    "Formation à la défense face aux menaces avec bâton et couteau.",
+    "Verteidigungstraining zu Stock- und Messerbedrohungen."
+  ],
+  "Paket Sonu": [
+    "At the end of the package",
+    "À la fin de la formule",
+    "Am Ende des Pakets"
+  ],
+  "Silah tehdidine karşı savunma çalışmaları ve ilgili uygulamalar.": [
+    "Defence training and related exercises concerning weapon threats.",
+    "Formation à la défense face aux menaces armées et exercices associés.",
+    "Verteidigungstraining und Übungen zu Waffenbedrohungen."
+  ],
+  "Paket kapsamında ileri seviye teknik çalışmalar.": [
+    "Advanced technical work within the package.",
+    "Travail technique avancé dans le cadre de la formule.",
+    "Fortgeschrittene Technikarbeit im Rahmen des Pakets."
+  ],
+  "Kesici alet tehditlerine yönelik savunma çalışmaları.": [
+    "Defence training concerning edged-weapon threats.",
+    "Formation à la défense face aux menaces d’armes blanches.",
+    "Verteidigungstraining zu Bedrohungen durch Schneidwerkzeuge."
+  ],
+  "Özel Ders Koşulları": [
+    "Private lesson conditions",
+    "Conditions des cours particuliers",
+    "Bedingungen für Einzelunterricht"
+  ],
+  "Bilgilendirme": [
+    "Information",
+    "Informations",
+    "Informationen"
+  ],
+  "Randevu oluşturmadan önce özel ders çalışma koşullarını inceleyebilirsiniz.": [
+    "Review the private lesson conditions before booking.",
+    "Consultez les conditions des cours particuliers avant de réserver.",
+    "Lesen Sie vor der Terminvereinbarung die Bedingungen für Einzelunterricht."
+  ],
+  "Ders Koşulları": [
+    "Lesson conditions",
+    "Conditions des cours",
+    "Unterrichtsbedingungen"
+  ],
+  "Bir seans 60 dakika sürer.": [
+    "A session lasts 60 minutes.",
+    "Une séance dure 60 minutes.",
+    "Eine Einheit dauert 60 Minuten."
+  ],
+  "10 derslik paketin geçerlilik süresi 2 aydır.": [
+    "The 10-lesson package is valid for two months.",
+    "La formule de 10 cours est valable deux mois.",
+    "Das Paket mit zehn Stunden ist zwei Monate gültig."
+  ],
+  "Önerilen çalışma haftada iki seanstır.": [
+    "The recommended schedule is two sessions per week.",
+    "Le rythme recommandé est de deux séances par semaine.",
+    "Empfohlen werden zwei Einheiten pro Woche."
+  ],
+  "Derslerin arasında bir gün ara verilmesi önerilir.": [
+    "A day’s break between lessons is recommended.",
+    "Une journée de repos entre les cours est recommandée.",
+    "Ein Tag Pause zwischen den Stunden wird empfohlen."
+  ],
+  "Aynı gün yapılan ders iptalleri kabul edilmez.": [
+    "Same-day lesson cancellations are not accepted.",
+    "Les annulations de cours le jour même ne sont pas acceptées.",
+    "Absagen am selben Tag werden nicht akzeptiert."
+  ],
+  "Özel derslerde deneme dersi bulunmamaktadır.": [
+    "Trial lessons are not available for private lessons.",
+    "Aucun cours d’essai n’est proposé pour les cours particuliers.",
+    "Für Einzelunterricht gibt es keine Probestunde."
+  ],
+  "Dersler eğitim noktalarımızda bire bir eğitmen eşliğinde gerçekleştirilir.": [
+    "Lessons take place one-to-one with an instructor at our training locations.",
+    "Les cours ont lieu individuellement avec un instructeur dans nos lieux de formation.",
+    "Der Unterricht findet einzeln mit einer Lehrkraft an unseren Trainingsorten statt."
+  ],
+  "Önemli Bilgiler": [
+    "Important information",
+    "Informations importantes",
+    "Wichtige Informationen"
+  ],
+  "Özel dersler Bülent Çetin tarafından verilir.": [
+    "Private lessons are taught by Bülent Çetin.",
+    "Les cours particuliers sont dispensés par Bülent Çetin.",
+    "Der Einzelunterricht wird von Bülent Çetin erteilt."
+  ],
+  "Ders saatleri uygunluk durumuna göre planlanır.": [
+    "Lesson times are scheduled subject to availability.",
+    "Les horaires sont fixés selon les disponibilités.",
+    "Die Unterrichtszeiten werden nach Verfügbarkeit vereinbart."
+  ],
+  "50 yaş üzerindeki katılımcılardan efor ve kalp EKO raporu istenir.": [
+    "Participants over 50 are asked to provide exercise stress test and echocardiogram reports.",
+    "Les participants de plus de 50 ans doivent fournir les résultats d’une épreuve d’effort et d’une échocardiographie.",
+    "Teilnehmende über 50 Jahre werden um Belastungstest- und Echokardiografiebefunde gebeten."
+  ],
+  "Akademi dışında yapılacak eğitimler ayrıca planlanır ve fiyatlandırılır.": [
+    "Training outside the academy is planned and priced separately.",
+    "Les formations hors académie sont organisées et tarifées séparément.",
+    "Training außerhalb der Akademie wird gesondert geplant und berechnet."
+  ],
+  "Randevu ve paket uygunluğu için ödeme öncesinde iletişime geçiniz.": [
+    "Contact us about appointments and package availability before paying.",
+    "Contactez-nous avant tout paiement pour vérifier les rendez-vous et disponibilités.",
+    "Bitte kontaktieren Sie uns vor der Zahlung zu Terminen und Paketverfügbarkeit."
+  ],
+  "Özel Ders Ücretleri": [
+    "Private lesson prices",
+    "Tarifs des cours particuliers",
+    "Preise für Einzelunterricht"
+  ],
+  "Krav Maga Özel Ders Ücretleri": [
+    "Krav Maga private lesson prices",
+    "Tarifs des cours particuliers de Krav Maga",
+    "Preise für Krav-Maga-Einzelunterricht"
+  ],
+  "Bire Bir Özel Ders": [
+    "One-to-one private lesson",
+    "Cours particulier individuel",
+    "Einzelunterricht"
+  ],
+  "Eğitmen ile bire bir 60 dakikalık Krav Maga seansı.": [
+    "A 60-minute one-to-one Krav Maga session with an instructor.",
+    "Une séance individuelle de Krav Maga de 60 minutes avec un instructeur.",
+    "Eine 60-minütige Krav-Maga-Einzeleinheit mit einer Lehrkraft."
+  ],
+  "Seans": [
+    "Session",
+    "Séance",
+    "Einheit"
+  ],
+  "60 Dakika": [
+    "60 minutes",
+    "60 minutes",
+    "60 Minuten"
+  ],
+  "Ders": [
+    "Lesson",
+    "Cours",
+    "Stunde"
+  ],
+  "1 Ders": [
+    "1 lesson",
+    "1 cours",
+    "1 Stunde"
+  ],
+  "Fiyat": [
+    "Price",
+    "Prix",
+    "Preis"
+  ],
+  "4.000 ₺ + KDV": [
+    "₺4,000 + VAT",
+    "4 000 ₺ + TVA",
+    "4.000 ₺ + MwSt."
+  ],
+  "Önerilen program haftada 2 ders olmak üzere 10 seanstan oluşur.": [
+    "The recommended programme comprises 10 sessions at two lessons per week.",
+    "Le programme recommandé comprend 10 séances à raison de deux cours par semaine.",
+    "Das empfohlene Programm umfasst zehn Einheiten bei zwei Stunden pro Woche."
+  ],
+  "Grup Özel Ders Fiyatları": [
+    "Private group lesson prices",
+    "Tarifs des cours privés en groupe",
+    "Preise für privaten Gruppenunterricht"
+  ],
+  "60 dakikalık tek ders için grup toplamı": [
+    "Total group price for one 60-minute lesson",
+    "Prix total du groupe pour un cours de 60 minutes",
+    "Gesamtpreis für eine 60-minütige Gruppenstunde"
+  ],
+  "2 kişi": [
+    "2 people",
+    "2 personnes",
+    "2 Personen"
+  ],
+  "3 kişi": [
+    "3 people",
+    "3 personnes",
+    "3 Personen"
+  ],
+  "4 kişi": [
+    "4 people",
+    "4 personnes",
+    "4 Personen"
+  ],
+  "Her ders ayrı ödenir. Toplu ödeme alınmaz.": [
+    "Each lesson is paid separately. No advance lump-sum payment is taken.",
+    "Chaque cours est payé séparément. Aucun paiement global anticipé n’est demandé.",
+    "Jede Stunde wird einzeln bezahlt. Eine Vorauszahlung des Gesamtbetrags wird nicht erhoben."
+  ],
+  "Yerinde Eğitim": [
+    "On-site training",
+    "Formation sur site",
+    "Training vor Ort"
+  ],
+  "AKADEMİ DIŞI EĞİTİM": [
+    "TRAINING OUTSIDE THE ACADEMY",
+    "FORMATION HORS ACADÉMIE",
+    "TRAINING AUSSERHALB DER AKADEMIE"
+  ],
+  "Akademi dışında bireysel veya kurumsal Krav Maga eğitimi talep ediyorsanız paket, konum ve çalışma koşullarına göre ayrıca planlanabilir.": [
+    "Individual or corporate Krav Maga training outside the academy can be arranged separately based on the package, location and conditions.",
+    "Une formation Krav Maga individuelle ou en entreprise hors académie peut être organisée séparément selon la formule, le lieu et les conditions.",
+    "Individuelles oder betriebliches Krav-Maga-Training außerhalb der Akademie kann je nach Paket, Ort und Bedingungen gesondert geplant werden."
+  ],
+  "Özel Teklif İsteyin": [
+    "Request a tailored quote",
+    "Demander un devis personnalisé",
+    "Individuelles Angebot anfragen"
+  ],
+  "Yerinde eğitim talepleri için konum ve paket bilgisini iletişim sayfası üzerinden iletebilirsiniz.": [
+    "For on-site training, send your location and package details through the contact page.",
+    "Pour une formation sur site, indiquez le lieu et la formule via la page de contact.",
+    "Für Training vor Ort übermitteln Sie Standort und Paketwunsch über die Kontaktseite."
+  ],
+  "Özel Ders İçin Randevu Alın": [
+    "Book a private lesson",
+    "Prendre rendez-vous pour un cours particulier",
+    "Termin für Einzelunterricht vereinbaren"
+  ],
+  "Paket ve uygun ders saatleri hakkında bilgi almak için iletişim sayfamız üzerinden bize ulaşabilirsiniz.": [
+    "Contact us through our contact page for package details and available lesson times.",
+    "Contactez-nous via notre page de contact pour connaître les formules et les horaires disponibles.",
+    "Kontaktieren Sie uns über die Kontaktseite für Paketinformationen und verfügbare Unterrichtszeiten."
+  ],
+  "WhatsApp ile Özel Ders Bilgisi Al": [
+    "Ask about private lessons via WhatsApp",
+    "Se renseigner sur les cours particuliers par WhatsApp",
+    "Einzelunterricht über WhatsApp anfragen"
+  ],
+  "İletişim Bilgileri": [
+    "Contact information",
+    "Coordonnées",
+    "Kontaktinformationen"
   ]
 };
