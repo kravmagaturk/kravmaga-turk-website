@@ -5448,5 +5448,150 @@ export default {
     "Group classes • Private lessons • Kids (6–8) • Junior (9–12)",
     "Cours collectifs • Cours privés • Kids (6–8 ans) • Junior (9–12 ans)",
     "Gruppenkurse • Einzelunterricht • Kids (6–8) • Junior (9–12)"
+  ],
+  "Eğitim içerikleri": [
+    "Training resources",
+    "Ressources de formation",
+    "Trainingsinhalte"
+  ],
+  "İnsan anatomisini tanımak, kişisel savunma eğitiminde yalnızca fiziksel hareketleri anlamak için değil, kişinin kendisini ve eğitim arkadaşını koruyabilmesi için de önemlidir. Krav Maga Türk'ün yaklaşımı, tehlikenin farkına varmak, güvenli karar almak ve gereksiz yaralanmayı önlemektir.": [
+    "Understanding human anatomy in self-defence training helps people understand movement and protect themselves and their training partners. Krav Maga Türk’s approach is to recognise danger, make safe decisions and prevent unnecessary injury.",
+    "En formation d’autodéfense, connaître l’anatomie humaine aide à comprendre les mouvements et à protéger soi-même et son partenaire. L’approche de Krav Maga Türk consiste à reconnaître le danger, prendre des décisions sûres et prévenir les blessures inutiles.",
+    "Das Verständnis der menschlichen Anatomie hilft im Selbstverteidigungstraining, Bewegungen zu verstehen und sich selbst sowie Trainingspartner zu schützen. Der Ansatz von Krav Maga Türk besteht darin, Gefahren zu erkennen, sichere Entscheidungen zu treffen und unnötige Verletzungen zu vermeiden."
+  ],
+  "Önemli sağlık uyarısı:": [
+    "Important health warning:",
+    "Avertissement sanitaire important :",
+    "Wichtiger Gesundheitshinweis:"
+  ],
+  "Şemada yer alan geçici etki ve kalıcı hasar oluşmayacağına dair ifadeler tıbbi garanti değildir. Boyun bölgesine bası, görünür yaralanma olmasa da ciddi ve hayati tehlike oluşturabilir. Şema bir uygulama talimatı değildir.": [
+    "Claims in the diagram about temporary effects and the absence of permanent harm are not medical guarantees. Pressure on the neck can cause serious or life-threatening harm even without visible injury. The diagram is not an instruction for practice.",
+    "Les indications du schéma concernant des effets temporaires et l’absence de dommages permanents ne constituent pas une garantie médicale. Une pression sur le cou peut entraîner un danger grave ou vital même sans blessure visible. Le schéma n’est pas une instruction de pratique.",
+    "Aussagen im Schaubild über vorübergehende Wirkungen und das Ausbleiben dauerhafter Schäden sind keine medizinische Garantie. Druck auf den Hals kann auch ohne sichtbare Verletzung schwerwiegende oder lebensbedrohliche Folgen haben. Das Schaubild ist keine Übungsanleitung."
+  ],
+  "NHS sağlık bilgilendirmesi": [
+    "NHS health information",
+    "Informations de santé du NHS",
+    "Gesundheitsinformationen des NHS"
+  ],
+  "Dim Mak: Anatomik farkındalık şeması. Görseli büyütmek için dokunun.": [
+    "Dim Mak: anatomical awareness diagram. Tap to enlarge.",
+    "Dim Mak : schéma de conscience anatomique. Touchez pour agrandir.",
+    "Dim Mak: Schaubild zum anatomischen Bewusstsein. Zum Vergrößern tippen."
+  ],
+  "1. Dim Mak kavramına eleştirel yaklaşım": [
+    "1. A critical approach to Dim Mak",
+    "1. Approche critique du concept Dim Mak",
+    "1. Kritische Betrachtung des Begriffs Dim Mak"
+  ],
+  "Dim Mak, bazı geleneksel dövüş sanatları anlatılarında insan vücudunun hassasiyetleriyle ilişkilendirilen bir terimdir. Bu anlatıları tıbbi bilgiyle karıştırmamak gerekir. Belirli bir temasın her insanda aynı sonucu doğuracağı veya bir hareketin kişiyi kesin olarak etkisiz bırakacağı varsayılmamalıdır. Eğitimde bu tür iddialar bir uygulama hedefi olarak kullanılmaz.": [
+    "Dim Mak is a term associated with bodily vulnerabilities in some traditional martial arts accounts. Such accounts should not be confused with medical knowledge. One should not assume that a particular contact has the same effect on everyone or that a movement will certainly incapacitate a person. Such claims are not used as training objectives.",
+    "Dim Mak est un terme associé aux vulnérabilités du corps dans certains récits d’arts martiaux traditionnels. Ces récits ne doivent pas être confondus avec des connaissances médicales. Il ne faut pas supposer qu’un contact produit le même effet chez tous ou qu’un mouvement neutralise nécessairement une personne. Ces affirmations ne constituent pas des objectifs d’entraînement.",
+    "Dim Mak ist ein Begriff, der in manchen Überlieferungen traditioneller Kampfkünste mit körperlichen Empfindlichkeiten verbunden wird. Diese Überlieferungen dürfen nicht mit medizinischem Wissen verwechselt werden. Man darf nicht annehmen, dass ein bestimmter Kontakt bei allen Menschen gleich wirkt oder eine Bewegung jemanden sicher außer Gefecht setzt. Solche Behauptungen sind keine Trainingsziele."
+  ],
+  "2. Anatomik farkındalık neden önemlidir?": [
+    "2. Why is anatomical awareness important?",
+    "2. Pourquoi la conscience anatomique est-elle importante ?",
+    "2. Warum ist anatomisches Bewusstsein wichtig?"
+  ],
+  "Anatomi eğitimi; hareket kapasitesini, eklem sağlığını, dengeyi ve kişinin fiziksel sınırlarını anlamaya yardımcı olur. Temaslı antrenmanın riskleri bireyin yaşına, sağlık durumuna, yorgunluğuna ve çalışma koşullarına göre değişebilir. Eğitimde temel amaç korunma ve sakatlanmanın önlenmesidir; hassasiyetlerin sınanması değildir.": [
+    "Anatomy education helps people understand movement capacity, joint health, balance and physical limits. Contact-training risks vary with age, health, fatigue and training conditions. The aim is protection and injury prevention, not testing vulnerabilities.",
+    "La formation en anatomie aide à comprendre la mobilité, la santé des articulations, l’équilibre et les limites physiques. Les risques de l’entraînement avec contact varient selon l’âge, la santé, la fatigue et les conditions de pratique. L’objectif est la protection et la prévention des blessures, non l’épreuve des vulnérabilités.",
+    "Anatomiekenntnisse helfen, Beweglichkeit, Gelenkgesundheit, Gleichgewicht und körperliche Grenzen zu verstehen. Risiken beim Kontakttraining variieren je nach Alter, Gesundheit, Ermüdung und Trainingsbedingungen. Ziel sind Schutz und Verletzungsprävention, nicht das Testen von Empfindlichkeiten."
+  ],
+  "3. Kontrollü ve kademeli eğitim": [
+    "3. Controlled, gradual training",
+    "3. Entraînement contrôlé et progressif",
+    "3. Kontrolliertes und schrittweises Training"
+  ],
+  "Çalışma öncesinde uygun ısınma yapılır; yoğunluk katılımcının seviyesine göre artırılır.": [
+    "Warm up appropriately before practice and increase intensity according to the participant’s level.",
+    "Échauffez-vous avant la pratique et augmentez l’intensité selon le niveau du participant.",
+    "Vor dem Üben angemessen aufwärmen und die Intensität dem Niveau entsprechend steigern."
+  ],
+  "Katılımcıların sınırları ve karşılıklı onayı gözetilir; eşli çalışmalarda önceden bir durma işareti belirlenir.": [
+    "Respect participants’ limits and mutual consent; agree on a stop signal before partner practice.",
+    "Respectez les limites et le consentement mutuel ; convenez d’un signal d’arrêt avant le travail en binôme.",
+    "Grenzen und gegenseitige Zustimmung beachten und vor Partnerübungen ein Stoppsignal vereinbaren."
+  ],
+  "Koruyucu ekipman ve uygun eğitim araçları kullanılır. Ekipmanın tüm yaralanmaları önleyemeyeceği unutulmamalıdır.": [
+    "Use protective equipment and suitable training tools. Equipment cannot prevent every injury.",
+    "Utilisez des protections et du matériel adapté. Les équipements ne peuvent pas prévenir toutes les blessures.",
+    "Schutzausrüstung und geeignete Trainingsmittel verwenden. Ausrüstung kann nicht jede Verletzung verhindern."
+  ],
+  "Eğitim arkadaşında ağrı, baş dönmesi veya olağandışı rahatsızlık görüldüğünde çalışma derhal durdurulur.": [
+    "Stop immediately if a training partner experiences pain, dizziness or unusual discomfort.",
+    "Arrêtez immédiatement si le partenaire ressent une douleur, des vertiges ou un malaise inhabituel.",
+    "Bei Schmerzen, Schwindel oder ungewöhnlichem Unwohlsein des Trainingspartners sofort aufhören."
+  ],
+  "4. Eğitmen yetkinliği ve sorumluluğu": [
+    "4. Instructor competence and responsibility",
+    "4. Compétence et responsabilité de l’instructeur",
+    "4. Kompetenz und Verantwortung der Lehrkraft"
+  ],
+  "Eğitmen, öğrencinin deneyimini ve sağlıkla ilgili bildirdiği sınırlamaları dikkate alarak çalışmayı uyarlamalıdır. Sınıf kuralları, gözetim, geri bildirim ve ilk yardım hazırlığı teknik gelişim kadar önemlidir. Öğrenciler, etkisi belirsiz veya ciddi yaralanma riski taşıyan uygulamaları birbirleri üzerinde denemeye teşvik edilmemelidir.": [
+    "Instructors should adapt practice to students’ experience and reported health limitations. Class rules, supervision, feedback and first-aid preparedness matter as much as technical development. Students should not be encouraged to try practices of uncertain effect or serious injury risk on one another.",
+    "L’instructeur doit adapter la pratique à l’expérience et aux limitations de santé signalées par l’élève. Les règles, la supervision, les retours et la préparation aux premiers secours sont aussi importants que le progrès technique. Les élèves ne doivent pas être encouragés à essayer entre eux des pratiques aux effets incertains ou présentant un risque grave.",
+    "Lehrkräfte sollten Übungen an Erfahrung und mitgeteilte gesundheitliche Einschränkungen anpassen. Klassenregeln, Aufsicht, Rückmeldung und Erste-Hilfe-Vorbereitung sind ebenso wichtig wie technische Entwicklung. Teilnehmende sollten nicht ermutigt werden, Verfahren mit ungewisser Wirkung oder schwerem Verletzungsrisiko gegenseitig auszuprobieren."
+  ],
+  "5. Sağlık durumuna göre uyarlama": [
+    "5. Adapting to health conditions",
+    "5. Adapter la pratique à l’état de santé",
+    "5. Anpassung an den Gesundheitszustand"
+  ],
+  "Mevcut sağlık sorunu, yakın zamanda yaşanmış yaralanma veya ameliyat gibi durumlarda, eğitime başlamadan önce uygunluk konusunda sağlık uzmanından görüş alınmalıdır. Antrenman boyunca rahatsızlıklar açıkça bildirilmelidir.": [
+    "For existing health problems, recent injuries or surgery, consult a health professional about suitability before training. Communicate discomfort openly during practice.",
+    "En cas de problème de santé, de blessure récente ou d’opération, demandez l’avis d’un professionnel de santé avant de commencer. Signalez clairement tout inconfort pendant l’entraînement.",
+    "Bei bestehenden Gesundheitsproblemen, kürzlichen Verletzungen oder Operationen vor Trainingsbeginn ärztlichen Rat zur Eignung einholen. Beschwerden während des Trainings offen mitteilen."
+  ],
+  "6. Yaralanma şüphesinde yaklaşım": [
+    "6. Responding to a suspected injury",
+    "6. En cas de suspicion de blessure",
+    "6. Vorgehen bei Verdacht auf Verletzung"
+  ],
+  "Antrenmanı durdurun ve gerektiğinde tıbbi değerlendirme isteyin. Baş yaralanması sonrası belirgin bilinç değişikliği, nöbet, tekrarlayan kusma veya giderek şiddetlenen baş ağrısı gibi acil belirtilerde Türkiye’de 112’yi arayın. Bazı belirtiler sonradan ortaya çıkabilir; şüpheli bir yaralanmayı hafife almayın.": [
+    "Stop training and seek medical assessment when needed. After a head injury, call 112 in Türkiye for emergency signs such as a marked change in consciousness, seizure, repeated vomiting or worsening headache. Some symptoms can appear later; do not underestimate a suspected injury.",
+    "Arrêtez l’entraînement et demandez une évaluation médicale si nécessaire. Après une blessure à la tête, appelez le 112 en Turquie en cas d’altération marquée de la conscience, de crise convulsive, de vomissements répétés ou de maux de tête qui s’aggravent. Certains symptômes peuvent apparaître plus tard ; ne minimisez pas une blessure suspectée.",
+    "Training abbrechen und bei Bedarf medizinisch untersuchen lassen. Nach einer Kopfverletzung bei deutlicher Bewusstseinsveränderung, Krampfanfall, wiederholtem Erbrechen oder zunehmenden Kopfschmerzen in der Türkei 112 anrufen. Symptome können später auftreten; einen Verletzungsverdacht nicht unterschätzen."
+  ],
+  "Krav Maga Türk güvenlik ilkesi:": [
+    "Krav Maga Türk safety principle:",
+    "Principe de sécurité de Krav Maga Türk :",
+    "Sicherheitsgrundsatz von Krav Maga Türk:"
+  ],
+  "Eğitimde başarı, bir başkasına zarar verebilmekle değil, tehlikeyi fark etmek, kendini kontrol etmek ve güvenli biçimde uzaklaşabilmekle değerlendirilmelidir.": [
+    "Training success should be measured by recognising danger, maintaining self-control and leaving safely, rather than by the ability to harm someone.",
+    "La réussite en formation se mesure à la capacité de reconnaître le danger, de se maîtriser et de s’éloigner en sécurité, non à celle de blesser autrui.",
+    "Trainingserfolg sollte daran gemessen werden, Gefahren zu erkennen, Selbstkontrolle zu bewahren und sich sicher zu entfernen, nicht daran, anderen Schaden zufügen zu können."
+  ],
+  "Kaynaklar ve eğitim notu": [
+    "Sources and training note",
+    "Sources et note de formation",
+    "Quellen und Trainingshinweis"
+  ],
+  "Bu yazı genel eğitim farkındalığı içindir; tıbbi tanı veya tedavi önerisi değildir. Güvenli egzersiz ve yaralanma belirtilerine ilişkin kaynaklar:": [
+    "This article is for general training awareness and is not medical diagnosis or treatment advice. Sources on safe exercise and injury symptoms:",
+    "Cet article vise une sensibilisation générale et ne constitue pas un diagnostic ni un conseil de traitement. Sources sur l’exercice sûr et les signes de blessure :",
+    "Dieser Artikel dient der allgemeinen Trainingsaufklärung und ist keine medizinische Diagnose oder Behandlungsempfehlung. Quellen zu sicherer Bewegung und Verletzungszeichen:"
+  ],
+  "NHS – Egzersiz öncesi ısınma": [
+    "NHS – Warming up before exercise",
+    "NHS – Échauffement avant l’exercice",
+    "NHS – Aufwärmen vor dem Training"
+  ],
+  "CDC – Hafif travmatik beyin hasarı ve beyin sarsıntısı belirtileri": [
+    "CDC – Signs of mild traumatic brain injury and concussion",
+    "CDC – Signes de traumatisme crânien léger et de commotion",
+    "CDC – Anzeichen leichter Schädel-Hirn-Verletzung und Gehirnerschütterung"
+  ],
+  "Teknik eğitim görsellerini inceleyin": [
+    "Explore technical training images",
+    "Découvrir les images de formation technique",
+    "Bilder zum Techniktraining ansehen"
+  ],
+  "Eğitim hakkında bilgi alın": [
+    "Ask about training",
+    "Renseignements sur la formation",
+    "Trainingsinformationen anfragen"
   ]
 };
