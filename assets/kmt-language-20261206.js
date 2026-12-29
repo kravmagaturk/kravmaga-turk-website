@@ -28,7 +28,7 @@ async function choose(lang){
  const rev=++revision;
  if(lang==="tr"){for(const [n,s] of originalText)n.nodeValue=s;for(const [n,k,s] of originalAttrs)n.setAttribute(k,s);document.documentElement.lang="tr";note.hidden=true;controls("tr");active="tr";try{sessionStorage.removeItem("kmt-language")}catch{}return;}
  try{
- const dict=await(dictPromise||(dictPromise=import("/assets/kmt-language-dictionary-20261206.mjs?v=20261229-program").then(m=>m.default).catch(e=>{dictPromise=null;throw e})));
+ const dict=await(dictPromise||(dictPromise=import("/assets/kmt-language-dictionary-20261206.mjs?v=20261229-articles2").then(m=>m.default).catch(e=>{dictPromise=null;throw e})));
  if(rev!==revision)return;
  collect();const i=codes.indexOf(lang)-1;
  for(const [n,s] of originalText){const t=dict[normalize(s)]?.[i];n.nodeValue=t===undefined?s:s.match(/^\s*/)[0]+t+s.match(/\s*$/)[0];}
