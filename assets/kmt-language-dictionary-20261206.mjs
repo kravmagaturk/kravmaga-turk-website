@@ -4288,5 +4288,600 @@ export default {
     "Contact us through our contact page for information about Kids Defense and Junior programmes, class times and participation conditions.",
     "Contactez-nous via notre page de contact pour les programmes Kids Defense et Junior, les horaires et les conditions de participation.",
     "Kontaktieren Sie uns über die Kontaktseite für Informationen zu Kids Defense und Junior, Kurszeiten und Teilnahmebedingungen."
+  ],
+  "ÖZEL GÜVENLİK": [
+    "PRIVATE SECURITY",
+    "SÉCURITÉ PRIVÉE",
+    "PRIVATE SICHERHEIT"
+  ],
+  "EĞİTİMLERİ": [
+    "TRAINING",
+    "FORMATIONS",
+    "AUSBILDUNGEN"
+  ],
+  "Kurumsal güvenlik": [
+    "Corporate security",
+    "Sécurité des organisations",
+    "Unternehmenssicherheit"
+  ],
+  "Güvenlik personeline yönelik mesleki gelişim programları.": [
+    "Professional development programmes for security personnel.",
+    "Programmes de développement professionnel pour le personnel de sécurité.",
+    "Berufliche Weiterbildungsprogramme für Sicherheitspersonal."
+  ],
+  "Eğitim Bilgisi Al": [
+    "Ask about training",
+    "Renseignements sur la formation",
+    "Ausbildungsinformationen anfragen"
+  ],
+  "Güvenlik Personeline Yönelik Eğitim": [
+    "Training for security personnel",
+    "Formation du personnel de sécurité",
+    "Ausbildung für Sicherheitspersonal"
+  ],
+  "Özel güvenlik personelinin görevi yalnızca fiziksel müdahaleden ibaret değildir. Farkındalık, doğru iletişim, mesafe kontrolü, risk değerlendirmesi ve gerektiğinde kontrollü hareket edebilme güvenlik hizmetinin önemli parçalarıdır.": [
+    "Private security work involves more than physical intervention. Awareness, appropriate communication, distance management, risk assessment and controlled action when necessary are important parts of security service.",
+    "La mission du personnel de sécurité privée ne se limite pas à l’intervention physique. La vigilance, une communication adaptée, la gestion de la distance, l’évaluation des risques et une action contrôlée si nécessaire sont essentielles.",
+    "Private Sicherheitsarbeit umfasst mehr als körperliches Eingreifen. Aufmerksamkeit, angemessene Kommunikation, Distanzmanagement, Risikobewertung und kontrolliertes Handeln bei Bedarf sind wichtige Bestandteile."
+  ],
+  "Krav Maga Türk güvenlik eğitimlerinde çalışmalar, personelin görev ortamında karşılaşabileceği durumlara uygun senaryolar ve temel kişisel güvenlik prensipleri çerçevesinde ele alınır.": [
+    "Krav Maga Türk’s security training uses scenarios relevant to personnel’s working environments and basic personal safety principles.",
+    "Les formations de sécurité Krav Maga Türk s’appuient sur des scénarios adaptés au milieu professionnel du personnel et sur les principes fondamentaux de sécurité personnelle.",
+    "Das Sicherheitstraining von Krav Maga Türk behandelt arbeitsplatzbezogene Szenarien und grundlegende Prinzipien persönlicher Sicherheit."
+  ],
+  "MEVZUAT": [
+    "LEGISLATION",
+    "LÉGISLATION",
+    "RECHTSGRUNDLAGEN"
+  ],
+  "5188 Sayılı Kanun": [
+    "Law No. 5188",
+    "Loi n° 5188",
+    "Gesetz Nr. 5188"
+  ],
+  "Özel güvenlik hizmetleri Türkiye'de 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun kapsamında yürütülmektedir. Eğitim içeriği kurumun görev alanı, personel yapısı ve ihtiyaçları dikkate alınarak planlanabilir.": [
+    "Private security services in Türkiye operate under Law No. 5188 on Private Security Services. Training can be planned according to the organisation’s duties, personnel and needs.",
+    "En Turquie, les services de sécurité privée relèvent de la loi n° 5188 relative aux services de sécurité privée. La formation peut être adaptée aux missions, au personnel et aux besoins de l’organisation.",
+    "Private Sicherheitsdienste in der Türkei unterliegen dem Gesetz Nr. 5188 über private Sicherheitsdienste. Die Ausbildungsinhalte können nach Aufgabenbereich, Personalstruktur und Bedarf der Organisation geplant werden."
+  ],
+  "Görev Ortamına Yönelik Çalışmalar": [
+    "Workplace-oriented training",
+    "Formation adaptée au milieu professionnel",
+    "Training für das Einsatzumfeld"
+  ],
+  "EĞİTİM KONULARI": [
+    "TRAINING TOPICS",
+    "THÈMES DE FORMATION",
+    "AUSBILDUNGSTHEMEN"
+  ],
+  "Güvenlik personelinin farkındalık, iletişim, mesafe kontrolü ve kontrollü hareket becerilerini destekleyen eğitim başlıkları.": [
+    "Training topics supporting security personnel’s awareness, communication, distance management and controlled movement.",
+    "Thèmes de formation soutenant la vigilance, la communication, la gestion de la distance et les mouvements contrôlés du personnel de sécurité.",
+    "Ausbildungsthemen zur Förderung von Aufmerksamkeit, Kommunikation, Distanzmanagement und kontrollierter Bewegung des Sicherheitspersonals."
+  ],
+  "Risk oluşturabilecek davranışları ve çevresel değişiklikleri erken fark etmeye yönelik çalışmalar.": [
+    "Exercises for early recognition of potentially risky behaviour and environmental changes.",
+    "Exercices de détection précoce des comportements à risque et des changements de l’environnement.",
+    "Übungen zum frühzeitigen Erkennen potenziell riskanten Verhaltens und von Veränderungen im Umfeld."
+  ],
+  "Yakın Temas": [
+    "Close contact",
+    "Contact rapproché",
+    "Nahkontakt"
+  ],
+  "Görev sırasında oluşabilecek yakın mesafeli durumlarda mesafe ve pozisyon kontrolü.": [
+    "Managing distance and position in close-range situations that may arise on duty.",
+    "Gestion de la distance et du positionnement dans les situations rapprochées pouvant survenir en service.",
+    "Distanz und Position bei Nahsituationen im Dienst steuern."
+  ],
+  "Kontrollü Müdahale": [
+    "Controlled intervention",
+    "Intervention contrôlée",
+    "Kontrolliertes Eingreifen"
+  ],
+  "Durumun özelliklerine göre güvenli ve kontrollü hareket prensiplerinin değerlendirilmesi.": [
+    "Assessing safe, controlled action according to the circumstances.",
+    "Évaluer les principes d’action sûre et contrôlée selon les circonstances.",
+    "Sichere und kontrollierte Handlungsgrundsätze entsprechend der Situation beurteilen."
+  ],
+  "Görev Güvenliği": [
+    "Duty safety",
+    "Sécurité en service",
+    "Sicherheit im Dienst"
+  ],
+  "Personelin kendisini, görev alanını ve çevresini korumaya yönelik temel güvenlik yaklaşımı.": [
+    "A basic safety approach for protecting personnel, their work area and surroundings.",
+    "Approche de sécurité visant à protéger le personnel, sa zone de travail et son environnement.",
+    "Ein grundlegender Sicherheitsansatz zum Schutz des Personals, des Einsatzbereichs und der Umgebung."
+  ],
+  "Yakın Temas Eğitimi": [
+    "Close-contact training",
+    "Formation au contact rapproché",
+    "Nahkontakttraining"
+  ],
+  "Güvenlik personelinin görev alanındaki yakın temas durumlarına yönelik uygulamalı eğitim modülleri.": [
+    "Practical modules for close-contact situations in security work.",
+    "Modules pratiques pour les situations de contact rapproché en service de sécurité.",
+    "Praktische Module für Nahkontaktsituationen im Sicherheitsdienst."
+  ],
+  "MODÜL 01": [
+    "MODULE 01",
+    "MODULE 01",
+    "MODUL 01"
+  ],
+  "MODÜL 02": [
+    "MODULE 02",
+    "MODULE 02",
+    "MODUL 02"
+  ],
+  "MODÜL 03": [
+    "MODULE 03",
+    "MODULE 03",
+    "MODUL 03"
+  ],
+  "MODÜL 04": [
+    "MODULE 04",
+    "MODULE 04",
+    "MODUL 04"
+  ],
+  "Temel hareket ve pozisyon prensipleri.": [
+    "Basic movement and positioning principles.",
+    "Principes de base du mouvement et du positionnement.",
+    "Grundprinzipien von Bewegung und Positionierung."
+  ],
+  "Riskten kaçınma ve güvenli tepki yaklaşımı.": [
+    "Avoiding risk and responding safely.",
+    "Éviter les risques et réagir en sécurité.",
+    "Risiken vermeiden und sicher reagieren."
+  ],
+  "Yakın mesafede farkındalık ve kontrol.": [
+    "Awareness and control at close range.",
+    "Vigilance et contrôle à courte distance.",
+    "Aufmerksamkeit und Kontrolle im Nahbereich."
+  ],
+  "Görev ortamına yönelik güvenlik farkındalığı.": [
+    "Safety awareness for the working environment.",
+    "Vigilance de sécurité adaptée au milieu professionnel.",
+    "Sicherheitsbewusstsein für das Einsatzumfeld."
+  ],
+  "Farkındalıktan Kontrollü Müdahaleye": [
+    "From awareness to controlled intervention",
+    "De la vigilance à l’intervention contrôlée",
+    "Von Wahrnehmung zu kontrolliertem Eingreifen"
+  ],
+  "GÜVENLİK YAKLAŞIMI": [
+    "SECURITY APPROACH",
+    "APPROCHE DE SÉCURITÉ",
+    "SICHERHEITSANSATZ"
+  ],
+  "Güvenlik yaklaşımının amacı yalnızca müdahale değil, riskin mümkün olduğunca erken yönetilmesidir.": [
+    "The security approach also aims to manage risk as early as possible.",
+    "L’approche de sécurité vise aussi à gérer les risques le plus tôt possible.",
+    "Der Sicherheitsansatz zielt auch darauf ab, Risiken möglichst früh zu handhaben."
+  ],
+  "Çevreyi ve davranışları gözlemle.": [
+    "Observe surroundings and behaviour.",
+    "Observer l’environnement et les comportements.",
+    "Umgebung und Verhalten beobachten."
+  ],
+  "Değerlendirme": [
+    "Assessment",
+    "Évaluation",
+    "Einschätzung"
+  ],
+  "Risk seviyesini değerlendir.": [
+    "Assess the level of risk.",
+    "Évaluer le niveau de risque.",
+    "Das Risiko einschätzen."
+  ],
+  "Mesafe": [
+    "Distance",
+    "Distance",
+    "Distanz"
+  ],
+  "Güvenli pozisyonu koru.": [
+    "Maintain a safe position.",
+    "Maintenir une position sûre.",
+    "Eine sichere Position bewahren."
+  ],
+  "Müdahale": [
+    "Intervention",
+    "Intervention",
+    "Eingreifen"
+  ],
+  "Gerektiğinde kontrollü hareket et.": [
+    "Act in a controlled manner when necessary.",
+    "Agir de manière contrôlée si nécessaire.",
+    "Bei Bedarf kontrolliert handeln."
+  ],
+  "Kontrol": [
+    "Control",
+    "Contrôle",
+    "Kontrolle"
+  ],
+  "Durumu güvenli şekilde yönet.": [
+    "Manage the situation safely.",
+    "Gérer la situation en sécurité.",
+    "Die Situation sicher handhaben."
+  ],
+  "Güvenlik Projeleri": [
+    "Security projects",
+    "Projets de sécurité",
+    "Sicherheitsprojekte"
+  ],
+  "Krav Maga Türk'ün geçmiş güvenlik çalışmalarında yer aldığı proje ve görev alanlarından bazıları.": [
+    "Selected projects and duties from Krav Maga Türk’s past security work.",
+    "Sélection de projets et de missions issus des activités de sécurité passées de Krav Maga Türk.",
+    "Ausgewählte Projekte und Aufgaben aus früheren Sicherheitstätigkeiten von Krav Maga Türk."
+  ],
+  "KRAV MAGA TÜRK • GÜVENLİK": [
+    "KRAV MAGA TÜRK • SECURITY",
+    "KRAV MAGA TÜRK • SÉCURITÉ",
+    "KRAV MAGA TÜRK • SICHERHEIT"
+  ],
+  "Kurumsal Güvenlik Eğitimi": [
+    "Corporate security training",
+    "Formation en sécurité des organisations",
+    "Unternehmenssicherheitstraining"
+  ],
+  "Özel güvenlik personeline yönelik eğitim programı, kurumun görev alanı ve eğitim ihtiyacına göre planlanabilir.": [
+    "Training for private security personnel can be planned around an organisation’s duties and training needs.",
+    "Le programme pour le personnel de sécurité privée peut être adapté aux missions et aux besoins de formation de l’organisation.",
+    "Das Ausbildungsprogramm für private Sicherheitskräfte kann nach Aufgabenbereich und Schulungsbedarf der Organisation geplant werden."
+  ],
+  "WhatsApp'tan Bilgi Al": [
+    "Ask via WhatsApp",
+    "Se renseigner par WhatsApp",
+    "Informationen über WhatsApp"
+  ],
+  "Ana Sayfaya Dön": [
+    "Back to home",
+    "Retour à l’accueil",
+    "Zur Startseite"
+  ],
+  "YAKIN KORUMA": [
+    "CLOSE PROTECTION",
+    "PROTECTION RAPPROCHÉE",
+    "PERSONENSCHUTZ"
+  ],
+  "Tecrübe. Disiplin. Profesyonellik.": [
+    "Experience. Discipline. Professionalism.",
+    "Expérience. Discipline. Professionnalisme.",
+    "Erfahrung. Disziplin. Professionalität."
+  ],
+  "Fiyat Teklifi Al": [
+    "Request a quote",
+    "Demander un devis",
+    "Angebot anfragen"
+  ],
+  "Önemli katılım koşulu:": [
+    "Important eligibility condition:",
+    "Condition importante de participation :",
+    "Wichtige Teilnahmebedingung:"
+  ],
+  "5188 sayılı Kanun kapsamında 120 saatlik özel güvenlik temel eğitimini tamamlamış ve özel güvenlik kimlik kartına sahip adaylara özel eğitim verilmektedir.": [
+    "This private training is for candidates who have completed 120 hours of basic private security training under Law No. 5188 and hold a private security identification card.",
+    "Cette formation privée s’adresse aux candidats ayant achevé 120 heures de formation de base en sécurité privée dans le cadre de la loi n° 5188 et titulaires d’une carte professionnelle de sécurité privée.",
+    "Diese spezielle Ausbildung richtet sich an Personen, die 120 Stunden private Sicherheitsgrundausbildung nach Gesetz Nr. 5188 absolviert haben und einen privaten Sicherheitsausweis besitzen."
+  ],
+  "Yakın Koruma Özel Eğitimi": [
+    "Private close-protection training",
+    "Formation privée en protection rapprochée",
+    "Privates Personenschutztraining"
+  ],
+  "Yakın Koruma Özel Eğitimi (CPO) — Program ve Ücret Bilgileri": [
+    "Private close-protection training (CPO) — Programme and prices",
+    "Formation privée en protection rapprochée (CPO) — Programme et tarifs",
+    "Privates Personenschutztraining (CPO) — Programm und Preise"
+  ],
+  "Yakın koruma alanında görev almak isteyen veya mevcut mesleki becerilerini geliştirmek isteyen kişilere yönelik bire bir eğitim programıdır.": [
+    "A one-to-one training programme for people seeking to work in close protection or develop existing professional skills.",
+    "Un programme individuel destiné aux personnes souhaitant travailler en protection rapprochée ou développer leurs compétences professionnelles.",
+    "Ein Einzeltrainingsprogramm für Personen, die im Personenschutz arbeiten oder ihre beruflichen Fähigkeiten ausbauen möchten."
+  ],
+  "Eğitim ve Ücret": [
+    "Training and prices",
+    "Formation et tarifs",
+    "Ausbildung und Preise"
+  ],
+  "Deneyimli eğitmen eşliğinde bire bir eğitim.": [
+    "One-to-one training with an experienced instructor.",
+    "Formation individuelle avec un instructeur expérimenté.",
+    "Einzeltraining mit einer erfahrenen Lehrkraft."
+  ],
+  "Hafta içi veya hafta sonu gündüz saatlerinde, randevuya göre esnek program.": [
+    "A flexible daytime schedule on weekdays or weekends by appointment.",
+    "Programme flexible en journée, en semaine ou le week-end, sur rendez-vous.",
+    "Flexibler Tagesplan an Wochentagen oder Wochenenden nach Vereinbarung."
+  ],
+  "Her ders 60 dakika; ücretsiz deneme dersi bulunmamaktadır.": [
+    "Each lesson lasts 60 minutes; no free trial lesson is offered.",
+    "Chaque cours dure 60 minutes ; aucun cours d’essai gratuit n’est proposé.",
+    "Jede Stunde dauert 60 Minuten; eine kostenlose Probestunde wird nicht angeboten."
+  ],
+  "Bir kişi / bir ders:": [
+    "One person / one lesson:",
+    "Une personne / un cours :",
+    "Eine Person / eine Stunde:"
+  ],
+  "10 ders:": [
+    "10 lessons:",
+    "10 cours :",
+    "10 Stunden:"
+  ],
+  "40.000 ₺ + KDV": [
+    "₺40,000 + VAT",
+    "40 000 ₺ + TVA",
+    "40.000 ₺ + MwSt."
+  ],
+  "Ücret her ders için ayrı ödenir.": [
+    "Each lesson is paid separately.",
+    "Chaque cours est payé séparément.",
+    "Jede Stunde wird einzeln bezahlt."
+  ],
+  "Sağlık ve Katılım Koşulları": [
+    "Health and participation conditions",
+    "Conditions de santé et de participation",
+    "Gesundheits- und Teilnahmebedingungen"
+  ],
+  "Program 25–50 yaş aralığına yöneliktir.": [
+    "The programme is intended for ages 25–50.",
+    "Le programme s’adresse aux 25–50 ans.",
+    "Das Programm richtet sich an Personen von 25 bis 50 Jahren."
+  ],
+  "50 yaş ve üzerindeki katılımcılardan EKO ve efor testi raporu istenir.": [
+    "Participants aged 50 and over are asked for echocardiogram and exercise stress test reports.",
+    "Les participants de 50 ans et plus doivent fournir les résultats d’une échocardiographie et d’une épreuve d’effort.",
+    "Teilnehmende ab 50 Jahren werden um Echokardiografie- und Belastungstestbefunde gebeten."
+  ],
+  "6136 sayılı Kanun kapsamındaki ateşli silahlarla atış eğitimi verilmez.": [
+    "No firearms shooting training covered by Law No. 6136 is provided.",
+    "Aucune formation au tir avec des armes à feu relevant de la loi n° 6136 n’est dispensée.",
+    "Es wird keine Schießausbildung mit Schusswaffen nach Gesetz Nr. 6136 angeboten."
+  ],
+  "Basic Program — 10 Ders": [
+    "Basic programme — 10 lessons",
+    "Programme de base — 10 cours",
+    "Grundprogramm — 10 Stunden"
+  ],
+  "Temel yakın koruma eğitimi": [
+    "Basic close-protection training",
+    "Formation de base en protection rapprochée",
+    "Grundausbildung im Personenschutz"
+  ],
+  "Yakın korumanın temel prensipleri": [
+    "Basic principles of close protection",
+    "Principes fondamentaux de la protection rapprochée",
+    "Grundprinzipien des Personenschutzes"
+  ],
+  "Risk analizi ve tehdit değerlendirmesi": [
+    "Risk analysis and threat assessment",
+    "Analyse des risques et évaluation des menaces",
+    "Risikoanalyse und Bedrohungsbewertung"
+  ],
+  "Çevresel farkındalık ve gözlem": [
+    "Environmental awareness and observation",
+    "Vigilance et observation de l’environnement",
+    "Umfeldwahrnehmung und Beobachtung"
+  ],
+  "Koruma mesafesi ve güvenli konumlanma": [
+    "Protective distance and safe positioning",
+    "Distance de protection et positionnement sûr",
+    "Schutzdistanz und sichere Positionierung"
+  ],
+  "Korunan kişiyle iletişim ve koordinasyon": [
+    "Communication and coordination with the protected person",
+    "Communication et coordination avec la personne protégée",
+    "Kommunikation und Koordination mit der geschützten Person"
+  ],
+  "Yaya koruma prensipleri": [
+    "Principles of protection on foot",
+    "Principes de protection à pied",
+    "Grundsätze des Schutzes zu Fuß"
+  ],
+  "Temel Krav Maga savunma teknikleri": [
+    "Basic Krav Maga defence techniques",
+    "Techniques de défense Krav Maga de base",
+    "Grundlegende Krav-Maga-Verteidigungstechniken"
+  ],
+  "Kesici alet tehditlerine karşı farkındalık": [
+    "Awareness of edged-weapon threats",
+    "Vigilance face aux menaces d’armes blanches",
+    "Bewusstsein für Bedrohungen durch Schneidwerkzeuge"
+  ],
+  "Güvenli uzaklaştırma ve tahliye": [
+    "Safe removal and evacuation",
+    "Éloignement et évacuation en sécurité",
+    "Sicheres Entfernen und Evakuierung"
+  ],
+  "Uygulamalı senaryo çalışmaları": [
+    "Practical scenario exercises",
+    "Exercices pratiques fondés sur des scénarios",
+    "Praktische Szenarioübungen"
+  ],
+  "İleri Seviye Yakın Koruma Eğitimi": [
+    "Advanced close-protection training",
+    "Formation avancée en protection rapprochée",
+    "Fortgeschrittenes Personenschutztraining"
+  ],
+  "İleri düzey risk ve tehdit analizi": [
+    "Advanced risk and threat analysis",
+    "Analyse avancée des risques et menaces",
+    "Fortgeschrittene Risiko- und Bedrohungsanalyse"
+  ],
+  "Dim Mak – Nevro Vital Point sistemleri": [
+    "Dim Mak – Nevro Vital Point systems",
+    "Systèmes Dim Mak – Nevro Vital Point",
+    "Dim Mak – Nevro Vital Point Systeme"
+  ],
+  "Kalabalık alanlarda koruma ve güvenlik": [
+    "Protection and safety in crowded areas",
+    "Protection et sécurité dans les lieux fréquentés",
+    "Schutz und Sicherheit in Menschenmengen"
+  ],
+  "Araçlı korumanın temel prensipleri": [
+    "Basic principles of vehicle protection",
+    "Principes de base de la protection en véhicule",
+    "Grundprinzipien des Fahrzeugschutzes"
+  ],
+  "Silahlı tehditlere karşı farkındalık": [
+    "Awareness of armed threats",
+    "Vigilance face aux menaces armées",
+    "Bewusstsein für bewaffnete Bedrohungen"
+  ],
+  "Kriz yönetimi ve stres altında karar verme": [
+    "Crisis management and decision-making under stress",
+    "Gestion de crise et prise de décision sous stress",
+    "Krisenmanagement und Entscheidungen unter Stress"
+  ],
+  "İleri Krav Maga savunma uygulamaları": [
+    "Advanced Krav Maga defence practice",
+    "Pratique avancée de la défense Krav Maga",
+    "Fortgeschrittene Krav-Maga-Verteidigungsübungen"
+  ],
+  "Acil durum ve güvenli tahliye organizasyonu": [
+    "Emergency and safe evacuation planning",
+    "Organisation des urgences et d’une évacuation sûre",
+    "Notfall- und sichere Evakuierungsplanung"
+  ],
+  "Senaryo temelli uygulamalı eğitim": [
+    "Practical scenario-based training",
+    "Formation pratique fondée sur des scénarios",
+    "Praktisches szenariobasiertes Training"
+  ],
+  "Performans değerlendirmesi": [
+    "Performance assessment",
+    "Évaluation des performances",
+    "Leistungsbewertung"
+  ],
+  "Önemli bilgilendirme:": [
+    "Important information:",
+    "Information importante :",
+    "Wichtiger Hinweis:"
+  ],
+  "Bu program resmî özel güvenlik kimlik kartı veya çalışma yetkisi yerine geçmez.": [
+    "This programme does not replace an official private security identification card or authorisation to work.",
+    "Ce programme ne remplace pas une carte professionnelle officielle de sécurité privée ni une autorisation de travail.",
+    "Dieses Programm ersetzt keinen offiziellen privaten Sicherheitsausweis und keine Arbeitserlaubnis."
+  ],
+  "WhatsApp ile Yakın Koruma Bilgisi Al": [
+    "Ask about close-protection training via WhatsApp",
+    "Se renseigner sur la protection rapprochée par WhatsApp",
+    "Personenschutztraining über WhatsApp anfragen"
+  ],
+  "Güvenlik ve Yakın Koruma": [
+    "Security and close protection",
+    "Sécurité et protection rapprochée",
+    "Sicherheit und Personenschutz"
+  ],
+  "GÜVENLİK DANIŞMANLIĞI": [
+    "SECURITY CONSULTING",
+    "CONSEIL EN SÉCURITÉ",
+    "SICHERHEITSBERATUNG"
+  ],
+  "Krav Maga Türk güvenlik danışmanlığı ve Krav Maga eğitimleri kapsamında güvenlik personeline yönelik mesleki çalışmalar gerçekleştirmektedir.": [
+    "Krav Maga Türk conducts professional development for security personnel as part of its security consulting and Krav Maga training.",
+    "Krav Maga Türk mène des actions professionnelles pour le personnel de sécurité dans le cadre de ses conseils en sécurité et formations Krav Maga.",
+    "Krav Maga Türk führt im Rahmen seiner Sicherheitsberatung und Krav-Maga-Ausbildung berufliche Schulungen für Sicherheitspersonal durch."
+  ],
+  "Programlar kurumun çalışma alanı, personel yapısı ve eğitim ihtiyacına göre planlanabilir.": [
+    "Programmes can be planned according to the organisation’s field, staff and training needs.",
+    "Les programmes peuvent être adaptés au domaine d’activité, au personnel et aux besoins de formation de l’organisation.",
+    "Programme können nach Tätigkeitsbereich, Personalstruktur und Ausbildungsbedarf geplant werden."
+  ],
+  "Denetim Hizmetleri": [
+    "Inspection services",
+    "Services de contrôle",
+    "Kontrolldienstleistungen"
+  ],
+  "Güvenlik projelerinin saha uygulamalarının değerlendirilmesi ve kurum sorumlularına raporlama.": [
+    "Reviewing field implementation of security projects and reporting to responsible staff.",
+    "Évaluation de la mise en œuvre des projets de sécurité et rapport aux responsables.",
+    "Bewertung der Umsetzung von Sicherheitsprojekten vor Ort und Berichterstattung an Verantwortliche."
+  ],
+  "Güvenlik personeline yönelik görev alanına uygun Krav Maga ve kişisel güvenlik eğitimleri.": [
+    "Krav Maga and personal safety training suited to security personnel’s duties.",
+    "Formations Krav Maga et sécurité personnelle adaptées aux missions du personnel de sécurité.",
+    "Krav-Maga- und persönliche Sicherheitstrainings passend zum Aufgabenbereich des Sicherheitspersonals."
+  ],
+  "Danışmanlık": [
+    "Consulting",
+    "Conseil",
+    "Beratung"
+  ],
+  "Proje ihtiyaçlarının değerlendirilmesi, güvenlik yaklaşımının ve eğitim planının oluşturulması.": [
+    "Assessing project needs and developing a security approach and training plan.",
+    "Évaluation des besoins du projet et élaboration d’une approche de sécurité et d’un plan de formation.",
+    "Bewertung des Projektbedarfs und Erstellung eines Sicherheitsansatzes und Trainingsplans."
+  ],
+  "Close Protection Officer Eğitimi": [
+    "Close Protection Officer training",
+    "Formation Close Protection Officer",
+    "Close Protection Officer Ausbildung"
+  ],
+  "YAKIN KORUMA • CPO": [
+    "CLOSE PROTECTION • CPO",
+    "PROTECTION RAPPROCHÉE • CPO",
+    "PERSONENSCHUTZ • CPO"
+  ],
+  "Yakın koruma görev ortamına yönelik Krav Maga eğitim modülleri.": [
+    "Krav Maga training modules for the close-protection work environment.",
+    "Modules Krav Maga adaptés aux missions de protection rapprochée.",
+    "Krav-Maga-Ausbildungsmodule für das Einsatzumfeld im Personenschutz."
+  ],
+  "Temel hareket, pozisyon, mesafe ve kişisel güvenlik prensipleri.": [
+    "Basic movement, positioning, distance and personal safety principles.",
+    "Principes de base du mouvement, du positionnement, de la distance et de la sécurité personnelle.",
+    "Grundprinzipien von Bewegung, Position, Distanz und persönlicher Sicherheit."
+  ],
+  "Riskten kaçınma, farkındalık ve güvenli tepki yaklaşımı.": [
+    "Risk avoidance, awareness and safe response.",
+    "Évitement des risques, vigilance et réaction sûre.",
+    "Risikovermeidung, Aufmerksamkeit und sichere Reaktion."
+  ],
+  "Yakın mesafede farkındalık ve kontrollü hareket çalışmaları.": [
+    "Awareness and controlled movement at close range.",
+    "Vigilance et mouvements contrôlés à courte distance.",
+    "Aufmerksamkeit und kontrollierte Bewegung im Nahbereich."
+  ],
+  "Krav Maga Türk yakın koruma eğitim programındaki özel eğitim modülü.": [
+    "A specialist module in the Krav Maga Türk close-protection programme.",
+    "Module spécialisé du programme de protection rapprochée Krav Maga Türk.",
+    "Spezialmodul im Personenschutzprogramm von Krav Maga Türk."
+  ],
+  "Sayfanın mevcut referans kayıtlarında yer alan kurum ve proje çalışmalarından bazıları.": [
+    "Selected organisations and projects from this page’s existing reference records.",
+    "Sélection d’organisations et de projets issus des références de cette page.",
+    "Ausgewählte Organisationen und Projekte aus den vorhandenen Referenzeinträgen dieser Seite."
+  ],
+  "Belgelendirme:": [
+    "Certification:",
+    "Attestation :",
+    "Bescheinigung:"
+  ],
+  "Bu eğitim kapsamında düzenlenen diploma/belge, resmî özel güvenlik sertifikası yerine geçmez; kişisel eğitim belgesidir.": [
+    "Any diploma or document issued for this training is a personal training record and does not replace an official private security certificate.",
+    "Le diplôme ou document délivré pour cette formation est une attestation personnelle et ne remplace pas un certificat officiel de sécurité privée.",
+    "Das für dieses Training ausgestellte Diplom oder Dokument ist eine persönliche Ausbildungsbescheinigung und ersetzt kein offizielles privates Sicherheitszertifikat."
+  ],
+  "Yakın Koruma Eğitim Paketi": [
+    "Close-protection training package",
+    "Formule de formation en protection rapprochée",
+    "Personenschutz-Trainingspaket"
+  ],
+  "Yakın koruma ve kurumsal güvenlik eğitim paketleri için program ve fiyat teklifi alabilirsiniz.": [
+    "Request programme details and a quote for close-protection and corporate security training.",
+    "Demandez le programme et un devis pour les formations en protection rapprochée et sécurité des organisations.",
+    "Fordern Sie Programm- und Preisinformationen für Personenschutz- und Unternehmenssicherheitstraining an."
+  ],
+  "WhatsApp'tan Teklif Al": [
+    "Request a quote via WhatsApp",
+    "Demander un devis par WhatsApp",
+    "Angebot über WhatsApp anfragen"
+  ],
+  "Tam boyut aç": [
+    "Open full size",
+    "Ouvrir en taille réelle",
+    "In voller Größe öffnen"
   ]
 };
