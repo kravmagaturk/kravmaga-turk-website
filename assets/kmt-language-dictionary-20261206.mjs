@@ -5010,9 +5010,9 @@ export default {
     "Nachrichten, Sicherheitsabstand und Erste Hilfe nach möglichem Tollwutkontakt."
   ],
   "Beyzbol Sopası Tehdidinde Güvenlik ve Künt Travmanın Hayati Riskleri": [
-    "Baseball bat threats: safety and the serious risks of blunt trauma",
+    "Safety When Threatened with a Baseball Bat and the Serious Risks of Blunt Trauma",
     "Menace avec une batte de baseball : sécurité et risques graves des traumatismes contondants",
-    "Bedrohung mit Baseballschläger: Sicherheit und ernste Risiken stumpfer Verletzungen"
+    "Bedrohung mit einem Baseballschläger: Sicherheit und schwere Folgen stumpfer Gewalt"
   ],
   "Görünmeyen yaralanmalar, güncel haberler ve araştırmalar.": [
     "Hidden injuries, recent news and research.",
@@ -6008,5 +6008,90 @@ export default {
     "All training images",
     "Toutes les illustrations pédagogiques",
     "Alle Trainingsbilder"
+  ],
+  "Kişisel güvenlik · 15 Aralık 2026": [
+    "Personal safety · 15 December 2026",
+    "Sécurité personnelle · 15 décembre 2026",
+    "Persönliche Sicherheit · 15. Dezember 2026"
+  ],
+  "Kan görülmemesi hayati tehlikenin olmadığı anlamına gelmez.": [
+    "The absence of visible bleeding does not mean there is no danger to life.",
+    "L’absence de saignement visible ne signifie pas que la vie n’est pas en danger.",
+    "Keine sichtbare Blutung bedeutet nicht, dass keine Lebensgefahr besteht."
+  ],
+  "Beyzbol sopası tehdidinde güvenlik farkındalığı posteri": [
+    "Safety awareness poster about threats involving a baseball bat",
+    "Affiche de sensibilisation aux menaces avec une batte de baseball",
+    "Aufklärungsplakat zu Bedrohungen mit einem Baseballschläger"
+  ],
+  "Tehdidi fark et, güvenli mesafeyi koru, uzaklaş ve yardım iste.": [
+    "Recognise the threat, maintain a safe distance, leave and seek help.",
+    "Repérez la menace, gardez une distance sûre, éloignez-vous et demandez de l’aide.",
+    "Erkennen Sie die Bedrohung, halten Sie sicheren Abstand, entfernen Sie sich und holen Sie Hilfe."
+  ],
+  "Görünmeyen yaralanmalar": [
+    "Injuries that are not visible",
+    "Blessures invisibles",
+    "Nicht sichtbare Verletzungen"
+  ],
+  "Sopa darbeleri ciltte açık yara bırakmadan kemik kırığı, iç kanama, beyin travması ve iç organ hasarı oluşturabilir. Sert ve ağır bir beyzbol sopasının darbesi ciddi künt travmaya neden olabilir; sonuç darbenin şiddeti ve kişinin sağlık durumuna göre değişir.": [
+    "A blow from a bat can cause broken bones, internal bleeding, brain trauma or organ damage without an open wound. A hard, heavy baseball bat can cause serious blunt trauma; the consequences depend on the force and the person's health.",
+    "Un coup de bâton peut provoquer des fractures, des saignements internes, un traumatisme cérébral ou des lésions des organes sans plaie ouverte. Une batte dure et lourde peut causer un traumatisme contondant grave ; les conséquences dépendent de la force du coup et de l’état de santé.",
+    "Ein Schlag mit einem Stock kann ohne offene Wunde Knochenbrüche, innere Blutungen, Hirnverletzungen und Organschäden verursachen. Ein harter, schwerer Baseballschläger kann ein schweres stumpfes Trauma auslösen; die Folgen hängen von der Schlagkraft und dem Gesundheitszustand ab."
+  ],
+  "Mesafe ve karar verme": [
+    "Distance and decision-making",
+    "Distance et prise de décision",
+    "Abstand und Entscheidungen"
+  ],
+  "Güvenli çıkış varsa uzaklaşmak önceliklidir. Mesafeyi sıfırlama, çıkışın bulunmadığı yakın savunma senaryolarında uzman gözetiminde ele alınan bir eğitim konusudur; herkese uygulanabilecek güvenli bir kural değildir. Sert ekipmanla kontrolsüz çalışma yapılmamalıdır.": [
+    "If a safe exit is available, leaving is the priority. Closing distance is a training topic for close-range scenarios without an exit, addressed under expert supervision; it is not a universally safe rule. Do not practise with hard equipment without control.",
+    "Si une sortie sûre est disponible, la priorité est de s’éloigner. Réduire la distance est un sujet d’entraînement pour les situations rapprochées sans issue, abordé sous supervision spécialisée ; ce n’est pas une règle sûre pour tous. Aucun exercice incontrôlé avec du matériel dur ne doit être effectué.",
+    "Wenn ein sicherer Ausweg besteht, hat das Entfernen Vorrang. Die Distanz zu verringern ist ein Trainingsthema für Nahbereichssituationen ohne Ausweg und wird unter fachlicher Anleitung behandelt; es ist keine allgemein sichere Regel. Mit hartem Gerät darf nicht unkontrolliert trainiert werden."
+  ],
+  "Türkiye'den haber örnekleri": [
+    "News examples from Türkiye",
+    "Exemples d’actualités en Turquie",
+    "Nachrichtenbeispiele aus der Türkei"
+  ],
+  "8 Aralık 2026 tarihinde Esenyurt'ta trafik tartışmasında başından yaralanan kişiye 10 dikiş atıldığı bildirildi. 31 Mart 2026 tarihinde İzmir Konak'ta trafikte bir otomobile sopayla saldırıldığı haberleştirildi. 23 Haziran 2025 tarihinde Bartın'da komşular arasında sopalı ve silahlı kavga yaşandı. Bu örnekler trafik ve komşuluk anlaşmazlıklarının büyüyebileceğini gösterir; illerin risk sıralaması değildir.": [
+    "On 8 December 2026, a person injured in the head during a traffic dispute in Esenyurt reportedly received ten stitches. On 31 March 2026, an attack on a car with a bat in Konak, İzmir, was reported. On 23 June 2025, a fight involving bats and firearms between neighbours was reported in Bartın. These examples show disputes can escalate; they are not a ranking of provincial risk.",
+    "Le 8 décembre 2026, une personne blessée à la tête lors d’un différend routier à Esenyurt aurait reçu dix points de suture. Le 31 mars 2026, une attaque contre une voiture avec une batte a été rapportée à Konak, İzmir. Le 23 juin 2025, une bagarre entre voisins impliquant des bâtons et une arme à feu a été rapportée à Bartın. Ces exemples illustrent l’escalade possible des différends ; ils ne constituent pas un classement des risques par province.",
+    "Am 8. Dezember 2026 soll eine bei einem Verkehrsstreit in Esenyurt am Kopf verletzte Person zehn Stiche erhalten haben. Am 31. März 2026 wurde ein Angriff mit einem Schläger auf ein Auto in Konak, İzmir, gemeldet. Am 23. Juni 2025 wurde in Bartın über einen Streit zwischen Nachbarn mit Stöcken und Schusswaffen berichtet. Diese Beispiele zeigen, dass Konflikte eskalieren können; sie sind keine Risikorangliste der Provinzen."
+  ],
+  "Yaş grupları ve uluslararası araştırma": [
+    "Age groups and international research",
+    "Tranches d’âge et recherche internationale",
+    "Altersgruppen und internationale Forschung"
+  ],
+  "JAMA Network Open'da 17 Haziran 2026 tarihinde yayımlanan ABD araştırmasında 29.810 şiddet kaynaklı yaralanmanın 17.002'si (%57) künt saldırıydı. Bu grupta 18 yaş altı %18,7, 18–26 yaş %21,4, 26 yaş üzeri %59,9 idi. Bu oranlar araştırma grubunun dağılımıdır, toplumdaki yaşa özgü risk veya beyzbol sopası istatistiği değildir. TÜİK 2025 araştırmasında saldırı ve yaralanmanın resmi mercilere bildirilme oranı %53,3'tür. Sopaya özel Türkiye il ve yaş sıralaması ya da karşılaştırılabilir dünya verisi bu kaynaklarda bulunmamaktadır.": [
+    "In a US study published in JAMA Network Open on 17 June 2026, 17,002 of 29,810 violence-related injuries (57%) were blunt assaults. In that group, 18.7% were under 18, 21.4% were aged 18–26 and 59.9% were over 26. These are the study-group distributions, not age-specific risks in the population or baseball-bat statistics. In TÜİK’s 2025 study, 53.3% of assaults and injuries were reported to authorities. These sources do not provide a Turkish provincial or age ranking specific to bats, or comparable global data.",
+    "Dans une étude américaine publiée le 17 juin 2026 dans JAMA Network Open, 17 002 des 29 810 blessures liées à la violence (57 %) résultaient d’agressions contondantes. Dans ce groupe, 18,7 % des personnes avaient moins de 18 ans, 21,4 % avaient 18 à 26 ans et 59,9 % avaient plus de 26 ans. Ces chiffres décrivent l’échantillon ; ils ne représentent ni le risque par âge dans la population ni des statistiques propres aux battes. Dans l’étude TÜİK de 2025, 53,3 % des agressions et blessures ont été signalées aux autorités. Ces sources ne fournissent ni classement turc par province ou âge propre aux battes, ni données mondiales comparables.",
+    "In einer am 17. Juni 2026 in JAMA Network Open veröffentlichten US-Studie waren 17.002 von 29.810 gewaltbedingten Verletzungen (57 %) auf stumpfe Angriffe zurückzuführen. In dieser Gruppe waren 18,7 % unter 18 Jahre, 21,4 % 18–26 Jahre und 59,9 % über 26 Jahre alt. Diese Anteile beschreiben die Studiengruppe, nicht das altersspezifische Risiko der Bevölkerung oder Baseballschläger-Statistiken. Laut TÜİK-Studie 2025 wurden 53,3 % der Angriffe und Verletzungen Behörden gemeldet. Die Quellen enthalten weder eine schlägerspezifische türkische Rangliste nach Provinz oder Alter noch vergleichbare weltweite Daten."
+  ],
+  "Saldırı sonrası sağlık": [
+    "Health after an assault",
+    "Santé après une agression",
+    "Gesundheit nach einem Angriff"
+  ],
+  "Baş, göğüs veya karına ciddi darbe sonrası gecikmeden tıbbi değerlendirme alınmalıdır. Bilinç değişikliği, artan baş ağrısı, kusma, nefes darlığı, bayılma veya şiddetli ağrı acil uyarı işaretleridir. Güvenli yerde 112'yi arayın. Dışarıdan kanama olmaması ciddi yaralanmayı dışlamaz.": [
+    "Seek medical assessment without delay after a serious blow to the head, chest or abdomen. Changes in consciousness, worsening headache, vomiting, shortness of breath, fainting or severe pain are urgent warning signs. From a safe place, call 112 in Türkiye. No external bleeding does not rule out serious injury.",
+    "Après un coup grave à la tête, à la poitrine ou à l’abdomen, faites-vous examiner sans délai. Un changement de conscience, un mal de tête qui s’aggrave, des vomissements, des difficultés respiratoires, un évanouissement ou une douleur intense sont des signes d’urgence. Depuis un lieu sûr, appelez le 112 en Turquie. L’absence de saignement externe n’exclut pas une blessure grave.",
+    "Nach einem schweren Schlag auf Kopf, Brust oder Bauch ist unverzüglich eine medizinische Untersuchung nötig. Bewusstseinsveränderungen, zunehmende Kopfschmerzen, Erbrechen, Atemnot, Ohnmacht oder starke Schmerzen sind dringende Warnzeichen. Rufen Sie in der Türkei von einem sicheren Ort aus die 112 an. Fehlende äußere Blutung schließt eine schwere Verletzung nicht aus."
+  ],
+  "Krav Maga Türk: Öncelik riski azaltmak, güvenliğe ulaşmak ve profesyonel gözetim altında eğitim almaktır.": [
+    "Krav Maga Türk: The priority is to reduce risk, reach safety and train under professional supervision.",
+    "Krav Maga Türk : la priorité est de réduire le risque, de se mettre en sécurité et de s’entraîner sous supervision professionnelle.",
+    "Krav Maga Türk: Vorrang haben Risikominderung, Sicherheit und Training unter fachlicher Aufsicht."
+  ],
+  "TÜİK, Türkiye Suç Mağduriyeti Araştırması 2025": [
+    "TÜİK, Türkiye Crime Victimisation Survey 2025",
+    "TÜİK, enquête turque sur la victimisation criminelle 2025",
+    "TÜİK, türkische Kriminalitätsopferbefragung 2025"
+  ],
+  "Eğitim posterleri": [
+    "Training posters",
+    "Affiches pédagogiques",
+    "Trainingsposter"
   ]
 };
