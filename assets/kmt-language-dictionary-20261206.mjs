@@ -5628,5 +5628,120 @@ export default {
     "In planning",
     "En préparation",
     "In Planung"
+  ],
+  "Krav Maga Türk Programının Genel Amaçları ve Kazanımları": [
+    "Krav Maga Türk programme: general aims and outcomes",
+    "Programme Krav Maga Türk : objectifs généraux et acquis",
+    "Krav Maga Türk Programm: allgemeine Ziele und Ergebnisse"
+  ],
+  "Krav Maga Türk eğitiminde amaç, hareketleri ezberlemenin ötesinde farkındalık, kontrollü uygulama, güvenli karar verme ve sürekli gelişim becerilerini birlikte geliştirmektir. Programın kazanımları kişinin başlangıç düzeyine, çalışma sıklığına ve bireysel koşullarına göre değişir.": [
+    "Krav Maga Türk training aims to develop awareness, controlled practice, safe decisions and continuous improvement alongside learning movements. Outcomes vary with starting level, training frequency and individual circumstances.",
+    "La formation Krav Maga Türk vise à développer la vigilance, la pratique contrôlée, les décisions sûres et la progression continue, au-delà de la mémorisation des mouvements. Les résultats varient selon le niveau initial, la fréquence et la situation de chacun.",
+    "Das Training von Krav Maga Türk entwickelt neben Bewegungen auch Aufmerksamkeit, kontrolliertes Üben, sichere Entscheidungen und kontinuierliche Entwicklung. Ergebnisse hängen von Ausgangsniveau, Trainingshäufigkeit und individuellen Umständen ab."
+  ],
+  "Tablo 11.13: Programın genel amaçları ve kazanımları. Görseli büyütmek için dokunun.": [
+    "Table 11.13: General programme aims and outcomes. Tap to enlarge.",
+    "Tableau 11.13 : objectifs généraux et acquis du programme. Touchez pour agrandir.",
+    "Tabelle 11.13: Allgemeine Programmziele und Ergebnisse. Zum Vergrößern tippen."
+  ],
+  "1. Akıcı reaksiyon bilinci: Retzev": [
+    "1. Continuous response awareness: Retzev",
+    "1. Conscience de la réaction continue : Retzev",
+    "1. Bewusstsein für fließende Reaktion: Retzev"
+  ],
+  "Retzev, eğitim bağlamında hareketler arasında kopukluk yaşamadan duruma uygun tepkiyi sürdürebilme düşüncesini ifade eder. El, ayak, dirsek ve diz çalışmaları önce yavaş ve kontrollü öğrenilir; denge, mesafe ve hareketler arasındaki geçiş geliştirilir. Akıcılık kontrolsüz hız anlamına gelmez: gerektiğinde durabilmek ve güvenli şekilde uzaklaşabilmek çalışmanın parçasıdır.": [
+    "In training, Retzev refers to maintaining an appropriate response without gaps between movements. Hand, foot, elbow and knee work is first learned slowly and with control, developing balance, distance and transitions. Fluency does not mean uncontrolled speed: stopping and leaving safely when necessary are part of practice.",
+    "En formation, Retzev désigne la capacité à maintenir une réaction adaptée sans rupture entre les mouvements. Le travail des mains, pieds, coudes et genoux s’apprend d’abord lentement et sous contrôle, avec l’équilibre, la distance et les transitions. Fluidité ne signifie pas vitesse incontrôlée : savoir s’arrêter et s’éloigner en sécurité fait partie du travail.",
+    "Im Training bezeichnet Retzev eine situationsgerechte Reaktion ohne Unterbrechung zwischen Bewegungen. Übungen mit Händen, Füßen, Ellenbogen und Knien werden zuerst langsam und kontrolliert gelernt; Gleichgewicht, Distanz und Übergänge werden entwickelt. Fluss bedeutet keine unkontrollierte Geschwindigkeit: Anhalten und sich bei Bedarf sicher entfernen gehören dazu."
+  ],
+  "2. Yakın mesafe ve ekipman kontrolü": [
+    "2. Close range and equipment control",
+    "2. Courte distance et contrôle du matériel",
+    "2. Nahbereich und Ausrüstungskontrolle"
+  ],
+  "Yakın mesafede kişisel alanı fark etmek, dengeyi korumak ve eğitim arkadaşının sınırlarına dikkat etmek önemlidir. Darbe yastığı ve ellik çalışmaları eğitmenin belirlediği seviyede yürütülür. Boyun bölgesi hassastır; gerçek baskı uygulanmadan, açık iletişim ve eğitmen gözetiminde çalışılmalıdır.": [
+    "At close range, awareness of personal space, balance and a partner’s limits matters. Pad work is performed at a level set by the instructor. The neck is sensitive; practice must use no actual pressure, with clear communication and instructor supervision.",
+    "À courte distance, il est important de respecter l’espace personnel, de garder l’équilibre et de tenir compte des limites du partenaire. Le travail aux paos suit le niveau fixé par l’instructeur. Le cou est sensible : aucun appui réel ne doit être exercé, et le travail exige communication et supervision.",
+    "Im Nahbereich sind persönlicher Raum, Gleichgewicht und die Grenzen des Trainingspartners wichtig. Pratzenarbeit erfolgt auf dem von der Lehrkraft festgelegten Niveau. Der Hals ist empfindlich; ohne tatsächlichen Druck und unter klarer Kommunikation und Aufsicht üben."
+  ],
+  "3. Koordinasyon ve kondisyon": [
+    "3. Coordination and conditioning",
+    "3. Coordination et condition physique",
+    "3. Koordination und Kondition"
+  ],
+  "El-ayak koordinasyonu, hareket yönü, dayanıklılık ve kuvvet kademeli alıştırmalarla gelişir. Katılımcının yaşı, mevcut kondisyonu ve sağlık durumu dikkate alınarak çalışma uyarlanır. Amaç bir günde en üst seviyeye çıkmak değil, düzenli ve sürdürülebilir biçimde ilerlemektir.": [
+    "Hand-foot coordination, movement direction, endurance and strength develop through gradual exercises. Training is adapted to age, fitness and health. The aim is consistent, sustainable progress, not reaching the highest level in one day.",
+    "La coordination mains-pieds, la direction du mouvement, l’endurance et la force se développent progressivement. Le travail est adapté à l’âge, à la condition physique et à la santé. L’objectif est une progression régulière et durable, pas le niveau maximal en une journée.",
+    "Hand-Fuß-Koordination, Bewegungsrichtung, Ausdauer und Kraft entwickeln sich schrittweise. Das Training wird an Alter, Fitness und Gesundheit angepasst. Ziel ist eine regelmäßige, nachhaltige Entwicklung statt Höchstleistung an einem Tag."
+  ],
+  "4. Taktik düzen ve istikrar": [
+    "4. Structured practice and consistency",
+    "4. Organisation tactique et régularité",
+    "4. Struktur und Beständigkeit"
+  ],
+  "Programda ellik ve eşli çalışma sıralarını dikkatle takip etmek; güvenlik kurallarını, doğru mesafeyi ve eğitmenin geri bildirimini uygulamak önem taşır. Düzenli tekrar öğrencinin hatalarını fark etmesine ve ilerlemesini takip etmesine yardımcı olur.": [
+    "Follow pad and partner-work sequences carefully, applying safety rules, appropriate distance and instructor feedback. Regular repetition helps students recognise errors and track progress.",
+    "Suivre attentivement les séquences aux paos et en binôme, appliquer les règles de sécurité, la bonne distance et les retours de l’instructeur sont essentiels. La répétition aide à reconnaître les erreurs et suivre ses progrès.",
+    "Pratzen- und Partnerübungsfolgen aufmerksam einhalten sowie Sicherheitsregeln, angemessene Distanz und Rückmeldungen beachten. Regelmäßige Wiederholung hilft, Fehler zu erkennen und Fortschritte zu verfolgen."
+  ],
+  "5. Sokakta güvenlik ve farkındalık": [
+    "5. Street safety and awareness",
+    "5. Sécurité et vigilance dans la rue",
+    "5. Sicherheit und Aufmerksamkeit auf der Straße"
+  ],
+  "Gerçek yaşam öngörülemez. Çevreyi değerlendirmek, güvenli mesafeyi korumak, çıkışları fark etmek ve gerginliği büyütmeden uzaklaşmak temel önceliklerdir. Hiçbir teknik veya eğitim her durumda güvenliği garanti etmez; acil tehlikede güvenli yere geçip 112’den yardım istenmelidir.": [
+    "Real life is unpredictable. Assessing surroundings, keeping safe distance, noticing exits and leaving without escalating tension are priorities. No technique or training guarantees safety; in immediate danger move to safety and call 112.",
+    "La vie réelle est imprévisible. Évaluer l’environnement, garder une distance sûre, repérer les sorties et s’éloigner sans aggraver les tensions sont prioritaires. Aucune technique ni formation ne garantit la sécurité ; en danger immédiat, rejoignez un lieu sûr et appelez le 112.",
+    "Das wirkliche Leben ist unvorhersehbar. Umgebung einschätzen, sicheren Abstand halten, Ausgänge erkennen und sich ohne Eskalation entfernen haben Vorrang. Keine Technik oder Ausbildung garantiert Sicherheit; bei akuter Gefahr einen sicheren Ort aufsuchen und 112 anrufen."
+  ],
+  "6. Zihinsel disiplin ve karakter": [
+    "6. Mental discipline and character",
+    "6. Discipline mentale et caractère",
+    "6. Geistige Disziplin und Charakter"
+  ],
+  "Eğitim yalnızca fiziksel beceriye odaklanmaz. Sakin kalma, sınırlarına ve başkalarına saygı, öz denetim, sabır ve sorumluluk da çalışma kültürünün parçalarıdır. Kişinin gelişimi rekabetten çok kendi ilerlemesi üzerinden değerlendirilmelidir.": [
+    "Training also involves calmness, respect for one’s own and others’ boundaries, self-control, patience and responsibility. Progress should be assessed against one’s own development rather than competition.",
+    "La formation comprend aussi le calme, le respect de ses limites et de celles des autres, la maîtrise de soi, la patience et la responsabilité. La progression se mesure avant tout à son propre parcours.",
+    "Zum Training gehören auch Ruhe, Respekt vor eigenen und fremden Grenzen, Selbstkontrolle, Geduld und Verantwortung. Entwicklung sollte am eigenen Fortschritt statt am Wettbewerb gemessen werden."
+  ],
+  "7. Doğru kaynak ve güncelleme": [
+    "7. Reliable sources and updating",
+    "7. Sources fiables et mise à jour",
+    "7. Verlässliche Quellen und Aktualisierung"
+  ],
+  "Öğrenme sürecinde güvenilir eğitim kaynakları, eğitmen açıklamaları ve geri bildirim birlikte değerlendirilir. Öğren, kontrollü uygula, hatayı fark et ve yeniden çalış: bu döngü tekniği pekiştirirken kişinin kendi sınırlarını anlamasına yardımcı olur.": [
+    "Learning combines reliable resources, instructor explanations and feedback. Learn, practise with control, notice errors and repeat: this cycle reinforces technique and understanding of personal limits.",
+    "L’apprentissage associe sources fiables, explications et retours de l’instructeur. Apprendre, pratiquer sous contrôle, repérer les erreurs et recommencer consolide la technique et la compréhension de ses limites.",
+    "Lernen verbindet verlässliche Quellen, Erklärungen und Rückmeldungen. Lernen, kontrolliert üben, Fehler erkennen und wiederholen festigt Technik und Verständnis eigener Grenzen."
+  ],
+  "8. Kitap, görsel ve videoların birlikte kullanımı": [
+    "8. Using books, images and videos together",
+    "8. Utiliser livres, images et vidéos ensemble",
+    "8. Bücher, Bilder und Videos gemeinsam nutzen"
+  ],
+  "Kitaptaki çizimler, eğitim tabloları ve destekleyici videolar konuları tekrar etmek için birlikte kullanılabilir. Görseller bir hareketi hatırlatır; video zamanlama ve akışı göstermeye yardımcı olur. Bu materyaller, bireysel geri bildirim ve eğitmen gözetiminin yerine geçmez.": [
+    "Book illustrations, training charts and supporting videos can be used together for review. Images remind learners of a movement; video helps show timing and flow. They do not replace individual feedback and instructor supervision.",
+    "Les dessins du livre, tableaux et vidéos peuvent servir ensemble à réviser. Les images rappellent un mouvement et les vidéos aident à montrer le rythme et l’enchaînement. Ils ne remplacent pas les retours individuels ni la supervision.",
+    "Buchzeichnungen, Trainingstafeln und Videos können gemeinsam zur Wiederholung dienen. Bilder erinnern an Bewegungen, Videos zeigen Ablauf und Timing. Sie ersetzen keine individuelle Rückmeldung und Aufsicht."
+  ],
+  "9. Erişilebilirlik ve kapsayıcılık": [
+    "9. Accessibility and inclusion",
+    "9. Accessibilité et inclusion",
+    "9. Barrierefreiheit und Inklusion"
+  ],
+  "Başlangıç seviyesinden deneyimli katılımcılara, farklı yaşlara ve fiziksel koşullara uygun uyarlamalar önemlidir. Engelli bireyler dahil herkesin ihtiyaçları farklıdır; katılım ve hareketler kişiyle birlikte değerlendirilerek uygun güvenli seçenekler planlanmalıdır.": [
+    "Adaptations for beginners and experienced participants of different ages and physical conditions matter. Everyone’s needs, including those of people with disabilities, differ; participation and movements should be assessed together to plan safe options.",
+    "Des adaptations aux niveaux, âges et conditions physiques sont importantes. Les besoins de chacun, y compris des personnes handicapées, diffèrent ; la participation et les mouvements doivent être évalués ensemble pour prévoir des options sûres.",
+    "Anpassungen für verschiedene Erfahrungsstufen, Altersgruppen und körperliche Voraussetzungen sind wichtig. Die Bedürfnisse aller, einschließlich Menschen mit Behinderungen, unterscheiden sich; Teilnahme und Bewegungen sollten gemeinsam für sichere Optionen beurteilt werden."
+  ],
+  "Gelişim ve güvenli uygulama": [
+    "Progress and safe practice",
+    "Progression et pratique sûre",
+    "Entwicklung und sicheres Üben"
+  ],
+  "Programın hedefleri arasında koordinasyon, teknik farkındalık, dengeli karar verme, zihinsel dayanıklılık, ekip arkadaşına saygı ve sürekli gelişim bulunur. Bu kazanımlar kişiden kişiye değişir ve eğitim bir sonucu garanti etmez. Ağrı veya rahatsızlık hissedildiğinde çalışma durdurulmalı, gerektiğinde sağlık uzmanına danışılmalıdır.": [
+    "Programme goals include coordination, technical awareness, balanced decisions, mental resilience, respect for partners and continuous improvement. Outcomes vary and training guarantees no result. Stop if pain or discomfort occurs and consult a health professional when needed.",
+    "Les objectifs comprennent coordination, conscience technique, décisions équilibrées, résilience, respect du partenaire et progression continue. Les résultats varient et ne sont pas garantis. Arrêtez en cas de douleur ou malaise et consultez un professionnel de santé si nécessaire.",
+    "Programmziele umfassen Koordination, technisches Bewusstsein, ausgewogene Entscheidungen, mentale Widerstandskraft, Respekt und kontinuierliche Entwicklung. Ergebnisse variieren und sind nicht garantiert. Bei Schmerzen oder Unwohlsein stoppen und bei Bedarf Fachpersonal konsultieren."
   ]
 };
