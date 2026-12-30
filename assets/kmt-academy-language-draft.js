@@ -3,6 +3,16 @@
   'use strict';
   if (!/^\/online-akademi\/?$/.test(location.pathname) || document.getElementById('academy-language')) return;
   const extra = {
+    'Menüyü aç':['Open menu','Ouvrir le menu','Menü öffnen'],
+    'Menüyü kapat':['Close menu','Fermer le menu','Menü schließen'],
+    'İLETİŞİM':['CONTACT','CONTACT','KONTAKT'],
+    'Video ve haber aboneliği':['Video and news subscription','Abonnement aux vidéos et actualités','Video- und Nachrichtenabonnement'],
+    'E-posta adresin':['Your email address','Votre adresse e-mail','Ihre E-Mail-Adresse'],
+    'Abone ol':['Subscribe','S’abonner','Abonnieren'],
+    'Abonelikten çık':['Unsubscribe','Se désabonner','Abmelden'],
+    'KVKK Aydınlatma Metni':['Privacy notice','Notice de confidentialité','Datenschutzhinweise'],
+    '© Krav Maga Türk • Online Eğitim':['© Krav Maga Türk • Online training','© Krav Maga Türk • Formation en ligne','© Krav Maga Türk • Online-Training'],
+    'Failed to fetch':['Connection failed. Please try again.','Échec de la connexion. Veuillez réessayer.','Verbindung fehlgeschlagen. Bitte versuchen Sie es erneut.'],
     '• ONLINE EĞİTİM':['• ONLINE TRAINING','• FORMATION EN LIGNE','• ONLINE-TRAINING'],
     'Google Hesabını Bağla':['Link Google account','Associer un compte Google','Google-Konto verknüpfen'],
     'Çıkış / Başka Üye':['Sign out / another member','Déconnexion / autre membre','Abmelden / anderes Mitglied'],
@@ -140,7 +150,8 @@
       if(!clean.includes(key))continue;
       const at=clean.indexOf(key), before=clean.slice(0,at), after=clean.slice(at+key.length);
       if(!/^(?:✓\s*)?(?:\d+\.\s*)?$/.test(before)||!/^(?:\s*(?:\d+\s*video|\(\d+\)|·.*|▶.*|—.*))?$/.test(after))continue;
-      result=before+extra[key][i]+after.replace(/\bvideo\b/g,language==='de'?'Videos':'video');
+      const suffix=after.replace(/giriş gerekli/g,({en:'sign-in required',fr:'connexion requise',de:'Anmeldung erforderlich'})[language]).replace(/\bvideo\b/g,({en:'videos',fr:'vidéos',de:'Videos'})[language]);
+      result=before+extra[key][i]+suffix;
       return result;
     }
     return value;
