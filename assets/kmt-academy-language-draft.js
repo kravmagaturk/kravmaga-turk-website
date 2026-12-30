@@ -173,5 +173,6 @@
   }
   function select(code){language=code;try{if(code==='tr')sessionStorage.removeItem('kmt-language');else sessionStorage.setItem('kmt-language',code)}catch(e){}apply()}
   const observer=new MutationObserver(()=>apply());
-  import('/assets/kmt-language-dictionary-20261206.mjs?v=20261229-bat').then(m=>{dict=m.default||{};let saved='tr';try{saved=sessionStorage.getItem('kmt-language')||'tr'}catch(e){}select(names.includes(saved)?saved:'tr')}).catch(()=>select('tr'));
+  let saved='tr';try{saved=sessionStorage.getItem('kmt-language')||'tr'}catch(e){}
+  import('https://kravmaga.com.tr/assets/kmt-language-dictionary-20261206.mjs?v=20261229-bat').then(m=>{dict=m.default||{};select(names.includes(saved)?saved:'tr')}).catch(()=>select(names.includes(saved)?saved:'tr'));
 })();
