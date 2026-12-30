@@ -13,6 +13,9 @@
     'KVKK Aydınlatma Metni':['Privacy notice','Notice de confidentialité','Datenschutzhinweise'],
     '© Krav Maga Türk • Online Eğitim':['© Krav Maga Türk • Online training','© Krav Maga Türk • Formation en ligne','© Krav Maga Türk • Online-Training'],
     'Failed to fetch':['Connection failed. Please try again.','Échec de la connexion. Veuillez réessayer.','Verbindung fehlgeschlagen. Bitte versuchen Sie es erneut.'],
+    '▶ Seçili':['▶ Selected','▶ Sélectionné','▶ Ausgewählt'],
+    '↶ 10 sn':['↶ 10 sec','↶ 10 s','↶ 10 Sek.'],
+    '10 sn ↷':['10 sec ↷','10 s ↷','10 Sek. ↷'],
     '• ONLINE EĞİTİM':['• ONLINE TRAINING','• FORMATION EN LIGNE','• ONLINE-TRAINING'],
     'Google Hesabını Bağla':['Link Google account','Associer un compte Google','Google-Konto verknüpfen'],
     'Çıkış / Başka Üye':['Sign out / another member','Déconnexion / autre membre','Abmelden / anderes Mitglied'],
@@ -146,6 +149,11 @@
     if(language==='tr')return value;
     let result=(extra[clean]||dict[clean]||[])[i];
     if(result!==undefined)return (value.match(/^\s*/)||[''])[0]+result+(value.match(/\s*$/)||[''])[0];
+    if(/^\d+ video$/.test(clean))return clean.replace(/video$/,({en:'videos',fr:'vidéos',de:'Videos'})[language]);
+    if(clean.includes(' · ')){
+      const parts=clean.split(' · '), converted=parts.map(part=>(extra[part]||dict[part]||[])[i]??part);
+      if(converted.some((part,j)=>part!==parts[j]))return converted.join(' · ');
+    }
     for(const key of extraKeys){
       if(!clean.includes(key))continue;
       const at=clean.indexOf(key), before=clean.slice(0,at), after=clean.slice(at+key.length);
