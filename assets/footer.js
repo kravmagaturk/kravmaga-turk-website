@@ -298,7 +298,6 @@
               <button type="button" aria-expanded="false">HAKKIMIZDA ▾</button>
               <div class="kmt-nav-drop">
                 <a href="/bulent-cetin">Bülent Çetin</a>
-                <a href="/temsilcilik">Temsilcilikler</a>
                 <a href="/belgeler">Belgeler</a>
                 <a href="/legionnaire">Legionnaire</a>
                 <a href="/egitmen-and-seviye-sorgu">Eğitmen Ara</a>
@@ -311,20 +310,10 @@
               <button type="button" aria-expanded="false">KRAV MAGA ▾</button>
               <div class="kmt-nav-drop">
                 <a href="/krav-maga">Krav Maga</a>
-                <a href="/krav-maga-kadikoy">Krav Maga Kadıköy</a>
                 <a href="/ozel-dersler">Özel Dersler</a>
-                <a href="/cocuk-krav-maga">Çocuk Dersleri</a>
                 <a href="/online-akademi">Online Eğitim</a>
                 <a href="/icerikler">Krav Maga İçerikler</a>
                 
-              </div>
-            </div>
-
-            <div class="kmt-nav-item">
-              <button type="button" aria-expanded="false">SECURITY ▾</button>
-              <div class="kmt-nav-drop">
-                <a href="/ozel-guvenlik">Özel Güvenlik</a>
-                <a href="/yakin-koruma">Yakın Koruma</a>
               </div>
             </div>
 
@@ -348,7 +337,7 @@
           </div>
           <div class="kmt-footer-info">
             <a href="/iletisim">İLETİŞİM</a>
-            <a href="/krav-maga-kadikoy">KADIKÖY · İSTANBUL</a>
+            <span>KADIKÖY · İSTANBUL</span>
             <a href="https://www.instagram.com/kravmagaturk" target="_blank" rel="noopener">INSTAGRAM</a>
             <a href="https://www.youtube.com/@KravMagaTurk" target="_blank" rel="noopener">YOUTUBE</a>
           </div>
