@@ -602,5 +602,28 @@ a{color:inherit}.wrap{width:min(1200px,calc(100% - 32px));margin:auto}.top{posit
 </script>
 <script src="assets/footer.mono-20261125.js?v=20261231-menu-r2" defer></script>
 <script src="/assets/kmt-language-20261206.js?v=20261229n" defer></script>
+<script>
+/* Online Academy: ensure obsolete navigation items never survive shared/legacy menu rendering. */
+(function () {
+  const obsolete = new Set(['/security', '/guvenlik', '/krav-maga-kadikoy', '/cocuk-dersleri', '/genel-grup-dersleri', '/temsilcilik', '/yonetim']);
+  function cleanAcademyNavigation() {
+    document.querySelectorAll('header a[href], .kmt-nav a[href], nav a[href]').forEach(function (link) {
+      try {
+        const path = new URL(link.getAttribute('href'), location.href).pathname.replace(/\\/$/, '').replace(/\\.html$/, '').toLowerCase();
+        if (obsolete.has(path)) link.remove();
+      } catch (_) {}
+    });
+    document.querySelectorAll('.kmt-nav-item, header .nav-item, header .dropdown').forEach(function (item) {
+      const trigger = item.querySelector(':scope > button, :scope > a');
+      if (trigger && /^(security|güvenlik)\\b/i.test(trigger.textContent.trim())) item.remove();
+    });
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    cleanAcademyNavigation();
+    const header = document.querySelector('header.kmt-nav') || document.querySelector('header');
+    if (header) new MutationObserver(cleanAcademyNavigation).observe(header, {childList:true, subtree:true});
+  });
+})();
+</script>
 </body>
 </html>
