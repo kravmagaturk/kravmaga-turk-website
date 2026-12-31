@@ -318,13 +318,7 @@
               </div>
             </div>
 
-            <div class="kmt-nav-item">
-              <button type="button" aria-expanded="false">SECURITY ▾</button>
-              <div class="kmt-nav-drop">
-                <a href="/ozel-guvenlik">Özel Güvenlik</a>
-                <a href="/yakin-koruma">Yakın Koruma</a>
-              </div>
-            </div>
+            
 
             <div class="kmt-nav-item"><a href="/blog">BLOG</a></div>
             <div class="kmt-nav-item"><a href="/iletisim">İLETİŞİM</a></div>
