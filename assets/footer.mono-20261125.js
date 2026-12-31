@@ -310,7 +310,7 @@
             <div class="kmt-nav-item">
               <button type="button" aria-expanded="false">KRAV MAGA ▾</button>
               <div class="kmt-nav-drop">
-                <a href="/krav-maga-kadikoy">Krav Maga Kadıköy</a>
+                
                 
                 <a href="/ozel-dersler">Özel Dersler</a>
                 
