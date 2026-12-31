@@ -312,6 +312,7 @@
                 
                 <a href="/ozel-dersler">Özel Dersler</a>
                 
+                <a href="/online-akademi">Online Eğitim</a>
                 <a href="/icerikler">Krav Maga İçerikleri</a>
                 
               </div>
