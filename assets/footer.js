@@ -311,6 +311,7 @@
               <div class="kmt-nav-drop">
                 <a href="/krav-maga">Krav Maga</a>
                 <a href="/ozel-dersler">Özel Dersler</a>
+                <a href="/online-akademi">Online Eğitim</a>
                 <a href="/icerikler">Krav Maga İçerikler</a>
                 
               </div>
