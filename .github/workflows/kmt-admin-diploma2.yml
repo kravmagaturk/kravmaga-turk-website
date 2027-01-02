@@ -31,5 +31,5 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: |
             deployments list --config wrangler.toml
-            deploy --config wrangler.toml --keep-vars --message "KMT admin Diploma 2 ce38b62"
+            deploy --config wrangler.toml --keep-vars
             deployments list --config wrangler.toml
