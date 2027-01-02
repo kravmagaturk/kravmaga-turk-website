@@ -1196,6 +1196,7 @@ function runPdfAction(value, record){
   if(!currentAdminUser) return;
   if(!value || !record) return;
   if(value === 'diploma-tr') downloadPDF(record,'tr');
+  else if(value === 'diploma2-a4') return downloadDiploma2(record);
   else if(value === 'diploma-en') downloadPDF(record,'en');
   else if(value === 'diploma-he') downloadPDF(record,'he');
   else if(value === 'registry-info'){
@@ -1439,6 +1440,7 @@ function downloadStudentListPDF(){
 // GitHub ana dizinindeki gerçek PNG şablon dosyaları.
 var TEMPLATE_FILES = {
   diplomaTr: ['yeni_master_2.png'],
+  diploma2A4: ['kmt-diploma2-a4-v9.png'],
   diplomaGeneral: ['diploma-genel.png'],
   registryInfo: ['sicil-pdf.png'],
   diplomaEn: ['yeni_master_2.png'],
@@ -1598,6 +1600,48 @@ function drawCertificateFrame(doc,W,H,logo){
   if(logo){try{doc.addImage(logo,'PNG',W/2-14,12,28,28);}catch(e){}}
 }
 
+async function downloadDiploma2(d){
+  if(!currentAdminUser || !d) return;
+  if(!d.registerNo || !d.studentName || !d.level){
+    alert('Sicil numarası, öğrenci adı ve seviye gerekli.'); return;
+  }
+  const teacher=prompt('Diploma 2 • Eğitmen adı (isteğe bağlı)',d.instructorName||'');
+  if(teacher===null) return;
+  const teacherID=prompt('Eğitmen ID (isteğe bağlı)','');
+  if(teacherID===null) return;
+  try {
+    const container=document.createElement('div');
+    new QRCode(container,{text:buildQrUrl(d.registerNo),width:480,height:480,correctLevel:QRCode.CorrectLevel.M});
+    const qr=container.querySelector('canvas').toDataURL('image/png');
+    const [bg,portrait]=await Promise.all([loadTemplate('diploma2A4'),prepareRegistryPortrait(d.webPortrait||d.photo)]);
+    if(!portrait && !confirm('Öğrenci fotoğrafı yok veya okunamadı. Fotoğraf alanı boş kalsın mı?')) return;
+    if(!currentAdminUser) return;
+    const pdf=new window.jspdf.jsPDF('p','mm','a4');
+    pdf.addImage(bg,'PNG',0,0,210,297);
+    pdf.addImage(qr,'PNG',165,19,18,18);
+    if(portrait) pdf.addImage(portrait,'JPEG',92.4,116,25.2,33);
+    function field(value,x,y,width,pt,font='Arial',spacing=0){
+      const str=String(value||'').trim();
+      if(!str) return;
+      const canvas=document.createElement('canvas'), scale=8;
+      canvas.width=Math.ceil(width*scale);
+      canvas.height=Math.ceil(pt*0.55*scale);
+      const ctx=canvas.getContext('2d');
+      ctx.font='bold '+(pt*25.4/72*scale)+'px '+font;
+      if('letterSpacing' in ctx) ctx.letterSpacing=spacing*25.4/72*scale+'px';
+      ctx.textAlign='center';ctx.fillStyle='#181c20';
+      ctx.fillText(str,canvas.width/2,canvas.height*.72,canvas.width-4);
+      pdf.addImage(canvas.toDataURL('image/png'),'PNG',x-width/2,y-canvas.height*.72/scale,width,canvas.height/scale);
+    }
+    field(d.studentName.toLocaleUpperCase('tr-TR'),105,168,150,35,'Georgia, serif',1.6);
+    field(d.level.toUpperCase().replace(/\s+LEVEL\s+/,'  •  LEVEL '),105,195,145,17,'Arial',1.6);
+    [d.registerNo,d.joinDate,d.examDate].forEach((v,i)=>field(v,49,235.55+i*12.5,35,9.2));
+    field(teacher,105,254.8,57,12,'Georgia, serif');
+    field(teacherID,107,262,40,9);
+    pdf.save('diploma-2-A4-'+d.registerNo+'.pdf');
+    logSecurityEvent('download',{studentName:d.studentName,registerNo:d.registerNo,lang:'en',type:'diploma_2_a4'});
+  } catch(error){console.error(error);alert('Diploma 2 oluşturulamadı. Fotoğrafı ve şablon bağlantısını kontrol edin.');}
+}
 function downloadPDF(record, lang){
   if(!currentAdminUser) return;
   record=record||lastSearchedRecord; lang=lang||'tr'; if(!record)return;
@@ -2298,6 +2342,7 @@ function renderDiplomaList(filtered, isFiltering){
       docs.forEach(function(x,di){
         var label = documentMenuLabel(x);
         documentMenus += '<option value="'+di+'|'+documentDefaultAction(x)+'">'+label+'</option>';
+        if(documentDefaultAction(x)==='diploma-en') documentMenus += '<option value="'+di+'|diploma2-a4">Diploma 2 (A4 dikey • ön baskılı) — '+label+'</option>';
       });
     }
     documentMenus += '</select>';
