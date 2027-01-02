@@ -1615,7 +1615,7 @@ async function downloadDiploma2(d){
     const [bg,portrait]=await Promise.all([loadTemplate('diploma2A4'),prepareRegistryPortrait(d.webPortrait||d.photo,679)]);
     if(!portrait && !confirm('Öğrenci fotoğrafı yok veya okunamadı. Fotoğraf alanı boş kalsın mı?')) return;
     if(!currentAdminUser) return;
-    const pdf=new window.jspdf.jsPDF('p','mm','a4');
+    const pdf=new window.jspdf.jsPDF({orientation:'portrait',unit:'mm',format:'a4',compress:true});
     pdf.addImage(bg,'PNG',0,0,210,297);
     pdf.addImage(qr,'PNG',167,30,18,18);
     if(portrait) pdf.addImage(portrait,'JPEG',91,112,28,33);
@@ -1637,7 +1637,35 @@ async function downloadDiploma2(d){
     [d.registerNo,d.joinDate,d.examDate].forEach((v,i)=>field(v,47,242.55+i*12.5,35,10.2));
     field(teacher,105,263.5,57,13,'Georgia, serif');
     field(teacherID,105,269,40,10);
-    pdf.save('diploma-2-A4-'+d.registerNo+'.pdf');
+    const blob=pdf.output('blob');
+    if(!blob || !blob.size) throw new Error('Empty PDF');
+    const url=URL.createObjectURL(blob);
+    const dialog=document.createElement('dialog');
+    dialog.style.cssText='max-width:min(90vw,400px);box-sizing:border-box;padding:20px;background:#171719;color:#fff;border:1px solid #888;border-radius:12px;text-align:center';
+    const title=document.createElement('strong');
+    title.textContent='Diploma 2 hazır · '+d.registerNo;
+    const hint=document.createElement('p');
+    hint.textContent='İndirme başlamazsa PDF’yi açıp tarayıcıdan kaydedebilirsiniz.';
+    dialog.append(title,hint);
+    function makeLink(label){
+      const a=document.createElement('a');
+      a.href=url;a.textContent=label;
+      a.style.cssText='display:block;padding:12px;margin:10px 0;background:#206c43;color:white;border-radius:6px;text-decoration:none;font-weight:600';
+      dialog.appendChild(a);return a;
+    }
+    const save=makeLink('PDF indir');
+    save.download='diploma-2-A4-'+String(d.registerNo).replace(/[^a-zA-Z0-9_-]/g,'_')+'.pdf';
+    const open=makeLink('PDF’yi aç');
+    open.target='_blank';open.rel='noopener';
+    open.style.background='#225a88';
+    const close=document.createElement('button');
+    close.type='button';close.textContent='Kapat';close.className='btn btn-secondary';
+    close.onclick=()=>dialog.close();dialog.appendChild(close);
+    const cleanup=()=>{dialog.remove();URL.revokeObjectURL(url);window.removeEventListener('pagehide',cleanup);};
+    dialog.addEventListener('close',cleanup,{once:true});
+    window.addEventListener('pagehide',cleanup,{once:true});
+    document.body.appendChild(dialog);dialog.showModal();
+    try{save.click();}catch(e){console.warn('Manuel PDF indirme bağlantısı hazır.');}
     logSecurityEvent('download',{studentName:d.studentName,registerNo:d.registerNo,lang:'en',type:'diploma_2_a4'});
   } catch(error){console.error(error);alert('Diploma 2 oluşturulamadı. Fotoğrafı ve şablon bağlantısını kontrol edin.');}
 }
