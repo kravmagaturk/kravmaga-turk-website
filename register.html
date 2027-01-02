@@ -1605,10 +1605,8 @@ async function downloadDiploma2(d){
   if(!d.registerNo || !d.studentName || !d.level){
     alert('Sicil numarası, öğrenci adı ve seviye gerekli.'); return;
   }
-  const teacher=prompt('Diploma 2 • Eğitmen adı (isteğe bağlı)',d.instructorName||'');
-  if(teacher===null) return;
-  const teacherID=prompt('Eğitmen ID (isteğe bağlı)','');
-  if(teacherID===null) return;
+  const teacher=d.instructorName||'';
+  const teacherID=d.instructorId||d.instructorID||'';
   try {
     const container=document.createElement('div');
     new QRCode(container,{text:buildQrUrl(d.registerNo),width:480,height:480,correctLevel:QRCode.CorrectLevel.M});
