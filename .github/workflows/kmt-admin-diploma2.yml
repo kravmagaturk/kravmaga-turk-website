@@ -14,14 +14,14 @@ jobs:
         run: |
           set -eu
           src=https://raw.githubusercontent.com/kravmagaturk/international-register
-          curl -fsSL --retry 4 --retry-all-errors --retry-delay 5 -w "%{http_code} %{filename_effective}\\n" "$src/9926bf9b3876c80444b8f2b8a1a5f36d148eec05/kmt-secure-8f3c2d-admin.html" -o panel.html
+          curl -fsSL --retry 4 --retry-all-errors --retry-delay 5 -w "%{http_code} %{filename_effective}\\n" "$src/e4e055ad6bfe7de043ef6807e353ffd39815b65c/kmt-secure-8f3c2d-admin.html" -o panel.html
           grep -q "v:'diploma2-a4'" panel.html
           curl -fsSL --retry 4 --retry-all-errors --retry-delay 5 -w "%{http_code} %{filename_effective}\\n" https://kravmaga.com.tr/kmt-diploma2-a4-v15.png -o template.png
           file template.png | grep 'PNG image'
           for f in worker.js wrangler.toml; do
-            curl -fsSL --retry 4 --retry-all-errors --retry-delay 5 -w "%{http_code} %{filename_effective}\\n" "$src/ddf7cbd5e51afaf617761b887409f8c07ecf4908/cloudflare/admin-route/$f" -o "$f"
+            curl -fsSL --retry 4 --retry-all-errors --retry-delay 5 -w "%{http_code} %{filename_effective}\\n" "$src/b21dab0c802d339ec208e1cc050cdc03699e5584/cloudflare/admin-route/$f" -o "$f"
           done
-          test "$(git hash-object worker.js)" = ef37cef95449d2fa3d572ddf88c382d72f5dc7e9
+          test "$(git hash-object worker.js)" = 2d14fdbf1e81eeaefc7eebd83aaa3be3451d5885
           test "$(git hash-object wrangler.toml)" = 96b3572c257ad14b533b5d639cc98b6b14579ebc
           sed -i '/^routes = /,/^]/d' wrangler.toml
       - name: Publish existing admin worker with updated source pin
