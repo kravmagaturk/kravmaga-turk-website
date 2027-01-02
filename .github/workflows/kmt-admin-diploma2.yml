@@ -14,14 +14,14 @@ jobs:
         run: |
           set -eu
           src=https://raw.githubusercontent.com/kravmagaturk/international-register
-          curl -fsSL "$src/4e7271cfc4e355b5c33ae23601eae24f1d594d75/kmt-secure-8f3c2d-admin.html" -o panel.html
+          curl -fsSL "$src/b6fd12abdc920723adc5e79567de526538a0375f/kmt-secure-8f3c2d-admin.html" -o panel.html
           grep -q "v:'diploma2-a4'" panel.html
-          curl -fsSL https://kravmaga.com.tr/kmt-diploma2-a4-v9.png -o template.png
+          curl -fsSL https://kravmaga.com.tr/kmt-diploma2-a4-v13.png -o template.png
           file template.png | grep 'PNG image'
           for f in worker.js wrangler.toml; do
-            curl -fsSL "$src/5afaa888636daf3504bf19ce19e1e238ca7331a8/cloudflare/admin-route/$f" -o "$f"
+            curl -fsSL "$src/1f9a1acefd5022163d7dfcbbebb04e5afa2e80a3/cloudflare/admin-route/$f" -o "$f"
           done
-          test "$(git hash-object worker.js)" = 959d171b333fdcd36892d4e52c4fcce4a13daeec
+          test "$(git hash-object worker.js)" = 7f9a9fc11970bdedd2f538e6427d12ac22b57253
           test "$(git hash-object wrangler.toml)" = 96b3572c257ad14b533b5d639cc98b6b14579ebc
           sed -i '/^routes = /,/^]/d' wrangler.toml
       - name: Publish existing admin worker with updated source pin
