@@ -1605,8 +1605,9 @@ async function downloadDiploma2(d){
   if(!d.registerNo || !d.studentName || !d.level){
     alert('Sicil numarası, öğrenci adı ve seviye gerekli.'); return;
   }
-  const teacher=d.instructorName||'';
-  const teacherID=d.instructorId||d.instructorID||'';
+  const cleanInstructorField=value=>String(value??'').replace(/(?:[.·•…․‥⋯。．_\s]){3,}/gu,' ').trim().replace(/^[.·•…․‥⋯。．_\s]+$/u,'');
+  const teacher=cleanInstructorField(d.instructorName);
+  const teacherID=cleanInstructorField(d.instructorId||d.instructorID);
   try {
     const container=document.createElement('div');
     new QRCode(container,{text:buildQrUrl(d.registerNo),width:480,height:480,correctLevel:QRCode.CorrectLevel.M});
