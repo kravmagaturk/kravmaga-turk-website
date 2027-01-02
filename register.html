@@ -1256,7 +1256,7 @@ function drawWatermarkLogo(doc, base64, cx, cy, r, opacity){
 }
 
 
-function prepareRegistryPortrait(photoData){
+function prepareRegistryPortrait(photoData,portraitWidth=600){
   return new Promise(function(resolve){
     if(!photoData){ resolve(false); return; }
     try{
@@ -1279,7 +1279,7 @@ function prepareRegistryPortrait(photoData){
           }
 
           var canvas=document.createElement('canvas');
-          canvas.width=600; canvas.height=800;
+          canvas.width=portraitWidth; canvas.height=800;
           var ctx=canvas.getContext('2d');
 
           // Çerçevesiz vesikalık: resmi kırpmadan kutuya "cover" olarak oturt.
@@ -1440,7 +1440,7 @@ function downloadStudentListPDF(){
 // GitHub ana dizinindeki gerçek PNG şablon dosyaları.
 var TEMPLATE_FILES = {
   diplomaTr: ['yeni_master_2.png'],
-  diploma2A4: ['kmt-diploma2-a4-v13.png'],
+  diploma2A4: ['kmt-diploma2-a4-v14.png'],
   diplomaGeneral: ['diploma-genel.png'],
   registryInfo: ['sicil-pdf.png'],
   diplomaEn: ['yeni_master_2.png'],
@@ -1612,13 +1612,13 @@ async function downloadDiploma2(d){
     const container=document.createElement('div');
     new QRCode(container,{text:buildQrUrl(d.registerNo),width:480,height:480,correctLevel:QRCode.CorrectLevel.M});
     const qr=container.querySelector('canvas').toDataURL('image/png');
-    const [bg,portrait]=await Promise.all([loadTemplate('diploma2A4'),prepareRegistryPortrait(d.webPortrait||d.photo)]);
+    const [bg,portrait]=await Promise.all([loadTemplate('diploma2A4'),prepareRegistryPortrait(d.webPortrait||d.photo,679)]);
     if(!portrait && !confirm('Öğrenci fotoğrafı yok veya okunamadı. Fotoğraf alanı boş kalsın mı?')) return;
     if(!currentAdminUser) return;
     const pdf=new window.jspdf.jsPDF('p','mm','a4');
     pdf.addImage(bg,'PNG',0,0,210,297);
-    pdf.addImage(qr,'PNG',165,19,18,18);
-    if(portrait) pdf.addImage(portrait,'JPEG',92.4,112,25.2,33);
+    pdf.addImage(qr,'PNG',167,30,18,18);
+    if(portrait) pdf.addImage(portrait,'JPEG',91,112,28,33);
     function field(value,x,y,width,pt,font='Arial',spacing=0){
       const str=String(value||'').trim();
       if(!str) return;
@@ -1632,11 +1632,11 @@ async function downloadDiploma2(d){
       ctx.fillText(str,canvas.width/2,canvas.height*.72,canvas.width-4);
       pdf.addImage(canvas.toDataURL('image/png'),'PNG',x-width/2,y-canvas.height*.72/scale,width,canvas.height/scale);
     }
-    field(d.studentName.toLocaleUpperCase('tr-TR'),105,162,150,35,'Georgia, serif',1.6);
-    field(d.level.toUpperCase().replace(/\s+LEVEL\s+/,'  •  LEVEL '),105,195,145,17,'Arial',1.6);
-    [d.registerNo,d.joinDate,d.examDate].forEach((v,i)=>field(v,49,235.55+i*12.5,35,9.2));
-    field(teacher,105,254.8,57,12,'Georgia, serif');
-    field(teacherID,107,262,40,9);
+    field(d.studentName.toLocaleUpperCase('tr-TR'),105,163.5,150,36,'Georgia, serif',0);
+    field(d.level.toUpperCase().replace(/\s+LEVEL\s+/,' • LEVEL '),105,192,145,18,'Arial',0);
+    [d.registerNo,d.joinDate,d.examDate].forEach((v,i)=>field(v,47,237.55+i*12.5,35,10.2));
+    field(teacher,105,258.5,57,13,'Georgia, serif');
+    field(teacherID,105,264,40,10);
     pdf.save('diploma-2-A4-'+d.registerNo+'.pdf');
     logSecurityEvent('download',{studentName:d.studentName,registerNo:d.registerNo,lang:'en',type:'diploma_2_a4'});
   } catch(error){console.error(error);alert('Diploma 2 oluşturulamadı. Fotoğrafı ve şablon bağlantısını kontrol edin.');}
