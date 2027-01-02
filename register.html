@@ -1440,7 +1440,7 @@ function downloadStudentListPDF(){
 // GitHub ana dizinindeki gerçek PNG şablon dosyaları.
 var TEMPLATE_FILES = {
   diplomaTr: ['yeni_master_2.png'],
-  diploma2A4: ['kmt-diploma2-a4-v14.png'],
+  diploma2A4: ['kmt-diploma2-a4-v15.png'],
   diplomaGeneral: ['diploma-genel.png'],
   registryInfo: ['sicil-pdf.png'],
   diplomaEn: ['yeni_master_2.png'],
@@ -1632,11 +1632,11 @@ async function downloadDiploma2(d){
       ctx.fillText(str,canvas.width/2,canvas.height*.72,canvas.width-4);
       pdf.addImage(canvas.toDataURL('image/png'),'PNG',x-width/2,y-canvas.height*.72/scale,width,canvas.height/scale);
     }
-    field(d.studentName.toLocaleUpperCase('tr-TR'),105,163.5,150,36,'Georgia, serif',0);
+    field(d.studentName.toLocaleUpperCase('tr-TR'),105,163.5,150,34,'Georgia, serif',0);
     field(d.level.toUpperCase().replace(/\s+LEVEL\s+/,' • LEVEL '),105,192,145,18,'Arial',0);
-    [d.registerNo,d.joinDate,d.examDate].forEach((v,i)=>field(v,47,237.55+i*12.5,35,10.2));
-    field(teacher,105,258.5,57,13,'Georgia, serif');
-    field(teacherID,105,264,40,10);
+    [d.registerNo,d.joinDate,d.examDate].forEach((v,i)=>field(v,47,242.55+i*12.5,35,10.2));
+    field(teacher,105,263.5,57,13,'Georgia, serif');
+    field(teacherID,105,269,40,10);
     pdf.save('diploma-2-A4-'+d.registerNo+'.pdf');
     logSecurityEvent('download',{studentName:d.studentName,registerNo:d.registerNo,lang:'en',type:'diploma_2_a4'});
   } catch(error){console.error(error);alert('Diploma 2 oluşturulamadı. Fotoğrafı ve şablon bağlantısını kontrol edin.');}
