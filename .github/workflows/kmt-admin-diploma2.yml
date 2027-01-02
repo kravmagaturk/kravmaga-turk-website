@@ -1,0 +1,42 @@
+name: KMT admin Diploma 2 release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/kmt-admin-diploma2.yml']
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify pinned admin source and release files
+        run: |
+          set -eu
+          src=https://raw.githubusercontent.com/kravmagaturk/international-register
+          curl -fsSL "$src/ce38b62c6ace161cf3a2c4847849f4e228cc28fa/kmt-secure-8f3c2d-admin.html" -o panel.html
+          grep -q "v:'diploma2-a4'" panel.html
+          curl -fsSL https://kravmaga.com.tr/kmt-diploma2-a4-v9.png -o template.png
+          file template.png | grep 'PNG image'
+          curl -fsSL https://kravmaga.com.tr/kmt-admin -o before.html
+          grep -q 'admin-document-action-' before.html
+          for f in worker.js wrangler.toml; do
+            curl -fsSL "$src/a7656d37b203cb4eea907635225b4b5024a1acc7/cloudflare/admin-route/$f" -o "$f"
+          done
+          test "$(git hash-object worker.js)" = d9107a4ee3a8f356b49da4aa4374de4394d5486a
+          test "$(git hash-object wrangler.toml)" = 96b3572c257ad14b533b5d639cc98b6b14579ebc
+          sed -i '/^routes = /,/^]/d' wrangler.toml
+      - name: Publish existing admin worker with updated source pin
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy --config wrangler.toml --keep-vars
+      - name: Verify public admin selector
+        run: |
+          for i in 1 2 3 4 5 6; do
+            curl -fsSL https://kravmaga.com.tr/kmt-admin -o live.html
+            if grep -q "v:'diploma2-a4'" live.html && grep -q 'downloadDiploma2(selectedRecord)' live.html; then exit 0; fi
+            sleep 5
+          done
+          exit 1
